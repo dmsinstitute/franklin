@@ -642,6 +642,23 @@ function setSelected(objectId) {
   draw();
 }
 
+function viewerText(tag, className, value) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  element.textContent = String(value);
+  return element;
+}
+
+function viewerStatus(text, status) {
+  const row = viewerText("div", "idx", "");
+  const dot = viewerText("span", "status-dot", "");
+  if (["pass", "fail", "warn", "unverified", "blocked"].includes(status)) {
+    dot.classList.add(status);
+  }
+  row.append(dot, document.createTextNode(String(text)));
+  return row;
+}
+
 function updateInspector() {
   const pane = document.getElementById("inspectPane");
   const item = scene.objects.find((entry) => entry.object_id === selected);
@@ -652,17 +669,22 @@ function updateInspector() {
   const size = sizeOf(item);
   const center = centerOf(item);
   const support = item.support || {};
-  pane.innerHTML = `
-    <dl class="kv">
-      <dt>ID</dt><dd title="${item.object_id}">${item.object_id}</dd>
-      <dt>Label</dt><dd>${item.label || item.object_id}</dd>
-      <dt>Kind</dt><dd>${item.category || "component"}</dd>
-      <dt>Size (m)</dt><dd>${size.map((v) => v.toFixed(4)).join(" × ")}</dd>
-      <dt>Center (m)</dt><dd>${center.map((v) => v.toFixed(4)).join(", ")}</dd>
-      <dt>Support</dt><dd>${support.kind || "missing"}${support.object_id ? " → " + support.object_id : ""}</dd>
-      <dt>Display</dt><dd>${Array.isArray(item.display) ? item.display.length + " solids" : "AABB only"}</dd>
-    </dl>
-  `;
+  const details = viewerText("dl", "kv", "");
+  const fields = [
+    ["ID", item.object_id],
+    ["Label", item.label || item.object_id],
+    ["Kind", item.category || "component"],
+    ["Size (m)", size.map((v) => v.toFixed(4)).join(" × ")],
+    ["Center (m)", center.map((v) => v.toFixed(4)).join(", ")],
+    ["Support", (support.kind || "missing") + (support.object_id ? " → " + support.object_id : "")],
+    ["Display", Array.isArray(item.display) ? item.display.length + " solids" : "AABB only"],
+  ];
+  for (const [label, value] of fields) {
+    const detail = viewerText("dd", "", value);
+    if (label === "ID") detail.title = String(value);
+    details.append(viewerText("dt", "", label), detail);
+  }
+  pane.replaceChildren(details);
 }
 
 function renderSteps() {
@@ -675,11 +697,11 @@ function renderSteps() {
     button.dataset.index = String(index);
     const status = record.status || "unverified";
     const checks = (record.checks || []).join("; ") || "No checks recorded";
-    button.innerHTML = `
-      <div class="idx"><span class="status-dot ${status}"></span>Step ${index + 1} · ${status}</div>
-      <div class="title">${record.description || record.operation_id || "Operation"}</div>
-      <div class="detail">${checks}</div>
-    `;
+    button.append(
+      viewerStatus(`Step ${index + 1} · ${status}`, status),
+      viewerText("div", "title", record.description || record.operation_id || "Operation"),
+      viewerText("div", "detail", checks),
+    );
     button.onclick = () => {
       stepIndex = index;
       selected = "";
@@ -700,11 +722,11 @@ function renderComponents(filter) {
     button.type = "button";
     button.className = "comp-card" + (item.object_id === selected ? " active" : "");
     button.dataset.id = item.object_id;
-    button.innerHTML = `
-      <div class="kind">${item.category || "component"}</div>
-      <div class="title">${item.label || item.object_id}</div>
-      <div class="detail">${item.object_id}</div>
-    `;
+    button.append(
+      viewerText("div", "kind", item.category || "component"),
+      viewerText("div", "title", item.label || item.object_id),
+      viewerText("div", "detail", item.object_id),
+    );
     button.onclick = () => setSelected(item.object_id);
     host.appendChild(button);
   });
@@ -729,10 +751,10 @@ function renderVerification() {
     const card = document.createElement("div");
     card.className = "check-card";
     const status = item.status || (item.passed ? "pass" : "fail");
-    card.innerHTML = `
-      <div class="idx"><span class="status-dot ${status}"></span>${item.criterion_id || "criterion"}</div>
-      <div class="detail">${item.detail || item.message || status}</div>
-    `;
+    card.append(
+      viewerStatus(item.criterion_id || "criterion", status),
+      viewerText("div", "detail", item.detail || item.message || status),
+    );
     host.appendChild(card);
   });
 }

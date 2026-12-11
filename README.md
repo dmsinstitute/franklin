@@ -14,6 +14,10 @@ Agents propose designs, mechanisms, and equations; deterministic verifiers decid
 - **Relational Motif Learner** (`src/physical_agent/relational_motifs/`): Experimental relational dynamical motif search over observation graphs.
 - **Neural-Field Research Environment** (`src/physical_agent/hardware/neural_field_env/`): Continuous-field PDE and DMS PDE benchmark harness.
 
+The [PhysIDE website and Hardware Repository](https://github.com/dmsinstitute/physide)
+can be hosted independently as a static site. It includes the browser Drones
+workspace and the open Small Drone hardware release.
+
 ## Quick Start
 
 Requires Python 3.12+.

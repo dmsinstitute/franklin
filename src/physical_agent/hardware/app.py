@@ -813,8 +813,9 @@ class _Handler(BaseHTTPRequestHandler):
         requested = self.runtime.parse_cookie(self.headers.get("Cookie"))
         bound, created = self.runtime.get_or_create(requested)
         self._bound = bound
-        if created or requested != bound.session_id:
-            self._set_cookie = self.runtime.set_cookie_header(bound.session_id)
+        secure = bool(self._public_site_host() and self._proxy_scheme() == "https")
+        if created or requested != bound.session_id or secure:
+            self._set_cookie = self.runtime.set_cookie_header(bound.session_id, secure=secure)
         return bound
 
     @property
@@ -922,7 +923,7 @@ class _Handler(BaseHTTPRequestHandler):
         if not name or "/" in name or "\\" in name or name.startswith("."):
             return self._send(b"not found", "text/plain", 404)
         target = (_FONTS_DIR / name).resolve()
-        if not str(target).startswith(str(_FONTS_DIR.resolve())) or not target.is_file():
+        if not target.is_relative_to(_FONTS_DIR.resolve()) or not target.is_file():
             return self._send(b"not found", "text/plain", 404)
         kind = mimetypes.guess_type(target.name)[0] or "font/ttf"
         payload = target.read_bytes()
@@ -937,14 +938,14 @@ class _Handler(BaseHTTPRequestHandler):
         """Serve allowlisted files under ``hardware/static`` (thumbs, library)."""
 
         rel = unquote(route.removeprefix("/static/").lstrip("/"))
-        if not rel or ".." in rel.split("/") or rel.startswith("."):
+        if not rel or "\\" in rel or any(part.startswith(".") for part in rel.split("/")):
             return self._send(b"not found", "text/plain", 404)
         # Fonts keep the dedicated cache headers path.
         if rel.startswith("fonts/"):
             return self._serve_font("/static/" + rel)
         root = _STATIC_DIR.resolve()
         target = (root / rel).resolve()
-        if not str(target).startswith(str(root)) or not target.is_file():
+        if not target.is_relative_to(root) or not target.is_file():
             return self._send(b"not found", "text/plain", 404)
         kind = mime_for_path(target)
         if kind == "application/octet-stream":
@@ -1807,7 +1808,52 @@ class _Handler(BaseHTTPRequestHandler):
 
     # -- GET ------------------------------------------------------------- #
 
+    def _public_site_host(self) -> str:
+        host = request_hostname(self.headers.get("Host"))
+        return host if host in PHYSIDE_HOSTS or host == "drones.physide.org" else ""
+
+    def _proxy_scheme(self) -> str:
+        # The hosted origin listens on loopback. Trust Cloudflare's protocol
+        # header only on requests forwarded by that local connector.
+        if self.client_address[0] in {"127.0.0.1", "::1"} and self.headers.get(
+            "CF-Connecting-IP"
+        ):
+            return self.headers.get("X-Forwarded-Proto", "").strip().lower()
+        return ""
+
+    def _public_transport(self) -> bool:
+        host = self._public_site_host()
+        if not host or self._proxy_scheme() != "http":
+            return True
+        if self.command not in {"GET", "HEAD"}:
+            self._send(b"Use HTTPS for this request.", "text/plain", 403)
+            return False
+        parsed = urlparse(self.path)
+        destination = f"https://{host}{parsed.path or '/'}"
+        if parsed.query:
+            destination += "?" + parsed.query
+        self.send_response(HTTPStatus.PERMANENT_REDIRECT)
+        self.send_header("Location", destination)
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", "0")
+        self.end_headers()
+        return False
+
+    def end_headers(self) -> None:
+        if self._public_site_host():
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("X-Frame-Options", "DENY")
+            self.send_header("Referrer-Policy", "strict-origin-when-cross-origin")
+            self.send_header(
+                "Content-Security-Policy", "base-uri 'self'; frame-ancestors 'none'; object-src 'none'"
+            )
+            if self._proxy_scheme() == "https":
+                self.send_header("Strict-Transport-Security", "max-age=604800")
+        super().end_headers()
+
     def do_GET(self) -> None:  # noqa: N802
+        if not self._public_transport():
+            return
         if self._redirect_public_www():
             return
         if self._redirect_public_fel():
@@ -2707,6 +2753,8 @@ class _Handler(BaseHTTPRequestHandler):
 
     @gated("physical_agent.hardware.app._Handler.do_POST")
     def do_POST(self) -> None:  # noqa: N802
+        if not self._public_transport():
+            return
         if request_hostname(self.headers.get("Host")) == "drones.physide.org":
             return self._json({"error": "not found"}, 404)
         if self._redirect_public_fel():
