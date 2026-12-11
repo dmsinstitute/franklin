@@ -8,6 +8,12 @@ Entries below are historical. Newer work should update those guides when
 behaviour changes, and append here only what shipped and what is still missing
 — without promoting estimated adapters to validated ones.
 
+## Hosted Studio workspace
+
+Hosted designs, uploads, and generated files use a per-browser workspace.
+Local Studio continues to use the configured workstation directory.
+Hosted browser sessions last for the lifetime of the server process.
+
 ## PhysIDE Drones
 
 The airframe workspace exposes nine starting templates across fixed-wing,

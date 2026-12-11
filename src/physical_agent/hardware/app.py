@@ -31,7 +31,7 @@ from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
-from urllib.parse import parse_qs, unquote, urlparse
+from urllib.parse import parse_qs, quote as url_quote, unquote, urlparse, urlsplit
 
 from .document import (
     list_document_summaries,
@@ -45,6 +45,7 @@ from . import hwr_reputation, hwr_submissions
 from .institute_links import public_institute_links
 from .public_hosts import (
     PHYSIDE_HOSTS,
+    PUBLIC_HOSTS,
     request_hostname,
     is_bio_public_host,
     oauth_callback_uri,
@@ -391,7 +392,7 @@ class _Handler(BaseHTTPRequestHandler):
     """HTTP handler. Browser sessions resolve from cookie via ``runtime``."""
 
     runtime: StudioSessionRegistry
-    #: Shared catalogue / document root (list_document_summaries, etc.).
+    #: Operator-managed root for samples, shared packages, and workstation files.
     studio_root: Path
     _bound: BrowserStudioSession | None = None
     _set_cookie: str | None = None
@@ -642,7 +643,7 @@ class _Handler(BaseHTTPRequestHandler):
         if not apex:
             return False
         self.send_response(HTTPStatus.MOVED_PERMANENTLY)
-        self.send_header("Location", f"https://{apex}{self.path}")
+        self.send_header("Location", self._https_location(apex))
         self.send_header("Cache-Control", "public, max-age=300")
         self.end_headers()
         return True
@@ -822,11 +823,29 @@ class _Handler(BaseHTTPRequestHandler):
     def session(self) -> EditSession:
         return self._studio().editor
 
+    def _isolated_workspace(self) -> bool:
+        from .studio_profile import is_demo_profile
+
+        host = request_hostname(self.headers.get("Host"))
+        return is_demo_profile() or host in PUBLIC_HOSTS or host == "drones.physide.org"
+
     @property
     def workspace(self) -> Path:
-        # Catalogue/document browser stays on the studio root; kit writes use
-        # the per-browser session workspace via DesignSession / fab routes.
+        if self._isolated_workspace():
+            return self.session_workspace
         return self.studio_root
+
+    def _workspace_file(self, value: str | Path) -> Path:
+        if not self._isolated_workspace():
+            return Path(value)
+        root = self.session_workspace.resolve()
+        try:
+            path = (root / value).resolve()
+        except (OSError, RuntimeError, TypeError, ValueError) as exc:
+            raise EditorError("Choose a valid file in this Studio session.") from exc
+        if not path.is_relative_to(root):
+            raise EditorError("Choose a file in this Studio session.")
+        return path
 
     @property
     def session_workspace(self) -> Path:
@@ -1821,6 +1840,12 @@ class _Handler(BaseHTTPRequestHandler):
             return self.headers.get("X-Forwarded-Proto", "").strip().lower()
         return ""
 
+    def _https_location(self, host: str) -> str:
+        target = urlsplit(self.path)
+        path = url_quote(target.path or "/", safe="/%:@!$&'()*+,;=")
+        query = url_quote(target.query, safe="/%?:@!$&'()*+,;=[]")
+        return f"https://{host}{path}" + (f"?{query}" if query else "")
+
     def _public_transport(self) -> bool:
         host = self._public_site_host()
         if not host or self._proxy_scheme() != "http":
@@ -1828,12 +1853,8 @@ class _Handler(BaseHTTPRequestHandler):
         if self.command not in {"GET", "HEAD"}:
             self._send(b"Use HTTPS for this request.", "text/plain", 403)
             return False
-        parsed = urlparse(self.path)
-        destination = f"https://{host}{parsed.path or '/'}"
-        if parsed.query:
-            destination += "?" + parsed.query
         self.send_response(HTTPStatus.PERMANENT_REDIRECT)
-        self.send_header("Location", destination)
+        self.send_header("Location", self._https_location(host))
         self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Length", "0")
         self.end_headers()
@@ -3676,9 +3697,9 @@ class _Handler(BaseHTTPRequestHandler):
                 document_id = body.get("document_id") or body.get("name")
                 path_value = body.get("path")
                 if path_value:
-                    target = Path(path_value)
+                    target = self._workspace_file(path_value)
                 elif document_id:
-                    target = self.workspace / "designs" / f"{document_id}.json"
+                    target = self._workspace_file(self.workspace / "designs" / f"{document_id}.json")
                 else:
                     raise EditorError("document_id or path is required")
                 if not target.is_file():
@@ -3700,7 +3721,7 @@ class _Handler(BaseHTTPRequestHandler):
                 position = body.get("position_m") or (0.0, 0.0, 0.0)
                 rotation = body.get("rotation_deg") or (0.0, 0.0, 0.0)
                 instance_id = self.session.import_step(
-                    body["path"],
+                    str(self._workspace_file(body["path"])),
                     instance_id=body.get("instance_id"),
                     part_id=body.get("part_id"),
                     position_m=(
@@ -4020,7 +4041,7 @@ class _Handler(BaseHTTPRequestHandler):
                 position = body.get("position_m") or (0.0, 0.0, 0.0)
                 rotation = body.get("rotation_deg") or (0.0, 0.0, 0.0)
                 instance_id = self.session.add_subassembly(
-                    body["path"],
+                    str(self._workspace_file(body["path"])),
                     instance_id=body.get("instance_id"),
                     module_id=body.get("module_id"),
                     position_m=(
@@ -4175,9 +4196,13 @@ class _Handler(BaseHTTPRequestHandler):
                 from .project import ProjectSession, load_project, project_root
 
                 project_id = body["project_id"]
-                path = project_root(self.workspace) / f"{project_id}.json"
-                session = ProjectSession(load_project(path), self.workspace)
-                return self._json(session.compare(body["before_id"], body["after_id"]))
+                workspace = self.workspace
+                path = self._workspace_file(project_root(workspace) / f"{project_id}.json")
+                before_id, after_id = body["before_id"], body["after_id"]
+                for document_id in (before_id, after_id):
+                    self._workspace_file(workspace / "designs" / f"{document_id}.json")
+                session = ProjectSession(load_project(path), workspace)
+                return self._json(session.compare(before_id, after_id))
             if route == "/api/snapshot":
                 import base64
 

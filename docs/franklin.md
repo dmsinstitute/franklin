@@ -190,7 +190,9 @@ research stages and links to the current drone design in the Hardware
 Repository. The roadmap distinguishes design targets from physical results.
 
 Each browser gets a cookie-scoped `EditSession` (`franklin_sid`); mutations stay
-on the server. Typical layout: catalogue and workbench stages on the left,
+on the server. In the hosted demo, saved designs, uploads, and generated files
+belong to the current browser session. Use local Studio for designs you need to
+reopen across server restarts. Typical layout: catalogue and workbench stages on the left,
 viewport in the centre, properties and joint motion on the right, timeline /
 validation / terminal / sim results along the bottom. Stages include Assembly,
 Mechanical, Electronics, Requirements, System graph, and Build. Chrome is

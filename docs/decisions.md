@@ -1,5 +1,12 @@
 # Architecture decisions
 
+## Hosted Studio workspace
+
+Use a browser-scoped workspace for files created or opened in the hosted
+editor. Keep packaged samples and the operator-managed catalog available
+through their own routes. Local Studio keeps access to the configured
+workstation workspace and explicitly selected local files.
+
 ## PhysIDE Drones design workspace
 
 Use one browser-side parameter project as the source for the preview,
