@@ -43,4 +43,9 @@ Active development. All simulations and checks report explicit fidelity (`declar
 
 ## License
 
-Project license pending.
+Franklin and PhysIDE Drones source code are licensed under [Apache-2.0](LICENSE).
+
+Bundled third-party assets retain their own licenses. See the license files
+alongside [IBM Plex and Syne](src/physical_agent/hardware/static/fonts/),
+[xterm.js](src/physical_agent/hardware/static/claude/), and
+[model-viewer](src/physical_agent/hardware/static/quadcopter-concept/).
