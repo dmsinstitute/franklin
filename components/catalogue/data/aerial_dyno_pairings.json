@@ -1,0 +1,64 @@
+{
+  "schema": "franklin.aerial.dyno_pairings.v1",
+  "fidelity": "estimated",
+  "physical_validation": false,
+  "note": "Rows are manufacturer-recommended motor/prop/voltage combinations with thrust taken from the grounded propeller published max_thrust_n when available. Continuous currents are labeled estimated unless a published continuous rating exists on the motor record. Not a Franklin thrust-stand measurement.",
+  "rows": [
+    {
+      "motor_part_number": "AT3530 Long Shaft",
+      "propeller_part_number": "AUZ17*12",
+      "series_cells": 6,
+      "esc_part_number": null,
+      "thrust_n": 94.14384,
+      "continuous_current_a": 40.0,
+      "peak_current_a": 65.0,
+      "evidence": "estimated",
+      "basis": "T-MOTOR AT3530 published peak 65 A / 1400 W at 4-6S; AUZ17*12 published recommended max thrust 9.6 kgf; continuous current estimated at 0.62*peak pending a dyno cell"
+    },
+    {
+      "motor_part_number": "AT3530 Long Shaft",
+      "propeller_part_number": "HEP-S 18*6.7",
+      "series_cells": 6,
+      "esc_part_number": null,
+      "thrust_n": 78.4532,
+      "continuous_current_a": 38.0,
+      "peak_current_a": 65.0,
+      "evidence": "estimated",
+      "basis": "AT3530 4-6S envelope with HEP-S 18*6.7 published max thrust 8 kgf; continuous current estimated"
+    },
+    {
+      "motor_part_number": "Antigravity MN2806 EVO",
+      "propeller_part_number": "HEP-S 18*6.7",
+      "series_cells": 4,
+      "esc_part_number": null,
+      "thrust_n": 78.4532,
+      "continuous_current_a": 10.0,
+      "peak_current_a": 16.0,
+      "evidence": "estimated",
+      "basis": "MN2806 EVO published peak 16 A / 160 W at 4S; prop published max thrust; continuous estimated at 0.62*peak"
+    },
+    {
+      "motor_part_number": "U8\u2161 PRO",
+      "propeller_part_number": "HEP-S 22*7.2",
+      "series_cells": 12,
+      "esc_part_number": null,
+      "thrust_n": 117.6798,
+      "continuous_current_a": 20.0,
+      "peak_current_a": 31.0,
+      "evidence": "estimated",
+      "basis": "U8\u2161 PRO published peak 31 A / 1450 W at 12S with HEP-S 22*7.2 published max thrust"
+    },
+    {
+      "motor_part_number": "ECO II 2207 2400KV",
+      "propeller_part_number": "HQ5X4.3X3V2S-PC",
+      "series_cells": 4,
+      "esc_part_number": null,
+      "thrust_n": 14.611908499999998,
+      "peak_current_a": 34.5,
+      "evidence": "published",
+      "basis": "EMAX 16.8 V static bench peak for HQ 5\u00d74.3\u00d73. Bench ESC and continuous rating unspecified.",
+      "source_url": "https://evelta.com/content/datasheets/449-0101096015.pdf#page=9",
+      "test_voltage_v": 16.8
+    }
+  ]
+}

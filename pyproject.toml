@@ -1,0 +1,84 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physical-agent-platform"
+version = "0.1.0"
+description = "A deterministic, agent-native physical engineering platform"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "pydantic>=2.10,<3",
+  "PyYAML>=6.0,<7",
+]
+
+[project.optional-dependencies]
+agent = ["mcp>=1.28,<2"]
+cad = ["cadquery>=2.4,<3"]
+simulation = ["mujoco>=3.2,<4"]
+# Franklin Nano lives under modules/nano and is a separate top-level package
+# (franklin_nano). Nothing in src/physical_agent imports it, so Franklin Core
+# runs unchanged whether or not this extra is installed.
+nano = ["numpy>=1.26", "scipy>=1.11"]
+# Franklin Bio lives under modules/bio as the top-level package franklin_bio.
+# Independent of both Core and Nano; tests enforce all three directions.
+bio = ["numpy>=1.26", "scipy>=1.11"]
+# Franklin Neuro lives under modules/neuro as franklin_neuro.
+neuro = ["numpy>=1.26", "scipy>=1.11"]
+# Franklin Interface lives under modules/interface as franklin_interface.
+# Transducer-search extra; Core must not import it.
+interface = ["numpy>=1.26"]
+dev = [
+  "pytest>=8.3,<9",
+  "pytest-cov>=6,<7",
+  "ruff>=0.11,<1",
+]
+
+[project.scripts]
+pa = "physical_agent.cli:main"
+franklin-mcp = "physical_agent.mcp_server:main"
+fel = "physical_agent.fel.cli:main"
+franklin-bio = "franklin_bio.cli:main"
+franklin-interface = "franklin_interface.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+physical_agent = [
+  "hardware/static/fonts/*",
+  "hardware/static/site/*",
+  "hardware/static/drones/*",
+  "hardware/static/thumbs/builders/*",
+  "hardware/static/thumbs/library/*",
+  "hardware/static/thumbs/manifest.json",
+  "hardware/static/library/*",
+]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers"
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+markers = [
+  "slow: exercises the MuJoCo engine end to end (seconds, not milliseconds)",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.coverage.run]
+branch = true
+source = ["physical_agent"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+

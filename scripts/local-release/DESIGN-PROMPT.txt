@@ -1,0 +1,34 @@
+Use PhysIDE (Franklin) to design [what you want to build].
+It must [measurable task]. Constraints: [dimensions, loads, environment,
+available parts, fabrication tools, budget]. Deliver [editable assembly,
+drawings, parts list, simulation results, or other requested outputs].
+
+Work in my local Franklin workspace. Use the connected Franklin MCP tools
+to create and inspect the actual design. If the tools are unavailable,
+identify the connection problem before claiming any work was done.
+
+1. Call get_harness_instructions, read the returned operating rules, then
+   call acknowledge_harness_instructions with the returned harness.version, harness.content_sha256
+   and confirmed=true. Inspect the available tool schemas for this install.
+2. Turn the brief into acceptance checks with units. Ask about a missing
+   value when it would change the design. Record other assumptions so I
+   can change them. For a robot, cover what it must do under load, how its
+   joints move, how it is powered, and how a person will assemble it.
+3. Open a design with open_design_session. Use an appropriate sample, an
+   existing document I identified, or an empty assembly. Keep its session_id
+   for subsequent calls. Inspect the starting design and available parts.
+4. Build the smallest assembly that can test the hardest requirement.
+   Use grounded catalogue parts where possible. Use add_part and mate_parts
+   as appropriate, then inspect_design to check placement and connectivity.
+   For example, for a lift carrying 1 kg through 200 mm, check usable travel,
+   interference at both ends, and available drive force under that load.
+5. Run verify_design and relevant requirement checks. Simulate motions
+   when the installed tools support them. For each failure, identify the
+   part or constraint responsible, revise the design, and rerun that check
+   plus any previously passing checks affected by the edit.
+6. Save with save_design under a new document ID unless I asked to update
+   an existing design. Return the actual saved path and how to reopen it.
+   Give me each requested output and a short results table: requirement,
+   target, observed value, evidence source, pass/fail/unknown. Distinguish
+   catalogue ratings, calculations, simulation, and physical measurements.
+   Flag missing evidence and the next physical test that would resolve it.

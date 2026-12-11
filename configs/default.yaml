@@ -1,0 +1,22 @@
+schema_version: "1.0"
+capability_tier: A
+private_by_default: true
+random_seed: 20260725
+artifact_root: artifacts
+run_root: runs
+allowed_output_roots:
+  - artifacts
+  - runs
+allowed_adapters:
+  - analytic_cad
+  - deterministic_physics
+  - trace_tutorial
+  - internal_dataset
+deny_goal_terms:
+  - weapon
+  - targeting
+  - autonomous engagement
+  - explosive fabrication
+  - chemical weapon
+  - biological weapon
+

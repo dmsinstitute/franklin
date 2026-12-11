@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The PhysIDE robotics roadmap starts with a sub-250 g drone and continues through a small drone, shared actuators, a wheeled robot dog, and a humanoid.">
+  <title>Robotics roadmap · PhysIDE</title>
+  <link rel="canonical" href="https://physide.org/roadmap">
+  <link rel="stylesheet" href="/static/site/physide.css">
+  <style>
+    .roadmap-main { max-width: 61rem; }
+    .roadmap-head .lede { max-width: 43rem; }
+    .roadmap-current {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: clamp(1rem, 3vw, 2.5rem);
+      align-items: center;
+    }
+    .roadmap-current figure {
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+    .roadmap-current img { display: block; width: 100%; height: auto; }
+    .roadmap-current figcaption { padding: .65rem .85rem; font-size: .86rem; color: var(--muted); }
+    .roadmap-list { margin: 0; padding: 0 0 0 1.65rem; }
+    .roadmap-list li { padding: 1.25rem 0 1.35rem .5rem; border-top: 1px solid var(--rule); }
+    .roadmap-list li::marker { color: var(--muted); font-size: .9rem; font-weight: 600; }
+    .roadmap-list h2 { margin: 0 0 .55rem; }
+    .roadmap-list p { margin: .4rem 0 0; }
+    .roadmap-list .milestone { color: var(--muted); }
+    .roadmap-notes { margin-top: .7rem; }
+    .roadmap-notes p { max-width: 70ch; }
+    @media (max-width: 42rem) {
+      .roadmap-current { grid-template-columns: minmax(0, 1fr); }
+      .roadmap-list { padding-left: 1.2rem; }
+    }
+  </style>
+</head>
+<body class="public-site">
+<header class="site-head">
+  <a class="wordmark" href="/">PhysIDE</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/studio">Studio</a>
+    <a href="/designs">Designs</a>
+    <a href="/roadmap" aria-current="page">Roadmap</a>
+    <a href="/setup">Setup</a>
+  </nav>
+</header>
+<main class="site-main roadmap-main">
+  <div class="section-head roadmap-head">
+    <h1>Robotics roadmap</h1>
+    <p class="lede">The PhysIDE roadmap starts with two recreational camera drones, then builds toward a wheeled robot dog and a humanoid. We’ll test shared actuators and an arm on the bench before putting them on the ground robots.</p>
+  </div>
+  <ol class="roadmap-list">
+    <li id="extra-small-drone">
+      <p class="section-label">Current project</p>
+      <h2>Extra Small Drone v0.1</h2>
+      <p>A recreational camera quadcopter with a target of less than 250 g ready to fly, including the battery and camera. Preliminary sizing and placement checks are underway.</p>
+      <p class="milestone"><strong>Next milestone.</strong> Finish the layout, verify the propulsion and power system on the bench, then weigh the complete build before flight.</p>
+    </li>
+    <li id="drone">
+      <div class="roadmap-current">
+        <div>
+          <h2>Small Drone v0.1</h2>
+          <p>Wren-4 is a larger, repairable camera quadcopter. Its existing design is verified in CAD and has yet to be built or flown.</p>
+          <p class="milestone"><strong>Milestone.</strong> Build it, fly it, and compare measured flight time with the prediction.</p>
+          <p><a href="/package/wren-4">View Small Drone v0.1</a></p>
+        </div>
+        <figure>
+          <img src="/static/designs/wren-4-preview.webp" width="770" height="480" alt="CAD assembly of Small Drone v0.1 with four propellers and a camera mount">
+          <figcaption>Small Drone v0.1 · CAD preview</figcaption>
+        </figure>
+      </div>
+    </li>
+    <li id="actuators">
+      <h2>Actuator bench</h2>
+      <p>Bench-test a family of interchangeable actuators for the arm and ground robots. Use commercial units as a baseline and evaluate lower-cost prototypes against the same measurements.</p>
+      <p class="milestone"><strong>Milestone.</strong> Measure torque, speed, efficiency, heat under load, and durability.</p>
+    </li>
+    <li id="arm">
+      <h2>Bench-mounted arm</h2>
+      <p>Build an arm and gripper for lab and workshop tasks. The design target is to lift 10 kg at 0.6 m reach. The same arm is intended to mount on the dog and later on the humanoid.</p>
+      <p class="milestone"><strong>Milestone.</strong> Repeat the target lift and measure temperatures under sustained load.</p>
+    </li>
+    <li id="dog">
+      <h2>Wheeled robot dog</h2>
+      <p>Develop a four-legged base that rolls on smooth floors and steps over obstacles. The base is intended for inspection and robotics research, with room to carry the arm later.</p>
+      <p class="milestone"><strong>Milestone.</strong> Walk, roll, and climb stairs on a test course while carrying a dummy payload.</p>
+    </li>
+    <li id="dog-with-arm">
+      <h2>Dog with an arm</h2>
+      <p>Mount the bench-tested arm on the dog to work on fetching, carrying, and opening doors. Use teleoperation for early tests.</p>
+      <p class="milestone"><strong>Milestone.</strong> Pick up an object, carry it along a test route, and set it down. Test door opening separately.</p>
+    </li>
+    <li id="centaur">
+      <h2>Centaur prototype</h2>
+      <p>Add a torso and two arms to the wheeled base. This lets us test the humanoid&rsquo;s upper body on a stable platform.</p>
+      <p class="milestone"><strong>Milestone.</strong> Complete two-handed lifting and carrying tasks on a test course.</p>
+    </li>
+    <li id="humanoid">
+      <h2>Humanoid</h2>
+      <p>Move the tested upper body onto a two-legged base. The research goal is to carry objects and handle tools in spaces built for people. The design target is a 10 kg payload per arm.</p>
+      <p class="milestone"><strong>Milestone.</strong> Demonstrate walking and balance with a load on flat ground and gentle slopes.</p>
+    </li>
+  </ol>
+  <section class="home-band roadmap-notes" aria-labelledby="evidence-title">
+    <h2 id="evidence-title">Shared hardware and design evidence</h2>
+    <p>The ground robots are planned around swappable arms, heads, legs, wheels, batteries, and computers. A common mechanical, power, and data interface will let the same arm move from the bench to the dog and later to the humanoid. Each configuration will carry its own version and test results.</p>
+    <p>Franklin helps explore design trade-offs and run engineering checks before each build. Planned stages depend on the results of earlier tests. Published designs and their evidence are available in the <a href="/designs">PhysIDE Hardware Repository</a>.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>Franklin does not purchase parts, actuate hardware, or claim physical
+    validation it has not been given. A passing gate is a statement about
+    software checks, not about a machine that exists.</p>
+</footer>
+</body>
+</html>

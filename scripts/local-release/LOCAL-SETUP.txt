@@ -1,0 +1,107 @@
+# Franklin Studio local setup for people and coding agents
+
+Use a fresh directory on Linux or macOS. Install uv first if needed using
+https://docs.astral.sh/uv/getting-started/installation/ . Allow several GB
+for the CAD and simulation dependencies. The first install needs internet.
+
+## Download
+
+    curl -fL https://physide.org/static/studio-install.zip -o franklin-local.zip
+    unzip franklin-local.zip
+    cd franklin-local
+
+For a one-command install and launch after extracting, run `sh start-local.sh`.
+The launcher loads Franklin’s operating rules and starts the server locally.
+
+## Install
+
+    uv venv --python 3.12
+    uv pip install --python .venv/bin/python -e '.[cad,simulation]'
+
+## Verify the geometry and physics engines
+
+    .venv/bin/python -c 'import cadquery as cq, mujoco as mj; assert cq.Workplane().box(1,1,1).val().Volume() > 0; m=mj.MjModel.from_xml_string("<mujoco/>"); d=mj.MjData(m); mj.mj_step(m,d); assert d.time > 0; print("CAD and MuJoCo ready")'
+
+## Start the editor
+
+    sh start-local.sh
+
+Leave that process running and open http://127.0.0.1:8788/studio .
+Load a sample to start editing. Stop the server with Ctrl+C.
+For subsequent launches, run the start command from the extracted directory.
+For a coding agent, report success after the engine check passes and the
+editor URL returns HTTP 200. Report the actual error if either step fails.
+
+This download contains the core Studio editor, packaged parts, and local
+CAD and simulation dependencies declared in pyproject.toml. Hosted accounts
+and optional science modules are separate. For sharing across the internet,
+open https://physide.org/studio and use Share live view.
+
+## Connect a coding agent to Franklin
+
+From the extracted franklin-local directory, install the MCP server extra:
+
+    uv pip install --python .venv/bin/python -e '.[agent,cad,simulation]'
+
+Configure a local stdio MCP server in your agent. Use the absolute path to
+.venv/bin/franklin-mcp as its executable and the extracted directory as its
+working directory. Then paste DESIGN-PROMPT.txt into the agent, filling in
+the brackets with your brief. Online copy: https://physide.org/static/DESIGN-PROMPT.txt
+
+## Use your own AI in the editor chat
+
+The normal launcher uses Claude Code in the Studio AI chat when it is installed.
+For other providers, select one with a command below. Then select AI and enter your goal.
+To change the provider, stop the local server with Ctrl+C and relaunch.
+
+ChatGPT: install a current OpenAI Codex CLI, run `codex login`, and select
+Sign in with ChatGPT using your eligible account. Check `codex login status`
+says ChatGPT. Then run:
+
+    sh start-local.sh --chatgpt
+
+The local server invokes your signed-in Codex CLI for model requests. Design
+prompts and proposal context go to OpenAI and use your account allowance.
+
+Local AI: start Ollama or the LM Studio local server and load a model that
+supports OpenAI-style tool calling. Replace MODEL_ID with its exact ID:
+
+    sh start-local.sh --ollama MODEL_ID
+    sh start-local.sh --lm-studio MODEL_ID
+
+Ollama uses localhost:11434 and LM Studio uses localhost:1234. Requests from
+these launcher options go to your machine without an API key. For a custom
+OpenAI-compatible server, set FRANKLIN_LLM_URL to its /v1 base URL and
+FRANKLIN_LLM_MODEL to its model ID before launching. For authenticated
+endpoints set FRANKLIN_LLM_API_KEY in the server environment.
+
+## Use Claude Code in Studio AI
+
+Install Claude Code from https://code.claude.com/docs/en/setup . Launch Studio
+from the extracted folder with `sh start-local.sh`. Studio uses your existing
+Claude Code sign-in, so you can send a goal immediately if you're signed in.
+
+To sign in from Studio, choose AI → Sign in with Google for Claude and follow
+the prompt to Continue with Google on Anthropic's page. When the terminal
+confirms sign-in, click Return to Studio chat. Type your goal in the regular
+AI prompt box, then click Propose or Build from goal. The local Studio
+invokes Claude Code and uses Franklin's local tool harness to check and stage
+design proposals. Review the preview and click Apply to update your design.
+
+Open Claude terminal starts a separate interactive session with the Franklin
+MCP tools. Claude authentication stays on your computer. Model requests go
+to the provider configured in your local Claude Code installation. Leave the
+Studio launcher running while using it and stop it with Ctrl+C.
+
+The indoor-hover-quadcopter sample is a simulation reference. The
+radio/GNSS data connections and physical harness routing remain unresolved.
+
+## Update an existing installation
+
+In the local Studio toolbar, choose Settings → Check for Studio updates.
+Save your open designs before accepting a restart. Studio downloads the
+changed application files, verifies their checksums, and reloads itself.
+Saved designs, workspace files, and Claude Code's own sign-in stay local.
+
+To restore the previous application files, close Studio and run
+`python studio-update.py rollback` from this installation directory.

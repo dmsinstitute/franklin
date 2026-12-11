@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quadcopter concept · PhysIDE</title>
+<script type="module" src="./model-viewer-4.4.0.min.js"></script>
+<link rel="stylesheet" href="/static/site/physide.css">
+</head>
+<body class="public-site">
+<header class="site-head">
+  <a class="wordmark" href="/">PhysIDE</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/studio">Studio</a>
+    <a href="/designs">Designs</a>
+    <a href="/setup">Setup</a>
+  </nav>
+</header>
+<main class="site-main concept-main">
+  <div class="section-head">
+  <h1>Quadcopter concept</h1>
+  <p class="lede">An exterior study with a satin enclosure and a recessed camera.</p>
+  </div>
+  <figure class="concept-figure">
+    <img id="render" src="./quadcopter.webp" alt="Three-quarter studio render of a satin-gray quadcopter with swept blades and graphite trim" width="1400" height="960">
+    <model-viewer id="viewer" hidden aria-label="Interactive quadcopter concept" camera-controls
+      camera-orbit="33deg 63deg auto" field-of-view="29deg" shadow-intensity="1.1" exposure="1.08"></model-viewer>
+  </figure>
+  <div class="actions">
+    <button class="button button-primary" id="inspect" type="button" aria-pressed="false">Inspect in 3D</button>
+    <a href="./quadcopter.glb" download>Download 3D model</a>
+    <a href="/studio?sample=indoor-hover-quadcopter">Open hover simulation reference</a>
+  </div>
+  <p>The concept shows exterior styling. The hover simulation applies to the Studio assembly. Its cable routing and radio/GNSS data connections are unresolved.</p>
+</main>
+<footer class="site-footer"></footer>
+<script>
+  const button = document.querySelector("#inspect");
+  const viewer = document.querySelector("#viewer");
+  const render = document.querySelector("#render");
+  button.addEventListener("click", () => {
+    const inspecting = viewer.hidden;
+    if (inspecting && !viewer.hasAttribute("src")) viewer.setAttribute("src", "./quadcopter.glb");
+    viewer.hidden = !inspecting;
+    render.hidden = inspecting;
+    button.setAttribute("aria-pressed", String(inspecting));
+    button.textContent = inspecting ? "Show studio render" : "Inspect in 3D";
+  });
+</script>
+</body>
+</html>

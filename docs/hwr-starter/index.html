@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hardware Repository</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.6 system-ui, sans-serif; }
+    body { margin: 0 auto; max-width: 72rem; padding: 2rem 1.25rem; background: #10141a; color: #ebf0f6; }
+    h1, h2 { line-height: 1.15; }
+    a { color: #a6cbff; }
+    a:focus-visible { outline: 2px solid #a6cbff; outline-offset: 3px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,20rem),1fr)); gap: 1rem; margin-top: 1.25rem; }
+    article { overflow: hidden; border: 1px solid #344052; border-radius: .75rem; background: #19212b; }
+    img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: contain; background: #e7eaed; }
+    .details { padding: 1rem; }
+    h2 { margin: 0; }
+    p { margin: .55rem 0; }
+    .meta, #status { color: #b5c0cf; }
+    .actions { display: flex; gap: 1rem; flex-wrap: wrap; list-style: none; padding: 0; }
+    summary { cursor: pointer; }
+    output { display: block; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <h1 id="title">Hardware Repository</h1>
+  <nav aria-label="Repository resources"><a href="index.json">Catalog JSON</a> · <a href="hwr-spec.md">Hosting spec</a></nav>
+  <p id="status" role="status">Loading designs…</p>
+  <main id="designs" class="grid" aria-label="Hardware designs"></main>
+  <template id="tile">
+    <article>
+      <img loading="lazy" alt="">
+      <div class="details">
+        <h2></h2>
+        <p class="summary"></p>
+        <p class="meta"></p>
+        <p class="evidence"></p>
+        <ul class="actions"></ul>
+        <details><summary>Download checksum</summary><output></output></details>
+      </div>
+    </article>
+  </template>
+  <script type="module">
+    const status = document.querySelector("#status");
+    const indexURL = new URL("index.json", location.href);
+
+    function resource(value) {
+      const url = new URL(value, indexURL);
+      if (!["https:", "http:"].includes(url.protocol)) throw new Error("Invalid catalog URL");
+      return url.href;
+    }
+
+    function addLink(tile, label, url) {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.textContent = label;
+      link.href = resource(url);
+      item.append(link);
+      tile.querySelector(".actions").append(item);
+    }
+
+    try {
+      const response = await fetch(indexURL);
+      if (!response.ok) throw new Error("Index request failed");
+      const catalog = await response.json();
+      if (catalog.schema !== "physide.hwr.v0.1" || !Array.isArray(catalog.designs)) {
+        throw new Error("Unsupported catalog schema");
+      }
+      document.querySelector("#title").textContent = catalog.title;
+      document.title = catalog.title;
+      const designs = document.createDocumentFragment();
+      for (const design of catalog.designs) {
+        const tile = document.querySelector("#tile").content.cloneNode(true);
+        const image = tile.querySelector("img");
+        image.src = resource(design.preview.url);
+        image.alt = design.preview.alt;
+        tile.querySelector("h2").textContent = design.title;
+        tile.querySelector(".summary").textContent = design.summary;
+        tile.querySelector(".meta").textContent = [design.version, design.author].filter(Boolean).join(" · ");
+        tile.querySelector(".evidence").textContent = design.physical_validation
+          ? "Physical validation recorded in package" : "Physical validation pending";
+        if (design.page_url) addLink(tile, "Design page", design.page_url);
+        if (design.assembly_guide_url) addLink(tile, "Assembly guide", design.assembly_guide_url);
+        addLink(tile, "Download design", design.package.url);
+        tile.querySelector("output").textContent = `SHA-256 ${design.package.sha256} · ${design.package.bytes} bytes`;
+        designs.append(tile);
+      }
+      document.querySelector("#designs").append(designs);
+      status.textContent = catalog.designs.length ? "" : "No designs have been published.";
+    } catch {
+      status.textContent = "The catalog could not be loaded. Check index.json and serve this folder over HTTP.";
+    }
+  </script>
+</body>
+</html>

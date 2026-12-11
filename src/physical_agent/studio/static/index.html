@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <title>Franklin PIDE — Physical Development Environment</title>
+  <link rel="stylesheet" href="/studio.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand" aria-label="Franklin Physical Integrated Development Environment">
+        <span class="brand-mark">F</span><span class="brand-name">FRANKLIN PIDE</span><span class="brand-product">PHYSICAL DEVELOPMENT ENVIRONMENT</span>
+      </div>
+      <div class="project-crumb"><span>Physical programs</span><b>/</b><strong id="projectName">Planar reach transformation</strong><span class="branch">program/main</span></div>
+      <div class="spacer"></div>
+      <button type="button" class="command-trigger" id="btnCommand" title="Open command menu"><span>Search or run a command</span><kbd>⌘ K</kbd></button>
+      <div class="health" id="healthPill"><i></i><span>connecting</span></div>
+      <button type="button" class="icon-button" id="btnRuns" title="Open run history" aria-label="Open run history">↺</button>
+      <button type="button" class="primary run-button" id="btnDesign"><span>Compile + test</span><b>▶</b></button>
+    </header>
+
+    <div class="shell">
+      <nav class="rail" aria-label="Workspace">
+        <button class="rail-item" data-workspace="Specify" aria-label="Specify" title="Specify"><span>◎</span></button>
+        <button class="rail-item active" data-workspace="Model" aria-label="Physical model" title="Physical model"><span>◇</span></button>
+        <button class="rail-item" data-workspace="Compile" aria-label="Compile" title="Compile"><span>⇥</span></button>
+        <button class="rail-item" data-workspace="Test" aria-label="Test" title="Test"><span>✓</span></button>
+        <button class="rail-item" data-workspace="Debug" aria-label="Debug" title="Debug"><span>⌁</span></button>
+        <button class="rail-item" data-workspace="Artifacts" aria-label="Artifacts" title="Artifacts"><span>▱</span></button>
+        <div class="rail-spacer"></div>
+        <button class="rail-item" data-workspace="Safety" aria-label="Safety" title="Safety"><span>⌾</span></button>
+        <button class="rail-item" data-workspace="Settings" aria-label="Settings" title="Settings"><span>⚙</span></button>
+      </nav>
+
+      <aside class="left-panel" aria-label="Project definition">
+        <div class="panel-titlebar"><div><span class="eyebrow">ACTIVE PHYSICAL PROGRAM</span><h1 id="activeProjectTitle">Planar reach transformation</h1></div><span class="tag generated" id="projectStatus">COMPILED</span></div>
+        <div class="project-summary">
+          <div class="summary-visual" aria-hidden="true"><i class="arm-line one"></i><i class="arm-line two"></i><b></b><em></em></div>
+          <div><strong id="projectModelName">Bench target transformation</strong><span id="projectModelDetail">current state → target state · 22 parts</span></div>
+        </div>
+
+        <section class="panel-section">
+          <button class="section-heading" type="button" aria-expanded="true"><span>Physical program</span><b>−</b></button>
+          <div class="section-content">
+            <label class="field full"><span>Promptable specification</span><select id="goalSelect" aria-label="Load physical program specification"></select></label>
+            <label class="field full"><span>Goal ID</span><input id="goalId" value="planar_arm_custom"></label>
+            <p class="objective-copy">Transform the current bench state into a target state where the manipulator reaches the authored pose. Franklin compiles design parameters, geometry, robot models, tests, and a reviewable execution trace.</p>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <button class="section-heading" type="button" aria-expanded="true"><span>Target physical state</span><b>−</b></button>
+          <div class="section-content input-grid">
+            <label class="field"><span>X <small>m</small></span><input id="tx" type="number" step="0.01" value="0.28"></label>
+            <label class="field"><span>Y <small>m</small></span><input id="ty" type="number" step="0.01" value="0.05"></label>
+            <label class="field"><span>Z <small>m</small></span><input id="tz" type="number" step="0.01" value="0.05"></label>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <button class="section-heading" type="button" aria-expanded="true"><span>Compilation constraints</span><b>−</b></button>
+          <div class="section-content input-grid two">
+            <label class="field"><span>Initial L1 <small>m</small></span><input id="l1" type="number" step="0.01" value="0.08"></label>
+            <label class="field"><span>Initial L2 <small>m</small></span><input id="l2" type="number" step="0.01" value="0.08"></label>
+            <label class="field"><span>Max link <small>m</small></span><input id="lmax" type="number" step="0.01" value="0.22"></label>
+            <label class="field"><span>Joint limit <small>deg</small></span><input id="jlim" type="number" step="1" value="150"></label>
+          </div>
+          <div class="bound-note"><span>i</span> Available capabilities: parametric CAD, planar IK, structural MJCF, deterministic tests. Inputs normalize to SI.</div>
+        </section>
+
+        <section class="panel-section grow">
+          <button class="section-heading" type="button" aria-expanded="true"><span>Requirements</span><b id="requirementCount">3</b></button>
+          <div class="requirements" id="requirementsPane">
+            <div class="requirement"><i class="req-state"></i><div><strong>Target reach</strong><span id="reachRequirement">≥ 284.4 mm radial reach</span></div><em>TESTABLE</em></div>
+            <div class="requirement"><i class="req-state"></i><div><strong>Link bound</strong><span id="linkRequirement">50–220 mm per link</span></div><em>BOUND</em></div>
+            <div class="requirement"><i class="req-state"></i><div><strong>Joint envelope</strong><span id="jointRequirement">±150° per revolute joint</span></div><em>BOUND</em></div>
+          </div>
+        </section>
+        <div class="left-actions"><button type="button" id="btnPreview">Test proposal</button><button type="button" class="primary" id="btnDesignSecondary">Compile program</button></div>
+      </aside>
+
+      <main class="workspace">
+        <div class="workspace-toolbar">
+          <div class="view-tabs" role="tablist" aria-label="Workspace view">
+            <button class="active" role="tab" aria-selected="true" data-view="model">Physical model</button>
+            <button role="tab" aria-selected="false" data-view="evidence">Test evidence</button>
+            <button role="tab" aria-selected="false" data-view="trace">Compile trace</button>
+          </div>
+          <div class="toolbar-spacer"></div>
+          <label class="explode-control">Explode <input id="explode" type="range" min="0" max="100" value="0"></label>
+          <label class="explode-control">Zoom <input id="zoomSlider" type="range" min="0" max="100" value="50" aria-label="Viewport zoom"></label>
+          <button type="button" class="tool-button" id="btnTerrain" title="Show generated test environment" aria-pressed="false">Environment</button>
+          <button type="button" class="tool-button" id="btnReset" title="Reset camera">Reset view</button>
+          <button type="button" class="tool-button" id="btnFit" title="Fit model to view">Fit</button>
+        </div>
+
+        <section class="viewport" id="modelView" aria-label="Interactive assembly model">
+          <canvas id="viewer"></canvas>
+          <div class="scene-status"><span class="scene-status-dot"></span><div><b id="sceneLabel">GEOMETRY VIEW</b><small id="sceneAdapter">loading declared representation</small></div></div>
+          <div class="hud" id="hud">Loading verified scene…</div>
+
+          <!-- Generated test environment. Collapsed until asked for: most of
+               the time the subject is the machine, and ground that cannot be
+               turned off is ground in the way. -->
+          <div class="terrain-panel" id="terrainPanel" hidden>
+            <div class="terrain-head">
+              <span class="eyebrow">GENERATED TEST ENVIRONMENT</span>
+              <button type="button" class="terrain-close" id="btnTerrainClose" aria-label="Hide environment panel">×</button>
+            </div>
+            <label class="terrain-field"><span>Terrain</span>
+              <select id="terrainKind" aria-label="World kind"></select>
+            </label>
+            <label class="terrain-field"><span>Seed <b id="terrainSeedValue">1</b></span>
+              <input id="terrainSeed" type="range" min="0" max="63" step="1" value="1">
+            </label>
+            <label class="terrain-field"><span>Difficulty <b id="terrainDifficultyValue">0.50</b></span>
+              <input id="terrainDifficulty" type="range" min="0" max="100" step="1" value="50">
+            </label>
+            <div class="terrain-actions">
+              <button type="button" class="tool-button" id="btnTerrainReroll" title="Advance the seed">Reroll</button>
+              <button type="button" class="tool-button" id="btnTerrainClear" title="Hide generated ground">Remove</button>
+              <label class="terrain-toggle"><input id="terrainShowSpawn" type="checkbox" checked> Spawn marker</label>
+            </div>
+            <p class="terrain-notes" id="terrainNotes">Choose a terrain to generate.</p>
+            <dl class="terrain-stats" id="terrainStats"></dl>
+          </div>
+
+          <div class="axis-widget" aria-hidden="true"><b>Z</b><i></i><span>X</span><em>Y</em></div>
+          <div class="viewer-help">DRAG TO ORBIT · SCROLL TO ZOOM</div>
+          <div class="scale-note">UNITS&nbsp; m <i></i> GRID&nbsp; 50 mm</div>
+        </section>
+
+        <section class="alternate-view" id="evidenceView" hidden>
+          <div class="alternate-header"><span class="eyebrow">PHYSICAL TEST EVIDENCE</span><h2>What supports this compiled program</h2><p>Every conclusion is tied to a deterministic test, versioned artifact, or explicitly missing evidence record.</p></div>
+          <div class="evidence-grid" id="evidenceGrid"></div>
+        </section>
+        <section class="alternate-view" id="traceView" hidden>
+          <div class="alternate-header"><span class="eyebrow">PHYSICAL COMPILATION TRACE</span><h2>Specify → compile → test → debug</h2><p>Design revisions, machine models, instructions, and datasets derive from this recorded sequence.</p></div>
+          <div class="large-trace" id="largeTrace"></div>
+        </section>
+
+        <section class="timeline-panel">
+          <div class="timeline-heading"><div><span class="eyebrow">COMPILE / DEBUG LOOP</span><strong id="timelineTitle">Deterministic program revisions</strong></div><span id="timelineSummary">Awaiting compile</span></div>
+          <div class="revision-list" id="revisionList"><p class="empty">Run a design to see propose → verify → repair.</p></div>
+        </section>
+      </main>
+
+      <aside class="right-panel" aria-label="Physical tests and evidence">
+        <div class="inspector-header"><div><span class="eyebrow">PHYSICAL TESTS</span><h2>Test results</h2></div><span class="verify-count" id="verifyCount">—</span></div>
+        <div class="verification-banner" id="verificationBanner"><i></i><div><strong>No result loaded</strong><span>Run validation to inspect findings.</span></div></div>
+        <div class="verify-list" id="verifyPane"><p class="empty">No findings yet.</p></div>
+        <section class="inspector-section"><div class="inspector-section-title"><span>Compiled parameters</span><small>source unit retained</small></div><div id="paramPane"><p class="empty">—</p></div></section>
+        <section class="inspector-section">
+          <div class="inspector-section-title"><span>Provenance</span><small>AUDITABLE</small></div>
+          <dl class="provenance">
+            <dt>Run</dt><dd><code id="runId">not created</code><button id="btnCopyRun" title="Copy run ID" aria-label="Copy run ID">⌘</button></dd>
+            <dt>Seed</dt><dd><code id="seedValue">43001</code></dd>
+            <dt>Proposal hash</dt><dd><code id="hashValue">pending</code></dd>
+            <dt>Human review</dt><dd><span class="tag review">REQUIRED</span></dd>
+          </dl>
+        </section>
+        <section class="inspector-section" id="artifactSection">
+          <div class="inspector-section-title"><span>Engineering package</span><small id="artifactPackageStatus">NO PACKAGE</small></div>
+          <div class="artifact-package" id="artifactPackage"><p class="empty">Generate an assembly to expose CAD and robot-model artifacts.</p></div>
+        </section>
+        <section class="inspector-section" id="pipelineSection"><div class="inspector-section-title"><span>PIDE pipeline</span><small>DECLARED</small></div><div class="fidelity-list" id="fidelityList"><div><span>Physical IR</span><b class="implemented">implemented</b></div><div><span>Compilation</span><b class="implemented">implemented</b></div><div><span>Deployment</span><b class="deferred">disconnected</b></div></div></section>
+      </aside>
+    </div>
+
+    <footer class="statusbar"><div class="status-main"><i></i><span id="statusText">PIDE ready</span></div><span id="runText"></span><div class="status-spacer"></div><span id="workspaceStats">Loading physical workspace…</span><span class="safety-lock">⌾ physical deployment disconnected</span></footer>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="runs-drawer" id="runsDrawer" aria-label="Program history" aria-hidden="true"><div class="drawer-header"><div><span class="eyebrow">PROGRAM HISTORY</span><h2>Compiled revisions</h2></div><button id="btnCloseRuns" aria-label="Close program history">×</button></div><div class="run-list" id="runList"><p class="empty">No compiled revisions yet.</p></div></aside>
+  <div class="command-backdrop" id="commandBackdrop" hidden>
+    <div class="command-menu" role="dialog" aria-modal="true" aria-label="Command menu">
+      <div class="command-input"><span>⌕</span><input id="commandInput" placeholder="Search commands…" autocomplete="off"><kbd>ESC</kbd></div>
+      <div class="command-results">
+        <button data-command="design"><span>▶</span><div><strong>Compile physical program</strong><small>Propose, test, debug, and export engineering artifacts</small></div><kbd>↵</kbd></button>
+        <button data-command="preview"><span>✓</span><div><strong>Test current proposal</strong><small>Run deterministic tests without creating a revision</small></div></button>
+        <button data-command="runs"><span>↺</span><div><strong>Open run history</strong><small>Load a previous verified session</small></div></button>
+        <button data-command="reset"><span>⌂</span><div><strong>Reset model view</strong><small>Return to the authored camera pose</small></div></button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/studio.js"></script>
+</body>
+</html>

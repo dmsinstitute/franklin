@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "id": "electronic_speed_controller_hobbywing_xrotor_40a",
+  "kind": "electronic_speed_controller",
+  "manufacturer": "Hobbywing",
+  "part_number": "XRotor 40A 6S BLDC",
+  "source_urls": [
+    "https://www.hobbywing.com/en/uploads/file/20221019/e1956d3f4f07c5da23c3652a53a20c8c.pdf#page=1"
+  ],
+  "status": "real_component",
+  "geometry": {
+    "frame": "component_origin",
+    "cad_file": null,
+    "mass_kg": 0.026,
+    "bounding_box_m": [
+      0.068,
+      0.025,
+      0.0087
+    ]
+  },
+  "interfaces": [],
+  "performance": {
+    "continuous_current_a": 40,
+    "peak_current_a": 60,
+    "min_series_cells": 2,
+    "max_series_cells": 6
+  },
+  "models": {
+    "cad": "missing",
+    "rigid_body": "estimated"
+  },
+  "provenance": {
+    "retrieved_on": "2026-12-07",
+    "physical_validation": false
+  }
+}

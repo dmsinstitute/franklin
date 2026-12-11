@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Customize hobby and classroom airframes, compare geometry, and export parts for your slicer.">
+  <title>PhysIDE Drones · Airframe configurator</title>
+  <link rel="stylesheet" href="/static/drones/workspace.css?v=3">
+  <script type="module" src="/static/drones/workspace.mjs?v=3"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="identity">
+    <span class="brand-mark" aria-hidden="true">✦</span>
+    <div><h1>PhysIDE <b>Drones</b></h1><p>Airframe configurator</p></div>
+  </div>
+  <div class="project-actions">
+    <button id="open" type="button">Open project</button>
+    <button id="save" type="button">Save project</button>
+    <a id="studio" href="https://physide.org/studio">Franklin Studio <span aria-hidden="true">↗</span></a>
+    <a href="https://dmsinstitute.org" data-dms-institute="nav">DMS Institute</a>
+    <input id="project-file" type="file" accept=".json,application/json" hidden>
+  </div>
+</header>
+<main class="workspace">
+  <aside class="side settings" aria-label="Design settings">
+    <div class="panel-heading">
+      <h2>Design settings</h2>
+      <button id="reset" type="button" class="quiet">Reset</button>
+    </div>
+    <div class="top-settings">
+      <fieldset class="categories">
+        <legend>Airframe</legend>
+        <label><input type="radio" name="category" value="fixed" checked>Fixed wing</label>
+        <label><input type="radio" name="category" value="hybrid">Hybrid</label>
+        <label><input type="radio" name="category" value="quad">Quadcopter</label>
+      </fieldset>
+      <label class="select-field" for="preset">Starting template</label>
+      <select id="preset"></select>
+    </div>
+    <div id="settings"></div>
+  </aside>
+  <section class="center" aria-labelledby="preview-heading">
+    <div class="toolbar">
+      <div class="preview-title"><h2 id="preview-heading">Airframe preview</h2><span id="dimensions"></span></div>
+      <div class="views" aria-label="Camera">
+        <button type="button" data-view="iso" aria-pressed="true">3D</button>
+        <button type="button" data-view="top" aria-pressed="false">Top</button>
+        <button type="button" data-view="side" aria-pressed="false">Side</button>
+      </div>
+    </div>
+    <div class="viewport">
+      <canvas id="viewport" tabindex="0" aria-label="Interactive airframe model. Use arrow keys to orbit and plus or minus to zoom."></canvas>
+      <div class="corner-label"><span></span><strong id="scene-mode">ASSEMBLY</strong></div>
+      <div class="zoom" aria-label="Zoom">
+        <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+        <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+      </div>
+    </div>
+    <div class="viewport-foot">
+      <label for="preview-part">View</label><select id="preview-part"><option value="">Assembled airframe</option></select>
+      <span id="part-size"></span>
+    </div>
+  </section>
+  <aside class="side results" aria-label="Design results">
+    <div class="panel-heading"><h2>Prepare &amp; export</h2><span id="part-count"></span></div>
+    <div class="result-section">
+      <div id="checks"></div>
+      <p class="subtle">Geometry prototypes. Joinery, slicer settings, component fit and flight behavior require validation.</p>
+      <button id="export" type="button" class="primary">Export STL package <span aria-hidden="true">↓</span></button>
+      <div class="output-links">
+        <button id="export-part" type="button" class="quiet">Download selected STL</button>
+        <a id="kit" href="https://physide.org/build-quote">Request a kit or print quote <span aria-hidden="true">↗</span></a>
+      </div>
+      <p id="status" role="status"></p>
+    </div>
+    <details id="analysis" open>
+      <summary>Analysis &amp; comparison</summary>
+      <div class="result-section detail-body">
+        <p class="subtle">Enter your measurements and assumptions to compare estimated performance.</p>
+        <div id="analysis-inputs"></div>
+        <div id="estimates"></div>
+        <details class="assumptions">
+          <summary>Model assumptions</summary>
+          <p>Uses a steady level-flight drag polar, air density of 1.225 kg/m³, and a span efficiency estimate of 0.75. Hover uses ideal actuator-disc power. Comparisons hold the entered mass and powertrain data constant. Speed sweeps exclude stall, stability, transition, losses, and prop–wing effects.</p>
+        </details>
+        <button id="compare" type="button" class="secondary">Compare revisions</button>
+        <div id="comparison" aria-live="polite"></div>
+        <button id="run-review" type="button" class="secondary">Run AI review</button>
+        <p id="review-status" class="subtle" role="status"></p>
+        <a id="review" href="https://physide.org/build-quote">Get a quote for AI-assisted review <span aria-hidden="true">↗</span></a>
+      </div>
+    </details>
+    <details>
+      <summary>Parts &amp; components</summary>
+      <div class="result-section detail-body"><ul id="bom"></ul></div>
+    </details>
+  </aside>
+</main>
+<noscript><p class="no-script">Enable JavaScript to use the configurator.</p></noscript>
+</body>
+</html>

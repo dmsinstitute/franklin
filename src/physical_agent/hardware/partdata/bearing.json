@@ -1,0 +1,1200 @@
+{
+ "parts": [
+  {
+   "id": "bearing_6000_2rs",
+   "name": "Bearing 6000-2RS",
+   "designation": "6000-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 10 x 26 x 8 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.01,
+    "outer": 0.026,
+    "width": 0.008
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 10 x 26 x 8 mm"
+  },
+  {
+   "id": "bearing_6001_2rs",
+   "name": "Bearing 6001-2RS",
+   "designation": "6001-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 12 x 28 x 8 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.012,
+    "outer": 0.028,
+    "width": 0.008
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 12 x 28 x 8 mm"
+  },
+  {
+   "id": "bearing_6002_2rs",
+   "name": "Bearing 6002-2RS",
+   "designation": "6002-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 15 x 32 x 9 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.015,
+    "outer": 0.032,
+    "width": 0.009
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 15 x 32 x 9 mm"
+  },
+  {
+   "id": "bearing_6003_2rs",
+   "name": "Bearing 6003-2RS",
+   "designation": "6003-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 17 x 35 x 10 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.017,
+    "outer": 0.035,
+    "width": 0.01
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 17 x 35 x 10 mm"
+  },
+  {
+   "id": "bearing_6004_2rs",
+   "name": "Bearing 6004-2RS",
+   "designation": "6004-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 20 x 42 x 12 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.02,
+    "outer": 0.042,
+    "width": 0.012
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 20 x 42 x 12 mm"
+  },
+  {
+   "id": "bearing_6005_2rs",
+   "name": "Bearing 6005-2RS",
+   "designation": "6005-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 25 x 47 x 12 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.025,
+    "outer": 0.047,
+    "width": 0.012
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 25 x 47 x 12 mm"
+  },
+  {
+   "id": "bearing_6006_2rs",
+   "name": "Bearing 6006-2RS",
+   "designation": "6006-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 30 x 55 x 13 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.03,
+    "outer": 0.055,
+    "width": 0.013
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 30 x 55 x 13 mm"
+  },
+  {
+   "id": "bearing_6007_2rs",
+   "name": "Bearing 6007-2RS",
+   "designation": "6007-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 35 x 62 x 14 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.035,
+    "outer": 0.062,
+    "width": 0.014
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 35 x 62 x 14 mm"
+  },
+  {
+   "id": "bearing_6008_2rs",
+   "name": "Bearing 6008-2RS",
+   "designation": "6008-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 40 x 68 x 15 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.04,
+    "outer": 0.068,
+    "width": 0.015
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 40 x 68 x 15 mm"
+  },
+  {
+   "id": "bearing_6009_2rs",
+   "name": "Bearing 6009-2RS",
+   "designation": "6009-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 45 x 75 x 16 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.045,
+    "outer": 0.075,
+    "width": 0.016
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 45 x 75 x 16 mm"
+  },
+  {
+   "id": "bearing_6010_2rs",
+   "name": "Bearing 6010-2RS",
+   "designation": "6010-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 50 x 80 x 16 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.05,
+    "outer": 0.08,
+    "width": 0.016
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 50 x 80 x 16 mm"
+  },
+  {
+   "id": "bearing_6011_2rs",
+   "name": "Bearing 6011-2RS",
+   "designation": "6011-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 55 x 90 x 18 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.055,
+    "outer": 0.09,
+    "width": 0.018
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 55 x 90 x 18 mm"
+  },
+  {
+   "id": "bearing_6012_2rs",
+   "name": "Bearing 6012-2RS",
+   "designation": "6012-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 60 x 95 x 18 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.06,
+    "outer": 0.095,
+    "width": 0.018
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 60 x 95 x 18 mm"
+  },
+  {
+   "id": "bearing_608_2rs",
+   "name": "Bearing 608-2RS",
+   "designation": "608-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 8 x 22 x 7 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.008,
+    "outer": 0.022,
+    "width": 0.007
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 8 x 22 x 7 mm"
+  },
+  {
+   "id": "bearing_609_2rs",
+   "name": "Bearing 609-2RS",
+   "designation": "609-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 9 x 24 x 7 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.009,
+    "outer": 0.024,
+    "width": 0.007
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 9 x 24 x 7 mm"
+  },
+  {
+   "id": "bearing_6200_2rs",
+   "name": "Bearing 6200-2RS",
+   "designation": "6200-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 10 x 30 x 9 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.01,
+    "outer": 0.03,
+    "width": 0.009
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 10 x 30 x 9 mm"
+  },
+  {
+   "id": "bearing_6201_2rs",
+   "name": "Bearing 6201-2RS",
+   "designation": "6201-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 12 x 32 x 10 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.012,
+    "outer": 0.032,
+    "width": 0.01
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 12 x 32 x 10 mm"
+  },
+  {
+   "id": "bearing_6202_2rs",
+   "name": "Bearing 6202-2RS",
+   "designation": "6202-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 15 x 35 x 11 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.015,
+    "outer": 0.035,
+    "width": 0.011
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 15 x 35 x 11 mm"
+  },
+  {
+   "id": "bearing_6203_2rs",
+   "name": "Bearing 6203-2RS",
+   "designation": "6203-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 17 x 40 x 12 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.017,
+    "outer": 0.04,
+    "width": 0.012
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 17 x 40 x 12 mm"
+  },
+  {
+   "id": "bearing_6204_2rs",
+   "name": "Bearing 6204-2RS",
+   "designation": "6204-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 20 x 47 x 14 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.02,
+    "outer": 0.047,
+    "width": 0.014
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 20 x 47 x 14 mm"
+  },
+  {
+   "id": "bearing_6205_2rs",
+   "name": "Bearing 6205-2RS",
+   "designation": "6205-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 25 x 52 x 15 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.025,
+    "outer": 0.052,
+    "width": 0.015
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 25 x 52 x 15 mm"
+  },
+  {
+   "id": "bearing_6206_2rs",
+   "name": "Bearing 6206-2RS",
+   "designation": "6206-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 30 x 62 x 16 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.03,
+    "outer": 0.062,
+    "width": 0.016
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 30 x 62 x 16 mm"
+  },
+  {
+   "id": "bearing_6207_2rs",
+   "name": "Bearing 6207-2RS",
+   "designation": "6207-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 35 x 72 x 17 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.035,
+    "outer": 0.072,
+    "width": 0.017
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 35 x 72 x 17 mm"
+  },
+  {
+   "id": "bearing_6208_2rs",
+   "name": "Bearing 6208-2RS",
+   "designation": "6208-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 40 x 80 x 18 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.04,
+    "outer": 0.08,
+    "width": 0.018
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 40 x 80 x 18 mm"
+  },
+  {
+   "id": "bearing_6209_2rs",
+   "name": "Bearing 6209-2RS",
+   "designation": "6209-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 45 x 85 x 19 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.045,
+    "outer": 0.085,
+    "width": 0.019
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 45 x 85 x 19 mm"
+  },
+  {
+   "id": "bearing_6210_2rs",
+   "name": "Bearing 6210-2RS",
+   "designation": "6210-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 50 x 90 x 20 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.05,
+    "outer": 0.09,
+    "width": 0.02
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 50 x 90 x 20 mm"
+  },
+  {
+   "id": "bearing_623_2rs",
+   "name": "Bearing 623-2RS",
+   "designation": "623-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 3 x 10 x 4 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.003,
+    "outer": 0.01,
+    "width": 0.004
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 3 x 10 x 4 mm"
+  },
+  {
+   "id": "bearing_624_2rs",
+   "name": "Bearing 624-2RS",
+   "designation": "624-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 4 x 13 x 5 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.004,
+    "outer": 0.013,
+    "width": 0.005
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 4 x 13 x 5 mm"
+  },
+  {
+   "id": "bearing_625_2rs",
+   "name": "Bearing 625-2RS",
+   "designation": "625-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 5 x 16 x 5 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.005,
+    "outer": 0.016,
+    "width": 0.005
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 5 x 16 x 5 mm"
+  },
+  {
+   "id": "bearing_626_2rs",
+   "name": "Bearing 626-2RS",
+   "designation": "626-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 6 x 19 x 6 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.006,
+    "outer": 0.019,
+    "width": 0.006
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 6 x 19 x 6 mm"
+  },
+  {
+   "id": "bearing_6300_2rs",
+   "name": "Bearing 6300-2RS",
+   "designation": "6300-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 10 x 35 x 11 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.01,
+    "outer": 0.035,
+    "width": 0.011
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 10 x 35 x 11 mm"
+  },
+  {
+   "id": "bearing_6301_2rs",
+   "name": "Bearing 6301-2RS",
+   "designation": "6301-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 12 x 37 x 12 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.012,
+    "outer": 0.037,
+    "width": 0.012
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 12 x 37 x 12 mm"
+  },
+  {
+   "id": "bearing_6302_2rs",
+   "name": "Bearing 6302-2RS",
+   "designation": "6302-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 15 x 42 x 13 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.015,
+    "outer": 0.042,
+    "width": 0.013
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 15 x 42 x 13 mm"
+  },
+  {
+   "id": "bearing_6303_2rs",
+   "name": "Bearing 6303-2RS",
+   "designation": "6303-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 17 x 47 x 14 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.017,
+    "outer": 0.047,
+    "width": 0.014
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 17 x 47 x 14 mm"
+  },
+  {
+   "id": "bearing_6304_2rs",
+   "name": "Bearing 6304-2RS",
+   "designation": "6304-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 20 x 52 x 15 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.02,
+    "outer": 0.052,
+    "width": 0.015
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 20 x 52 x 15 mm"
+  },
+  {
+   "id": "bearing_6305_2rs",
+   "name": "Bearing 6305-2RS",
+   "designation": "6305-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 25 x 62 x 17 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.025,
+    "outer": 0.062,
+    "width": 0.017
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 25 x 62 x 17 mm"
+  },
+  {
+   "id": "bearing_6306_2rs",
+   "name": "Bearing 6306-2RS",
+   "designation": "6306-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 30 x 72 x 19 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.03,
+    "outer": 0.072,
+    "width": 0.019
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 30 x 72 x 19 mm"
+  },
+  {
+   "id": "bearing_6307_2rs",
+   "name": "Bearing 6307-2RS",
+   "designation": "6307-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 35 x 80 x 21 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.035,
+    "outer": 0.08,
+    "width": 0.021
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 35 x 80 x 21 mm"
+  },
+  {
+   "id": "bearing_6308_2rs",
+   "name": "Bearing 6308-2RS",
+   "designation": "6308-2RS",
+   "standard": "ISO 15 deep-groove ball bearing, 40 x 90 x 23 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.04,
+    "outer": 0.09,
+    "width": 0.023
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 deep-groove ball bearing, 40 x 90 x 23 mm"
+  },
+  {
+   "id": "bearing_taper_30203",
+   "name": "Bearing 30203",
+   "designation": "30203",
+   "standard": "ISO 355 tapered roller bearing, 17 x 40 x 13.25 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.017,
+    "outer": 0.04,
+    "width": 0.01325
+   },
+   "procurement": "standard",
+   "order_as": "ISO 355 tapered roller bearing, 17 x 40 x 13.25 mm"
+  },
+  {
+   "id": "bearing_taper_30204",
+   "name": "Bearing 30204",
+   "designation": "30204",
+   "standard": "ISO 355 tapered roller bearing, 20 x 47 x 15.25 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.02,
+    "outer": 0.047,
+    "width": 0.01525
+   },
+   "procurement": "standard",
+   "order_as": "ISO 355 tapered roller bearing, 20 x 47 x 15.25 mm"
+  },
+  {
+   "id": "bearing_taper_30205",
+   "name": "Bearing 30205",
+   "designation": "30205",
+   "standard": "ISO 355 tapered roller bearing, 25 x 52 x 16.25 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.025,
+    "outer": 0.052,
+    "width": 0.01625
+   },
+   "procurement": "standard",
+   "order_as": "ISO 355 tapered roller bearing, 25 x 52 x 16.25 mm"
+  },
+  {
+   "id": "bearing_taper_30206",
+   "name": "Bearing 30206",
+   "designation": "30206",
+   "standard": "ISO 355 tapered roller bearing, 30 x 62 x 17.75 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.03,
+    "outer": 0.062,
+    "width": 0.01775
+   },
+   "procurement": "standard",
+   "order_as": "ISO 355 tapered roller bearing, 30 x 62 x 17.75 mm"
+  },
+  {
+   "id": "bearing_taper_32008",
+   "name": "Bearing 32008",
+   "designation": "32008",
+   "standard": "ISO 355 tapered roller bearing, 40 x 68 x 19 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.04,
+    "outer": 0.068,
+    "width": 0.019
+   },
+   "procurement": "standard",
+   "order_as": "ISO 355 tapered roller bearing, 40 x 68 x 19 mm"
+  },
+  {
+   "id": "bearing_thrust_51100",
+   "name": "Bearing 51100",
+   "designation": "51100",
+   "standard": "ISO 104 thrust ball bearing, 10 x 24 x 9 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.01,
+    "outer": 0.024,
+    "width": 0.009
+   },
+   "procurement": "standard",
+   "order_as": "ISO 104 thrust ball bearing, 10 x 24 x 9 mm"
+  },
+  {
+   "id": "bearing_thrust_51103",
+   "name": "Bearing 51103",
+   "designation": "51103",
+   "standard": "ISO 104 thrust ball bearing, 17 x 30 x 9 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.017,
+    "outer": 0.03,
+    "width": 0.009
+   },
+   "procurement": "standard",
+   "order_as": "ISO 104 thrust ball bearing, 17 x 30 x 9 mm"
+  },
+  {
+   "id": "bearing_thrust_51105",
+   "name": "Bearing 51105",
+   "designation": "51105",
+   "standard": "ISO 104 thrust ball bearing, 25 x 42 x 11 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.025,
+    "outer": 0.042,
+    "width": 0.011
+   },
+   "procurement": "standard",
+   "order_as": "ISO 104 thrust ball bearing, 25 x 42 x 11 mm"
+  },
+  {
+   "id": "bearing_thrust_51106",
+   "name": "Bearing 51106",
+   "designation": "51106",
+   "standard": "ISO 104 thrust ball bearing, 30 x 47 x 11 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.03,
+    "outer": 0.047,
+    "width": 0.011
+   },
+   "procurement": "standard",
+   "order_as": "ISO 104 thrust ball bearing, 30 x 47 x 11 mm"
+  },
+  {
+   "id": "bearing_thrust_51108",
+   "name": "Bearing 51108",
+   "designation": "51108",
+   "standard": "ISO 104 thrust ball bearing, 40 x 60 x 13 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.04,
+    "outer": 0.06,
+    "width": 0.013
+   },
+   "procurement": "standard",
+   "order_as": "ISO 104 thrust ball bearing, 40 x 60 x 13 mm"
+  },
+  {
+   "id": "bearing_needle_hk0608",
+   "name": "Bearing HK0608",
+   "designation": "HK0608",
+   "standard": "ISO 1206 needle roller bearing, 6 x 10 x 8 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.006,
+    "outer": 0.01,
+    "width": 0.008
+   },
+   "procurement": "standard",
+   "order_as": "ISO 1206 needle roller bearing, 6 x 10 x 8 mm"
+  },
+  {
+   "id": "bearing_needle_hk0810",
+   "name": "Bearing HK0810",
+   "designation": "HK0810",
+   "standard": "ISO 1206 needle roller bearing, 8 x 12 x 10 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.008,
+    "outer": 0.012,
+    "width": 0.01
+   },
+   "procurement": "standard",
+   "order_as": "ISO 1206 needle roller bearing, 8 x 12 x 10 mm"
+  },
+  {
+   "id": "bearing_needle_hk1210",
+   "name": "Bearing HK1210",
+   "designation": "HK1210",
+   "standard": "ISO 1206 needle roller bearing, 12 x 16 x 10 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.012,
+    "outer": 0.016,
+    "width": 0.01
+   },
+   "procurement": "standard",
+   "order_as": "ISO 1206 needle roller bearing, 12 x 16 x 10 mm"
+  },
+  {
+   "id": "bearing_needle_hk1512",
+   "name": "Bearing HK1512",
+   "designation": "HK1512",
+   "standard": "ISO 1206 needle roller bearing, 15 x 21 x 12 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.015,
+    "outer": 0.021,
+    "width": 0.012
+   },
+   "procurement": "standard",
+   "order_as": "ISO 1206 needle roller bearing, 15 x 21 x 12 mm"
+  },
+  {
+   "id": "bearing_needle_hk2016",
+   "name": "Bearing HK2016",
+   "designation": "HK2016",
+   "standard": "ISO 1206 needle roller bearing, 20 x 26 x 16 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.02,
+    "outer": 0.026,
+    "width": 0.016
+   },
+   "procurement": "standard",
+   "order_as": "ISO 1206 needle roller bearing, 20 x 26 x 16 mm"
+  },
+  {
+   "id": "bearing_angular_7200b",
+   "name": "Bearing 7200B",
+   "designation": "7200B",
+   "standard": "ISO 15 angular contact bearing, 10 x 30 x 9 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.01,
+    "outer": 0.03,
+    "width": 0.009
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 angular contact bearing, 10 x 30 x 9 mm"
+  },
+  {
+   "id": "bearing_angular_7201b",
+   "name": "Bearing 7201B",
+   "designation": "7201B",
+   "standard": "ISO 15 angular contact bearing, 12 x 32 x 10 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.012,
+    "outer": 0.032,
+    "width": 0.01
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 angular contact bearing, 12 x 32 x 10 mm"
+  },
+  {
+   "id": "bearing_angular_7202b",
+   "name": "Bearing 7202B",
+   "designation": "7202B",
+   "standard": "ISO 15 angular contact bearing, 15 x 35 x 11 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.015,
+    "outer": 0.035,
+    "width": 0.011
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 angular contact bearing, 15 x 35 x 11 mm"
+  },
+  {
+   "id": "bearing_angular_7204b",
+   "name": "Bearing 7204B",
+   "designation": "7204B",
+   "standard": "ISO 15 angular contact bearing, 20 x 47 x 14 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.02,
+    "outer": 0.047,
+    "width": 0.014
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 angular contact bearing, 20 x 47 x 14 mm"
+  },
+  {
+   "id": "bearing_angular_7206b",
+   "name": "Bearing 7206B",
+   "designation": "7206B",
+   "standard": "ISO 15 angular contact bearing, 30 x 62 x 16 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.03,
+    "outer": 0.062,
+    "width": 0.016
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15 angular contact bearing, 30 x 62 x 16 mm"
+  },
+  {
+   "id": "bearing_crossed_crb3010",
+   "name": "Bearing CRB3010",
+   "designation": "CRB3010",
+   "standard": "crossed roller bearing, 30 x 55 x 10 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.03,
+    "outer": 0.055,
+    "width": 0.01
+   },
+   "procurement": "standard",
+   "order_as": "crossed roller bearing, 30 x 55 x 10 mm"
+  },
+  {
+   "id": "bearing_crossed_crb4010",
+   "name": "Bearing CRB4010",
+   "designation": "CRB4010",
+   "standard": "crossed roller bearing, 40 x 65 x 10 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.04,
+    "outer": 0.065,
+    "width": 0.01
+   },
+   "procurement": "standard",
+   "order_as": "crossed roller bearing, 40 x 65 x 10 mm"
+  },
+  {
+   "id": "bearing_crossed_crb6013",
+   "name": "Bearing CRB6013",
+   "designation": "CRB6013",
+   "standard": "crossed roller bearing, 60 x 90 x 13 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.06,
+    "outer": 0.09,
+    "width": 0.013
+   },
+   "procurement": "standard",
+   "order_as": "crossed roller bearing, 60 x 90 x 13 mm"
+  },
+  {
+   "id": "bearing_crossed_crb8016",
+   "name": "Bearing CRB8016",
+   "designation": "CRB8016",
+   "standard": "crossed roller bearing, 80 x 120 x 16 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.08,
+    "outer": 0.12,
+    "width": 0.016
+   },
+   "procurement": "standard",
+   "order_as": "crossed roller bearing, 80 x 120 x 16 mm"
+  },
+  {
+   "id": "bearing_crossed_crb10020",
+   "name": "Bearing CRB10020",
+   "designation": "CRB10020",
+   "standard": "crossed roller bearing, 100 x 150 x 20 mm",
+   "archetype": "grooved_ring",
+   "category": "bearing",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.1,
+    "outer": 0.15,
+    "width": 0.02
+   },
+   "procurement": "standard",
+   "order_as": "crossed roller bearing, 100 x 150 x 20 mm"
+  },
+  {
+   "id": "bushing_6x10x10",
+   "name": "Plain bushing 6x10x10",
+   "designation": "6x10x10",
+   "standard": "ISO 4379 plain bushing, 6 x 10 x 10 mm",
+   "archetype": "bored_disc",
+   "category": "bearing",
+   "material": "brass",
+   "colour_hex": "#C29B45",
+   "dimensions": {
+    "bore": 0.006,
+    "outer": 0.01,
+    "width": 0.01,
+    "chamfer": 0.0003
+   },
+   "procurement": "standard",
+   "order_as": "ISO 4379 plain bushing, 6 x 10 x 10 mm"
+  },
+  {
+   "id": "bushing_8x12x12",
+   "name": "Plain bushing 8x12x12",
+   "designation": "8x12x12",
+   "standard": "ISO 4379 plain bushing, 8 x 12 x 12 mm",
+   "archetype": "bored_disc",
+   "category": "bearing",
+   "material": "brass",
+   "colour_hex": "#C29B45",
+   "dimensions": {
+    "bore": 0.008,
+    "outer": 0.012,
+    "width": 0.012,
+    "chamfer": 0.0003
+   },
+   "procurement": "standard",
+   "order_as": "ISO 4379 plain bushing, 8 x 12 x 12 mm"
+  },
+  {
+   "id": "bushing_10x14x15",
+   "name": "Plain bushing 10x14x15",
+   "designation": "10x14x15",
+   "standard": "ISO 4379 plain bushing, 10 x 14 x 15 mm",
+   "archetype": "bored_disc",
+   "category": "bearing",
+   "material": "brass",
+   "colour_hex": "#C29B45",
+   "dimensions": {
+    "bore": 0.01,
+    "outer": 0.014,
+    "width": 0.015,
+    "chamfer": 0.0003
+   },
+   "procurement": "standard",
+   "order_as": "ISO 4379 plain bushing, 10 x 14 x 15 mm"
+  },
+  {
+   "id": "bushing_12x18x20",
+   "name": "Plain bushing 12x18x20",
+   "designation": "12x18x20",
+   "standard": "ISO 4379 plain bushing, 12 x 18 x 20 mm",
+   "archetype": "bored_disc",
+   "category": "bearing",
+   "material": "brass",
+   "colour_hex": "#C29B45",
+   "dimensions": {
+    "bore": 0.012,
+    "outer": 0.018,
+    "width": 0.02,
+    "chamfer": 0.0003
+   },
+   "procurement": "standard",
+   "order_as": "ISO 4379 plain bushing, 12 x 18 x 20 mm"
+  },
+  {
+   "id": "bushing_16x22x25",
+   "name": "Plain bushing 16x22x25",
+   "designation": "16x22x25",
+   "standard": "ISO 4379 plain bushing, 16 x 22 x 25 mm",
+   "archetype": "bored_disc",
+   "category": "bearing",
+   "material": "brass",
+   "colour_hex": "#C29B45",
+   "dimensions": {
+    "bore": 0.016,
+    "outer": 0.022,
+    "width": 0.025,
+    "chamfer": 0.0003
+   },
+   "procurement": "standard",
+   "order_as": "ISO 4379 plain bushing, 16 x 22 x 25 mm"
+  },
+  {
+   "id": "bushing_20x26x30",
+   "name": "Plain bushing 20x26x30",
+   "designation": "20x26x30",
+   "standard": "ISO 4379 plain bushing, 20 x 26 x 30 mm",
+   "archetype": "bored_disc",
+   "category": "bearing",
+   "material": "brass",
+   "colour_hex": "#C29B45",
+   "dimensions": {
+    "bore": 0.02,
+    "outer": 0.026,
+    "width": 0.03,
+    "chamfer": 0.0003
+   },
+   "procurement": "standard",
+   "order_as": "ISO 4379 plain bushing, 20 x 26 x 30 mm"
+  }
+ ]
+}

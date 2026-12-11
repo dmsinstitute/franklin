@@ -1,0 +1,755 @@
+{
+  "builder_count": 70,
+  "builders": {
+    "angle_profile": {
+      "builder": "angle_profile",
+      "bytes": 427,
+      "file": "angle_profile.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "36899a276a660a085db2e662eb75771c7e9c3d83189ca066eb7fa8848197cfa1",
+      "url": "/static/thumbs/builders/angle_profile.png",
+      "width": 128
+    },
+    "angular_contact_bearing": {
+      "builder": "angular_contact_bearing",
+      "bytes": 1540,
+      "file": "angular_contact_bearing.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "d1242b497315151b0ce5a46a53a9f7266adab8c38e27841861df81aebbf6971a",
+      "url": "/static/thumbs/builders/angular_contact_bearing.png",
+      "width": 128
+    },
+    "ball_bearing": {
+      "builder": "ball_bearing",
+      "bytes": 1697,
+      "file": "ball_bearing.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "82ce28bbcbd5c1c9bd9cb1697b2100f52ea6c5d869085b102c114b32f455c474",
+      "url": "/static/thumbs/builders/ball_bearing.png",
+      "width": 128
+    },
+    "ball_screw": {
+      "builder": "ball_screw",
+      "bytes": 365,
+      "file": "ball_screw.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "aba0d4bbe4ddd6933551654a95276d0b6dd6f41fd31c02acbcd18a897a02d56f",
+      "url": "/static/thumbs/builders/ball_screw.png",
+      "width": 128
+    },
+    "ball_screw_nut": {
+      "builder": "ball_screw_nut",
+      "bytes": 1474,
+      "file": "ball_screw_nut.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "34d9fccdd358c430410764a03701ceb01592e602146affa66da06c5946860c8a",
+      "url": "/static/thumbs/builders/ball_screw_nut.png",
+      "width": 128
+    },
+    "battery_cell": {
+      "builder": "battery_cell",
+      "bytes": 658,
+      "file": "battery_cell.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "8b641e8fdb56cc72a5280bf2759890ebca38a595e29275b1016154b3b41ac93f",
+      "url": "/static/thumbs/builders/battery_cell.png",
+      "width": 128
+    },
+    "battery_pack": {
+      "builder": "battery_pack",
+      "bytes": 1074,
+      "file": "battery_pack.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "b70c852ed28cdd3e4b45bdca57dc5a97eac58b3a4edb95c1cace0dabb538359b",
+      "url": "/static/thumbs/builders/battery_pack.png",
+      "width": 128
+    },
+    "bevel_gear": {
+      "builder": "bevel_gear",
+      "bytes": 1826,
+      "file": "bevel_gear.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "782f3578117c1e5deca777e88a5eccd42ab5c5c66eb3f9fb662f91ced7620987",
+      "url": "/static/thumbs/builders/bevel_gear.png",
+      "width": 128
+    },
+    "brushless_motor": {
+      "builder": "brushless_motor",
+      "bytes": 1190,
+      "file": "brushless_motor.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "a361d075d54d6fd19f06de8bbcf4c18d53c6c8ead32521e0d61a440807f3d9bc",
+      "url": "/static/thumbs/builders/brushless_motor.png",
+      "width": 128
+    },
+    "button_head_screw": {
+      "builder": "button_head_screw",
+      "bytes": 1316,
+      "file": "button_head_screw.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "86d2f9aef00b30f1e4fcf08f622ecabbbfa2fb97581a43017fef5f6219a528c0",
+      "url": "/static/thumbs/builders/button_head_screw.png",
+      "width": 128
+    },
+    "cable_clip": {
+      "builder": "cable_clip",
+      "bytes": 1248,
+      "file": "cable_clip.png",
+      "height": 128,
+      "kind": "printed",
+      "sha256": "f0b6e36e5a2d394c85b660782da558d457047bdc7b9c1c7d3f93ae92157450ec",
+      "url": "/static/thumbs/builders/cable_clip.png",
+      "width": 128
+    },
+    "chain_sprocket": {
+      "builder": "chain_sprocket",
+      "bytes": 1279,
+      "file": "chain_sprocket.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "729481cc285851c30857b3f9d1ba97fbe75ba298793289f65ef27ea8fe2849b6",
+      "url": "/static/thumbs/builders/chain_sprocket.png",
+      "width": 128
+    },
+    "controller_board": {
+      "builder": "controller_board",
+      "bytes": 849,
+      "file": "controller_board.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "ca932a5e05a5311b9e2cfe0543876c3ee623a6a5ef8ad6739a7ecc39afa32858",
+      "url": "/static/thumbs/builders/controller_board.png",
+      "width": 128
+    },
+    "corner_bracket": {
+      "builder": "corner_bracket",
+      "bytes": 1190,
+      "file": "corner_bracket.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "e1dbe055cf4f31344681ce87bbe91eb481edf91b1042cf7a0f4597925f95f099",
+      "url": "/static/thumbs/builders/corner_bracket.png",
+      "width": 128
+    },
+    "corner_cube": {
+      "builder": "corner_cube",
+      "bytes": 801,
+      "file": "corner_cube.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "0c15f51efba976ef0d9c5d2bd7f4583e4e5ccb2fa256331a8edc6e3cc51455a9",
+      "url": "/static/thumbs/builders/corner_cube.png",
+      "width": 128
+    },
+    "corner_gusset": {
+      "builder": "corner_gusset",
+      "bytes": 943,
+      "file": "corner_gusset.png",
+      "height": 128,
+      "kind": "printed",
+      "sha256": "87b5f34042e5ad410e86d91e3097c4f8776b6902e93da0e0ca0af4ec7f09307e",
+      "url": "/static/thumbs/builders/corner_gusset.png",
+      "width": 128
+    },
+    "countersunk_screw": {
+      "builder": "countersunk_screw",
+      "bytes": 773,
+      "file": "countersunk_screw.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "ab8cad3c35b2c41473fc2fe2f5263fcf7bf8cd29f85dfcd37d18e261e24159a1",
+      "url": "/static/thumbs/builders/countersunk_screw.png",
+      "width": 128
+    },
+    "crossed_roller_bearing": {
+      "builder": "crossed_roller_bearing",
+      "bytes": 1706,
+      "file": "crossed_roller_bearing.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "d1ca74040a2b274dc0df5d7418d57102c6c575f403df3e96006fe8851015e779",
+      "url": "/static/thumbs/builders/crossed_roller_bearing.png",
+      "width": 128
+    },
+    "din_rail": {
+      "builder": "din_rail",
+      "bytes": 398,
+      "file": "din_rail.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "d5da7b155d4e1fcf6d2513730583ae704bd4297587505a7d8da17131db43032a",
+      "url": "/static/thumbs/builders/din_rail.png",
+      "width": 128
+    },
+    "dowel_pin": {
+      "builder": "dowel_pin",
+      "bytes": 616,
+      "file": "dowel_pin.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "466a39411bb6f10e03d01a9d635f2a9e586df136f8c8c4befda18cfabad828d5",
+      "url": "/static/thumbs/builders/dowel_pin.png",
+      "width": 128
+    },
+    "electronic_speed_controller": {
+      "builder": "electronic_speed_controller",
+      "bytes": 1360,
+      "file": "electronic_speed_controller.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "f537fdc5bc90a4d5bc4912ea87a6b010cbe4e5c907f65fa652613118cc3cf8e3",
+      "url": "/static/thumbs/builders/electronic_speed_controller.png",
+      "width": 128
+    },
+    "flange_bearing_unit": {
+      "builder": "flange_bearing_unit",
+      "bytes": 1239,
+      "file": "flange_bearing_unit.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "c9f728b21c84ff67d87b0b9c0793daeaaeecc798af06f741e0f709b6e569124a",
+      "url": "/static/thumbs/builders/flange_bearing_unit.png",
+      "width": 128
+    },
+    "flexible_coupling": {
+      "builder": "flexible_coupling",
+      "bytes": 1424,
+      "file": "flexible_coupling.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "2ef92abe34257e3f187da2a3c8a2e33372621e338459b79c897b2fbdad6ee685",
+      "url": "/static/thumbs/builders/flexible_coupling.png",
+      "width": 128
+    },
+    "foot_pad": {
+      "builder": "foot_pad",
+      "bytes": 1609,
+      "file": "foot_pad.png",
+      "height": 128,
+      "kind": "printed",
+      "sha256": "f8977b00c9cb1e09de4d42f5e39daf21937e51f4ded8b0eb9a1b411f38ab637d",
+      "url": "/static/thumbs/builders/foot_pad.png",
+      "width": 128
+    },
+    "gear_motor": {
+      "builder": "gear_motor",
+      "bytes": 917,
+      "file": "gear_motor.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "c215e022febd7f7c5ae42c7aa63f9d6c0631798519873dd1db3f176dc87c7dfd",
+      "url": "/static/thumbs/builders/gear_motor.png",
+      "width": 128
+    },
+    "gear_rack": {
+      "builder": "gear_rack",
+      "bytes": 517,
+      "file": "gear_rack.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "dcd73a31c202dde869eaafaf3abc4eac2b13459a5744eaf1cd2994b476a288d0",
+      "url": "/static/thumbs/builders/gear_rack.png",
+      "width": 128
+    },
+    "gt2_pulley": {
+      "builder": "gt2_pulley",
+      "bytes": 1430,
+      "file": "gt2_pulley.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "b1cf2d5523ea1d9e8669fcc5314729a265d688f94a473574a2e33a748e27075d",
+      "url": "/static/thumbs/builders/gt2_pulley.png",
+      "width": 128
+    },
+    "heat_set_insert": {
+      "builder": "heat_set_insert",
+      "bytes": 925,
+      "file": "heat_set_insert.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "011c595c12594125641f57f2efa2e9f25dc41e4c3a860cfab065f92eefdc29e9",
+      "url": "/static/thumbs/builders/heat_set_insert.png",
+      "width": 128
+    },
+    "hex_nut": {
+      "builder": "hex_nut",
+      "bytes": 1045,
+      "file": "hex_nut.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "96bb724166239e876e51b42e8c3e4af151f6c6600f6082bcb483203b3dc3c666",
+      "url": "/static/thumbs/builders/hex_nut.png",
+      "width": 128
+    },
+    "hex_standoff": {
+      "builder": "hex_standoff",
+      "bytes": 640,
+      "file": "hex_standoff.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "73d5a5250fbf74b0fec5ce0c756ba53e0ee7b517e9041b7b47855ad159a31154",
+      "url": "/static/thumbs/builders/hex_standoff.png",
+      "width": 128
+    },
+    "hobby_servo": {
+      "builder": "hobby_servo",
+      "bytes": 1178,
+      "file": "hobby_servo.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "a8d148a005e5286e3d2bcf196a53c19ce973de0dc3b3f6a2ecdeac8f567d84e9",
+      "url": "/static/thumbs/builders/hobby_servo.png",
+      "width": 128
+    },
+    "idler_pulley": {
+      "builder": "idler_pulley",
+      "bytes": 2005,
+      "file": "idler_pulley.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "895f867641189006533579ac186f22a9d4d5f215c6cd19ea501a1965262068a2",
+      "url": "/static/thumbs/builders/idler_pulley.png",
+      "width": 128
+    },
+    "joining_plate": {
+      "builder": "joining_plate",
+      "bytes": 799,
+      "file": "joining_plate.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "83731792e261da0329d0c73080beb191987b810e4fa0b330e5d1f4918b1f9291",
+      "url": "/static/thumbs/builders/joining_plate.png",
+      "width": 128
+    },
+    "lead_screw": {
+      "builder": "lead_screw",
+      "bytes": 599,
+      "file": "lead_screw.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "d2aaacebd55027f6012de3fbc449ccbaf924b778ee7452b1fc478b49fbed6dfb",
+      "url": "/static/thumbs/builders/lead_screw.png",
+      "width": 128
+    },
+    "lead_screw_nut": {
+      "builder": "lead_screw_nut",
+      "bytes": 1576,
+      "file": "lead_screw_nut.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "9cc05c94c96e9a2a2aced75a173a22254a6865b83eb0b7f74a1b962f016bd44a",
+      "url": "/static/thumbs/builders/lead_screw_nut.png",
+      "width": 128
+    },
+    "limit_switch": {
+      "builder": "limit_switch",
+      "bytes": 1115,
+      "file": "limit_switch.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "55926fabab51de4975a865b799681809d9a407fcbeab080ac84f05bc7955ddd9",
+      "url": "/static/thumbs/builders/limit_switch.png",
+      "width": 128
+    },
+    "linear_bushing": {
+      "builder": "linear_bushing",
+      "bytes": 1171,
+      "file": "linear_bushing.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "5b13645337e97522df8202c23175754846fce8f0c4af3339b598706a3213c958",
+      "url": "/static/thumbs/builders/linear_bushing.png",
+      "width": 128
+    },
+    "linear_carriage": {
+      "builder": "linear_carriage",
+      "bytes": 1186,
+      "file": "linear_carriage.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "d99c29125ef9935b19a89b2b83541fc9be7de33e29bf9053a26410a549ab008f",
+      "url": "/static/thumbs/builders/linear_carriage.png",
+      "width": 128
+    },
+    "linear_rail": {
+      "builder": "linear_rail",
+      "bytes": 714,
+      "file": "linear_rail.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "e8462b042da20d67182db4c0b1dd133d488f776a3c48bcac48247bb09454a852",
+      "url": "/static/thumbs/builders/linear_rail.png",
+      "width": 128
+    },
+    "linear_shaft": {
+      "builder": "linear_shaft",
+      "bytes": 364,
+      "file": "linear_shaft.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "8f92795bdaeb5b603aeafb2ba16430d04275403c4e033a2191523791053035ec",
+      "url": "/static/thumbs/builders/linear_shaft.png",
+      "width": 128
+    },
+    "linkage_bar": {
+      "builder": "linkage_bar",
+      "bytes": 621,
+      "file": "linkage_bar.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "837f28276a0afee05a8a0909b9260bb0b0efe3b0339ac2b617fb0f751473c989",
+      "url": "/static/thumbs/builders/linkage_bar.png",
+      "width": 128
+    },
+    "motor_mount_plate": {
+      "builder": "motor_mount_plate",
+      "bytes": 1265,
+      "file": "motor_mount_plate.png",
+      "height": 128,
+      "kind": "printed",
+      "sha256": "c8e0426f8dae9a77d257c81981c4e022ceea76f92e931c3fcae7720fdeda9d5c",
+      "url": "/static/thumbs/builders/motor_mount_plate.png",
+      "width": 128
+    },
+    "multirotor_frame": {
+      "builder": "multirotor_frame",
+      "bytes": 718,
+      "file": "multirotor_frame.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "874188ed308004080ab8503843ed6a56b2c32ab2b416151c8b3008fccee71cf3",
+      "url": "/static/thumbs/builders/multirotor_frame.png",
+      "width": 128
+    },
+    "needle_roller_bearing": {
+      "builder": "needle_roller_bearing",
+      "bytes": 1523,
+      "file": "needle_roller_bearing.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "212afd2e3db3aad5d4816eaf94909bf1976dc38ec3d00ed2cbfb390fb205de5a",
+      "url": "/static/thumbs/builders/needle_roller_bearing.png",
+      "width": 128
+    },
+    "nyloc_nut": {
+      "builder": "nyloc_nut",
+      "bytes": 1257,
+      "file": "nyloc_nut.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "e517933cc63a3257932cc5de134940c1797414fdf5837c5ef0de54c70521fe26",
+      "url": "/static/thumbs/builders/nyloc_nut.png",
+      "width": 128
+    },
+    "panel": {
+      "builder": "panel",
+      "bytes": 725,
+      "file": "panel.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "522f51d2b5fda26603bb7c0f668612e3c3b50cd2a6754b6958a2ea65277feb84",
+      "url": "/static/thumbs/builders/panel.png",
+      "width": 128
+    },
+    "pillow_block": {
+      "builder": "pillow_block",
+      "bytes": 1560,
+      "file": "pillow_block.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "05debea99e6a8b90b7246d04c143933bdabf6a25ed8010b1afeb115a46100891",
+      "url": "/static/thumbs/builders/pillow_block.png",
+      "width": 128
+    },
+    "plain_bushing": {
+      "builder": "plain_bushing",
+      "bytes": 1025,
+      "file": "plain_bushing.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "9ed4a69d40fd95f556d501921558c47955661b120b3ce868d6880b636e65e063",
+      "url": "/static/thumbs/builders/plain_bushing.png",
+      "width": 128
+    },
+    "planetary_gearhead": {
+      "builder": "planetary_gearhead",
+      "bytes": 1253,
+      "file": "planetary_gearhead.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "c938bb454d47604ac3ef0638a75af4e70fe8fcd55db43d38d6a96833d57d177a",
+      "url": "/static/thumbs/builders/planetary_gearhead.png",
+      "width": 128
+    },
+    "power_supply": {
+      "builder": "power_supply",
+      "bytes": 919,
+      "file": "power_supply.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "74133ba8c90ddab1c429fc91ad45bc449207e79eb89663dd74d4b0e3d5068363",
+      "url": "/static/thumbs/builders/power_supply.png",
+      "width": 128
+    },
+    "propeller": {
+      "builder": "propeller",
+      "bytes": 829,
+      "file": "propeller.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "ebeb6b063581e9762c4c29fd87fe76401249f5556015bc0f797040ea0dd87cea",
+      "url": "/static/thumbs/builders/propeller.png",
+      "width": 128
+    },
+    "rod_end": {
+      "builder": "rod_end",
+      "bytes": 1313,
+      "file": "rod_end.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "d91ca2043efc7039ab89ec2916f738e3ccf57e7b9033efad4b23b193a552903e",
+      "url": "/static/thumbs/builders/rod_end.png",
+      "width": 128
+    },
+    "roller_chain": {
+      "builder": "roller_chain",
+      "bytes": 1002,
+      "file": "roller_chain.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "ee2a49c1c0fa2b89132f97a4d4d00be7afe8ba84ae1acac631534d72760e3739",
+      "url": "/static/thumbs/builders/roller_chain.png",
+      "width": 128
+    },
+    "round_tube": {
+      "builder": "round_tube",
+      "bytes": 467,
+      "file": "round_tube.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "a5de261abe3c2835a27cfa8a941ee1e829586c68e877e7c2b01d537cd950b991",
+      "url": "/static/thumbs/builders/round_tube.png",
+      "width": 128
+    },
+    "set_screw": {
+      "builder": "set_screw",
+      "bytes": 835,
+      "file": "set_screw.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "ba53c297537c0323c0217cbc5e9e054db174769186e26728c09bfa347e6062ec",
+      "url": "/static/thumbs/builders/set_screw.png",
+      "width": 128
+    },
+    "shaft_collar": {
+      "builder": "shaft_collar",
+      "bytes": 1305,
+      "file": "shaft_collar.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "99280be4d7c57812238c4d0f0bb60f57d160ed9243d5c99d73c360341004aaa4",
+      "url": "/static/thumbs/builders/shaft_collar.png",
+      "width": 128
+    },
+    "shaft_support": {
+      "builder": "shaft_support",
+      "bytes": 1001,
+      "file": "shaft_support.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "88fe9eda88d48be18e2137864acd39f08c6ad33b2c1da1eeb7149fa4449a964d",
+      "url": "/static/thumbs/builders/shaft_support.png",
+      "width": 128
+    },
+    "socket_head_screw": {
+      "builder": "socket_head_screw",
+      "bytes": 872,
+      "file": "socket_head_screw.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "535fd175380b70a20e29a6a392a199ca70450787ebe7aa7645806916af0b08e9",
+      "url": "/static/thumbs/builders/socket_head_screw.png",
+      "width": 128
+    },
+    "spur_gear": {
+      "builder": "spur_gear",
+      "bytes": 1379,
+      "file": "spur_gear.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "7c13f38c4230e277321159bb81d6817b51dca2db0c32a0af09fd1736e26e01c9",
+      "url": "/static/thumbs/builders/spur_gear.png",
+      "width": 128
+    },
+    "square_tube": {
+      "builder": "square_tube",
+      "bytes": 457,
+      "file": "square_tube.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "c14ae7bb8d393a7630fb8f802852dc016d4e42ff86b914d9fafe8680cc6ee135",
+      "url": "/static/thumbs/builders/square_tube.png",
+      "width": 128
+    },
+    "stepper_driver": {
+      "builder": "stepper_driver",
+      "bytes": 1149,
+      "file": "stepper_driver.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "b9b734f78a70415aac34c3b940a78ee2edc89b2e49a8d4a954ab669f53c6ae8d",
+      "url": "/static/thumbs/builders/stepper_driver.png",
+      "width": 128
+    },
+    "stepper_motor": {
+      "builder": "stepper_motor",
+      "bytes": 1392,
+      "file": "stepper_motor.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "134c688a35177b51c7347db4c76719acdfe2d76b1b40521bfc07f7b3182465b8",
+      "url": "/static/thumbs/builders/stepper_motor.png",
+      "width": 128
+    },
+    "strain_wave_gearset": {
+      "builder": "strain_wave_gearset",
+      "bytes": 2005,
+      "file": "strain_wave_gearset.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "df45a8971a5cbf82b87d4b53a096cce5f439ecd6f7ab9d643be7f140eb698b1a",
+      "url": "/static/thumbs/builders/strain_wave_gearset.png",
+      "width": 128
+    },
+    "tapered_roller_bearing": {
+      "builder": "tapered_roller_bearing",
+      "bytes": 1576,
+      "file": "tapered_roller_bearing.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "ed2b0ae647b63d8653a15abdee7cec1b8e988585a9a4716232828a24a9a98a53",
+      "url": "/static/thumbs/builders/tapered_roller_bearing.png",
+      "width": 128
+    },
+    "tee_nut": {
+      "builder": "tee_nut",
+      "bytes": 1010,
+      "file": "tee_nut.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "1a2091cfa289cf0b876ef83f9c6c4fa1769e8738420b6d1899d2ed440d7b6b08",
+      "url": "/static/thumbs/builders/tee_nut.png",
+      "width": 128
+    },
+    "threaded_rod": {
+      "builder": "threaded_rod",
+      "bytes": 367,
+      "file": "threaded_rod.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "40c4248fdca777b72f239fe0dbfbf761053f972edc37fd4574b1094ae16186b6",
+      "url": "/static/thumbs/builders/threaded_rod.png",
+      "width": 128
+    },
+    "thrust_bearing": {
+      "builder": "thrust_bearing",
+      "bytes": 1747,
+      "file": "thrust_bearing.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "75b643c26005685c0e8bb9a0f54e90fe68206709681b19e5185a428fff3895e0",
+      "url": "/static/thumbs/builders/thrust_bearing.png",
+      "width": 128
+    },
+    "timing_belt": {
+      "builder": "timing_belt",
+      "bytes": 318,
+      "file": "timing_belt.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "10b54e10b9254618619efa1f1a5d1ee14e50c776bdd44a1fcfb2c71145a33536",
+      "url": "/static/thumbs/builders/timing_belt.png",
+      "width": 128
+    },
+    "tslot_extrusion": {
+      "builder": "tslot_extrusion",
+      "bytes": 426,
+      "file": "tslot_extrusion.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "a36e8c6d446b7debbcc70e63b5a0c8de8ab30f0162e874e19d7a82ade961b6a3",
+      "url": "/static/thumbs/builders/tslot_extrusion.png",
+      "width": 128
+    },
+    "washer": {
+      "builder": "washer",
+      "bytes": 1328,
+      "file": "washer.png",
+      "height": 128,
+      "kind": "catalogue",
+      "sha256": "b880909146aa4fa206e10838fbdb7950ba414faf0639762f1b3ba3e5fb64a481",
+      "url": "/static/thumbs/builders/washer.png",
+      "width": 128
+    }
+  },
+  "errors": [],
+  "library": {
+    "library_arm": {
+      "bytes": 1622,
+      "document_sha256": "ff4364fd69fcde1ac50064e30ce99e69912b126646f0d6ec8c9e868f12ef33d3",
+      "file": "library_arm.png",
+      "height": 192,
+      "id": "library_arm",
+      "kind": "library",
+      "sha256": "3876efe30489726743783bc73864371e5ce4a8a5d305a0aba2d84437292cd35f",
+      "url": "/static/thumbs/library/library_arm.png",
+      "width": 192
+    },
+    "library_driven_pivot": {
+      "bytes": 2143,
+      "document_sha256": "5f0b73cc93e0ca109a675abc0a57a33d3e3ce13891f4df37038e45f5894606b4",
+      "file": "library_driven_pivot.png",
+      "height": 192,
+      "id": "library_driven_pivot",
+      "kind": "library",
+      "sha256": "8188c1dcb76a36b8474b21c9faa6e848d84bc0e2ec1a86fecec4e646f4a17b54",
+      "url": "/static/thumbs/library/library_driven_pivot.png",
+      "width": 192
+    },
+    "library_linear_axis": {
+      "bytes": 2583,
+      "document_sha256": "ce09a6dc3a3c1f20ebb9fd09129c47642d875615bc09a6c1ec8dd65155c169e1",
+      "file": "library_linear_axis.png",
+      "height": 192,
+      "id": "library_linear_axis",
+      "kind": "library",
+      "sha256": "c017f94c4e9d5dd220ea98e78a0a6f886737c6548a4f04becd7a9dbe3646bca2",
+      "url": "/static/thumbs/library/library_linear_axis.png",
+      "width": 192
+    },
+    "library_wrist": {
+      "bytes": 1645,
+      "document_sha256": "8dd2d19afc727823baa1a6d6348a71b4ef068d7354a4cc7e4ca13960e7f22f8d",
+      "file": "library_wrist.png",
+      "height": 192,
+      "id": "library_wrist",
+      "kind": "library",
+      "sha256": "b043fb7ac5f0a31e0d69ec779eb5fbe748c91ae45498e776e99455a02640cb24",
+      "url": "/static/thumbs/library/library_wrist.png",
+      "width": 192
+    }
+  },
+  "library_count": 4,
+  "manifest_sha256": "b7dfc06901b192193c00eb053acfe31d353b1e6e63b1dc6f3a2c8b761d108b19",
+  "schema": "franklin_thumbs_v1"
+}

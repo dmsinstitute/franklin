@@ -1,0 +1,587 @@
+{
+  "analysis": null,
+  "assembly": {
+    "allowed_contacts": [],
+    "constraint_records": [],
+    "description": "Created in Franklin Design Studio.",
+    "free_standing": true,
+    "id": "untitled",
+    "instances": [
+      {
+        "instance_id": "battery_cell_1",
+        "nested_assembly": null,
+        "part": {
+          "category": "hardware",
+          "id": "cell_18650",
+          "mass_kg": 0.047,
+          "material": "lithium-ion cell",
+          "name": "Cylindrical cell 18650",
+          "parameters": {
+            "builder": "battery_cell",
+            "designation": "18650",
+            "diameter": 0.0184,
+            "electrical": {
+              "capacity_a": 3.0,
+              "rail": "VBAT",
+              "role": "source",
+              "status": "declared",
+              "voltage_v": 3.7
+            },
+            "length": 0.065,
+            "mass": 0.047,
+            "order_as": "18650",
+            "procurement": "standard",
+            "role": "source"
+          },
+          "ports": [
+            {
+              "designation": "positive terminal",
+              "id": "positive",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0337
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "negative terminal",
+              "id": "negative",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.0325
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#4A5560",
+              "height_m": 0.065,
+              "inner_radius_m": null,
+              "material": "lithium-ion cell",
+              "radius_m": 0.0092,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#C9CFD6",
+              "height_m": 0.0012,
+              "inner_radius_m": null,
+              "material": "lithium-ion cell",
+              "radius_m": 0.003312,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.033100000000000004
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "18650 cell, 18.4 x 65 mm"
+        },
+        "world_transform": {
+          "position_m": [
+            -0.03,
+            0.0,
+            0.0
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "instance_id": "battery_cell_2",
+        "nested_assembly": null,
+        "part": {
+          "category": "hardware",
+          "id": "cell_18650",
+          "mass_kg": 0.047,
+          "material": "lithium-ion cell",
+          "name": "Cylindrical cell 18650",
+          "parameters": {
+            "builder": "battery_cell",
+            "designation": "18650",
+            "diameter": 0.0184,
+            "electrical": {
+              "capacity_a": 3.0,
+              "rail": "VBAT",
+              "role": "source",
+              "status": "declared",
+              "voltage_v": 3.7
+            },
+            "length": 0.065,
+            "mass": 0.047,
+            "order_as": "18650",
+            "procurement": "standard",
+            "role": "source"
+          },
+          "ports": [
+            {
+              "designation": "positive terminal",
+              "id": "positive",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0337
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "negative terminal",
+              "id": "negative",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.0325
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#4A5560",
+              "height_m": 0.065,
+              "inner_radius_m": null,
+              "material": "lithium-ion cell",
+              "radius_m": 0.0092,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#C9CFD6",
+              "height_m": 0.0012,
+              "inner_radius_m": null,
+              "material": "lithium-ion cell",
+              "radius_m": 0.003312,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "cylinder",
+              "size_m": null,
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.033100000000000004
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "18650 cell, 18.4 x 65 mm"
+        },
+        "world_transform": {
+          "position_m": [
+            0.03,
+            0.0,
+            0.0
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "instance_id": "power_module_3",
+        "nested_assembly": null,
+        "part": {
+          "category": "hardware",
+          "id": "power_module",
+          "mass_kg": 0.028,
+          "material": "potted electronics",
+          "name": "power module",
+          "parameters": {
+            "builder": "power_module",
+            "electrical": {
+              "capacity_a": 5.0,
+              "rail": "5V",
+              "role": "source",
+              "status": "declared",
+              "voltage_v": 5.0
+            },
+            "order_as": "power module",
+            "procurement": "standard",
+            "role": "source"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "mount",
+              "kind": "face",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.006
+                ],
+                "rotation_euler_xyz_rad": [
+                  3.141592653589793,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "battery_in",
+              "kind": "power_in",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  -0.0175,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "5v_out",
+              "kind": "power_out",
+              "parameters": {},
+              "transform": {
+                "position_m": [
+                  0.0175,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#4A5560",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "potted electronics",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.035,
+                0.03,
+                0.012
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "power module"
+        },
+        "world_transform": {
+          "position_m": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "instance_id": "connector_4",
+        "nested_assembly": null,
+        "part": {
+          "category": "electrical",
+          "id": "connector_xt60",
+          "mass_kg": 0.0095,
+          "material": "nylon",
+          "name": "XT60 power connector",
+          "parameters": {
+            "accepts_awg_max": 10,
+            "accepts_awg_min": 16,
+            "builder": "connector",
+            "circuits": 2,
+            "designation": "xt60",
+            "electrical": {
+              "current_a": 0.0,
+              "rail": "VBAT",
+              "role": "passive",
+              "status": "declared"
+            },
+            "evidence_status": "catalogue",
+            "keyed": true,
+            "locking": false,
+            "order_as": "xt60",
+            "procurement": "standard",
+            "rated_current_a": 60.0,
+            "rated_voltage_v": 500.0,
+            "role": "passive"
+          },
+          "ports": [
+            {
+              "designation": "10-16 AWG",
+              "id": "wire_side",
+              "kind": "power_in",
+              "parameters": {
+                "current_a": 60.0
+              },
+              "transform": {
+                "position_m": [
+                  -0.008,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  -1.5707963267948966,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "XT60 power connector",
+              "id": "mate_side",
+              "kind": "power_out",
+              "parameters": {
+                "current_a": 60.0
+              },
+              "transform": {
+                "position_m": [
+                  0.008,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  1.5707963267948966,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#23272B",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "nylon",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.016,
+                0.008,
+                0.008
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#B87333",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "copper",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.008,
+                0.0048,
+                0.0032
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0056,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "XT60 power connector"
+        },
+        "world_transform": {
+          "position_m": [
+            0.0,
+            -0.04,
+            0.0
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "mates": [],
+    "name": "Untitled design",
+    "parameter_records": {
+      "nets": [
+        {
+          "awg": 18,
+          "endpoints": [
+            "power_module_3.battery_in",
+            "connector_4.wire_side"
+          ],
+          "id": "BAT",
+          "kind": "power",
+          "max_branch_current_a": null,
+          "max_voltage_drop_v": null,
+          "nominal_voltage_v": 3.7,
+          "parallel_conductors": 1
+        }
+      ]
+    },
+    "requirement_records": []
+  },
+  "author": "physide-bridge",
+  "content_sha256": "bc7c95ce579758e7bcdd686cec743bd899609b6fd3d7404367ee087fb1a233f0",
+  "created_utc": "2026-08-29T00:51:59+00:00",
+  "document_id": "physide-power",
+  "notes": "",
+  "revision": 1,
+  "schema_version": "1.0",
+  "specification": null
+}

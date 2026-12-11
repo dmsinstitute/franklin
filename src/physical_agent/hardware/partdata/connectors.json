@@ -1,0 +1,1372 @@
+{
+ "parts": [
+  {
+   "id": "connector_anderson_pp45_plug_2p",
+   "name": "Connector anderson_pp45 plug, 2 pin",
+   "designation": "anderson_pp45-plug-2p",
+   "standard": "anderson_pp45 plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "anderson_pp45 plug 2-pin connector"
+  },
+  {
+   "id": "connector_anderson_pp45_receptacle_2p",
+   "name": "Connector anderson_pp45 receptacle, 2 pin",
+   "designation": "anderson_pp45-receptacle-2p",
+   "standard": "anderson_pp45 receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "anderson_pp45 receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_deans_t_plug_2p",
+   "name": "Connector deans_t plug, 2 pin",
+   "designation": "deans_t-plug-2p",
+   "standard": "deans_t plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "deans_t plug 2-pin connector"
+  },
+  {
+   "id": "connector_deans_t_receptacle_2p",
+   "name": "Connector deans_t receptacle, 2 pin",
+   "designation": "deans_t-receptacle-2p",
+   "standard": "deans_t receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "deans_t receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_plug_1p",
+   "name": "Connector dupont_254 plug, 1 pin",
+   "designation": "dupont_254-plug-1p",
+   "standard": "dupont_254 plug connector envelope, 1 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.014,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 plug 1-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_plug_2p",
+   "name": "Connector dupont_254 plug, 2 pin",
+   "designation": "dupont_254-plug-2p",
+   "standard": "dupont_254 plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 plug 2-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_plug_3p",
+   "name": "Connector dupont_254 plug, 3 pin",
+   "designation": "dupont_254-plug-3p",
+   "standard": "dupont_254 plug connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 plug 3-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_plug_4p",
+   "name": "Connector dupont_254 plug, 4 pin",
+   "designation": "dupont_254-plug-4p",
+   "standard": "dupont_254 plug connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 plug 4-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_plug_5p",
+   "name": "Connector dupont_254 plug, 5 pin",
+   "designation": "dupont_254-plug-5p",
+   "standard": "dupont_254 plug connector envelope, 5 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.022,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 plug 5-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_plug_6p",
+   "name": "Connector dupont_254 plug, 6 pin",
+   "designation": "dupont_254-plug-6p",
+   "standard": "dupont_254 plug connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 plug 6-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_plug_8p",
+   "name": "Connector dupont_254 plug, 8 pin",
+   "designation": "dupont_254-plug-8p",
+   "standard": "dupont_254 plug connector envelope, 8 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 plug 8-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_receptacle_1p",
+   "name": "Connector dupont_254 receptacle, 1 pin",
+   "designation": "dupont_254-receptacle-1p",
+   "standard": "dupont_254 receptacle connector envelope, 1 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.014,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 receptacle 1-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_receptacle_2p",
+   "name": "Connector dupont_254 receptacle, 2 pin",
+   "designation": "dupont_254-receptacle-2p",
+   "standard": "dupont_254 receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_receptacle_3p",
+   "name": "Connector dupont_254 receptacle, 3 pin",
+   "designation": "dupont_254-receptacle-3p",
+   "standard": "dupont_254 receptacle connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 receptacle 3-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_receptacle_4p",
+   "name": "Connector dupont_254 receptacle, 4 pin",
+   "designation": "dupont_254-receptacle-4p",
+   "standard": "dupont_254 receptacle connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 receptacle 4-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_receptacle_5p",
+   "name": "Connector dupont_254 receptacle, 5 pin",
+   "designation": "dupont_254-receptacle-5p",
+   "standard": "dupont_254 receptacle connector envelope, 5 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.022,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 receptacle 5-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_receptacle_6p",
+   "name": "Connector dupont_254 receptacle, 6 pin",
+   "designation": "dupont_254-receptacle-6p",
+   "standard": "dupont_254 receptacle connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 receptacle 6-pin connector"
+  },
+  {
+   "id": "connector_dupont_254_receptacle_8p",
+   "name": "Connector dupont_254 receptacle, 8 pin",
+   "designation": "dupont_254-receptacle-8p",
+   "standard": "dupont_254 receptacle connector envelope, 8 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "dupont_254 receptacle 8-pin connector"
+  },
+  {
+   "id": "connector_ec3_plug_2p",
+   "name": "Connector ec3 plug, 2 pin",
+   "designation": "ec3-plug-2p",
+   "standard": "ec3 plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "ec3 plug 2-pin connector"
+  },
+  {
+   "id": "connector_ec3_receptacle_2p",
+   "name": "Connector ec3 receptacle, 2 pin",
+   "designation": "ec3-receptacle-2p",
+   "standard": "ec3 receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "ec3 receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_ec5_plug_2p",
+   "name": "Connector ec5 plug, 2 pin",
+   "designation": "ec5-plug-2p",
+   "standard": "ec5 plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "ec5 plug 2-pin connector"
+  },
+  {
+   "id": "connector_ec5_receptacle_2p",
+   "name": "Connector ec5 receptacle, 2 pin",
+   "designation": "ec5-receptacle-2p",
+   "standard": "ec5 receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "ec5 receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_generic_2pin_plug_2p",
+   "name": "Connector generic_2pin plug, 2 pin",
+   "designation": "generic_2pin-plug-2p",
+   "standard": "generic_2pin plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "generic_2pin plug 2-pin connector"
+  },
+  {
+   "id": "connector_generic_2pin_receptacle_2p",
+   "name": "Connector generic_2pin receptacle, 2 pin",
+   "designation": "generic_2pin-receptacle-2p",
+   "standard": "generic_2pin receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "generic_2pin receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_plug_2p",
+   "name": "Connector jst_ph plug, 2 pin",
+   "designation": "jst_ph-plug-2p",
+   "standard": "jst_ph plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph plug 2-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_plug_3p",
+   "name": "Connector jst_ph plug, 3 pin",
+   "designation": "jst_ph-plug-3p",
+   "standard": "jst_ph plug connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph plug 3-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_plug_4p",
+   "name": "Connector jst_ph plug, 4 pin",
+   "designation": "jst_ph-plug-4p",
+   "standard": "jst_ph plug connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph plug 4-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_plug_5p",
+   "name": "Connector jst_ph plug, 5 pin",
+   "designation": "jst_ph-plug-5p",
+   "standard": "jst_ph plug connector envelope, 5 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.022,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph plug 5-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_plug_6p",
+   "name": "Connector jst_ph plug, 6 pin",
+   "designation": "jst_ph-plug-6p",
+   "standard": "jst_ph plug connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph plug 6-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_receptacle_2p",
+   "name": "Connector jst_ph receptacle, 2 pin",
+   "designation": "jst_ph-receptacle-2p",
+   "standard": "jst_ph receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_receptacle_3p",
+   "name": "Connector jst_ph receptacle, 3 pin",
+   "designation": "jst_ph-receptacle-3p",
+   "standard": "jst_ph receptacle connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph receptacle 3-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_receptacle_4p",
+   "name": "Connector jst_ph receptacle, 4 pin",
+   "designation": "jst_ph-receptacle-4p",
+   "standard": "jst_ph receptacle connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph receptacle 4-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_receptacle_5p",
+   "name": "Connector jst_ph receptacle, 5 pin",
+   "designation": "jst_ph-receptacle-5p",
+   "standard": "jst_ph receptacle connector envelope, 5 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.022,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph receptacle 5-pin connector"
+  },
+  {
+   "id": "connector_jst_ph_receptacle_6p",
+   "name": "Connector jst_ph receptacle, 6 pin",
+   "designation": "jst_ph-receptacle-6p",
+   "standard": "jst_ph receptacle connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_ph receptacle 6-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_plug_2p",
+   "name": "Connector jst_xh plug, 2 pin",
+   "designation": "jst_xh-plug-2p",
+   "standard": "jst_xh plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh plug 2-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_plug_3p",
+   "name": "Connector jst_xh plug, 3 pin",
+   "designation": "jst_xh-plug-3p",
+   "standard": "jst_xh plug connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh plug 3-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_plug_4p",
+   "name": "Connector jst_xh plug, 4 pin",
+   "designation": "jst_xh-plug-4p",
+   "standard": "jst_xh plug connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh plug 4-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_plug_5p",
+   "name": "Connector jst_xh plug, 5 pin",
+   "designation": "jst_xh-plug-5p",
+   "standard": "jst_xh plug connector envelope, 5 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.022,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh plug 5-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_plug_6p",
+   "name": "Connector jst_xh plug, 6 pin",
+   "designation": "jst_xh-plug-6p",
+   "standard": "jst_xh plug connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh plug 6-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_plug_7p",
+   "name": "Connector jst_xh plug, 7 pin",
+   "designation": "jst_xh-plug-7p",
+   "standard": "jst_xh plug connector envelope, 7 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.026000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh plug 7-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_plug_8p",
+   "name": "Connector jst_xh plug, 8 pin",
+   "designation": "jst_xh-plug-8p",
+   "standard": "jst_xh plug connector envelope, 8 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh plug 8-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_receptacle_2p",
+   "name": "Connector jst_xh receptacle, 2 pin",
+   "designation": "jst_xh-receptacle-2p",
+   "standard": "jst_xh receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_receptacle_3p",
+   "name": "Connector jst_xh receptacle, 3 pin",
+   "designation": "jst_xh-receptacle-3p",
+   "standard": "jst_xh receptacle connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh receptacle 3-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_receptacle_4p",
+   "name": "Connector jst_xh receptacle, 4 pin",
+   "designation": "jst_xh-receptacle-4p",
+   "standard": "jst_xh receptacle connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh receptacle 4-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_receptacle_5p",
+   "name": "Connector jst_xh receptacle, 5 pin",
+   "designation": "jst_xh-receptacle-5p",
+   "standard": "jst_xh receptacle connector envelope, 5 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.022,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh receptacle 5-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_receptacle_6p",
+   "name": "Connector jst_xh receptacle, 6 pin",
+   "designation": "jst_xh-receptacle-6p",
+   "standard": "jst_xh receptacle connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh receptacle 6-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_receptacle_7p",
+   "name": "Connector jst_xh receptacle, 7 pin",
+   "designation": "jst_xh-receptacle-7p",
+   "standard": "jst_xh receptacle connector envelope, 7 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.026000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh receptacle 7-pin connector"
+  },
+  {
+   "id": "connector_jst_xh_receptacle_8p",
+   "name": "Connector jst_xh receptacle, 8 pin",
+   "designation": "jst_xh-receptacle-8p",
+   "standard": "jst_xh receptacle connector envelope, 8 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "jst_xh receptacle 8-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_plug_2p",
+   "name": "Connector molex_kk plug, 2 pin",
+   "designation": "molex_kk-plug-2p",
+   "standard": "molex_kk plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk plug 2-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_plug_3p",
+   "name": "Connector molex_kk plug, 3 pin",
+   "designation": "molex_kk-plug-3p",
+   "standard": "molex_kk plug connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk plug 3-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_plug_4p",
+   "name": "Connector molex_kk plug, 4 pin",
+   "designation": "molex_kk-plug-4p",
+   "standard": "molex_kk plug connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk plug 4-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_plug_5p",
+   "name": "Connector molex_kk plug, 5 pin",
+   "designation": "molex_kk-plug-5p",
+   "standard": "molex_kk plug connector envelope, 5 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.022,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk plug 5-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_plug_6p",
+   "name": "Connector molex_kk plug, 6 pin",
+   "designation": "molex_kk-plug-6p",
+   "standard": "molex_kk plug connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk plug 6-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_plug_8p",
+   "name": "Connector molex_kk plug, 8 pin",
+   "designation": "molex_kk-plug-8p",
+   "standard": "molex_kk plug connector envelope, 8 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk plug 8-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_receptacle_2p",
+   "name": "Connector molex_kk receptacle, 2 pin",
+   "designation": "molex_kk-receptacle-2p",
+   "standard": "molex_kk receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_receptacle_3p",
+   "name": "Connector molex_kk receptacle, 3 pin",
+   "designation": "molex_kk-receptacle-3p",
+   "standard": "molex_kk receptacle connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk receptacle 3-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_receptacle_4p",
+   "name": "Connector molex_kk receptacle, 4 pin",
+   "designation": "molex_kk-receptacle-4p",
+   "standard": "molex_kk receptacle connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk receptacle 4-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_receptacle_5p",
+   "name": "Connector molex_kk receptacle, 5 pin",
+   "designation": "molex_kk-receptacle-5p",
+   "standard": "molex_kk receptacle connector envelope, 5 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.022,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk receptacle 5-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_receptacle_6p",
+   "name": "Connector molex_kk receptacle, 6 pin",
+   "designation": "molex_kk-receptacle-6p",
+   "standard": "molex_kk receptacle connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk receptacle 6-pin connector"
+  },
+  {
+   "id": "connector_molex_kk_receptacle_8p",
+   "name": "Connector molex_kk receptacle, 8 pin",
+   "designation": "molex_kk-receptacle-8p",
+   "standard": "molex_kk receptacle connector envelope, 8 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_kk receptacle 8-pin connector"
+  },
+  {
+   "id": "connector_molex_mini_fit_jr_plug_2p",
+   "name": "Connector molex_mini_fit_jr plug, 2 pin",
+   "designation": "molex_mini_fit_jr-plug-2p",
+   "standard": "molex_mini_fit_jr plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_mini_fit_jr plug 2-pin connector"
+  },
+  {
+   "id": "connector_molex_mini_fit_jr_plug_4p",
+   "name": "Connector molex_mini_fit_jr plug, 4 pin",
+   "designation": "molex_mini_fit_jr-plug-4p",
+   "standard": "molex_mini_fit_jr plug connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_mini_fit_jr plug 4-pin connector"
+  },
+  {
+   "id": "connector_molex_mini_fit_jr_plug_6p",
+   "name": "Connector molex_mini_fit_jr plug, 6 pin",
+   "designation": "molex_mini_fit_jr-plug-6p",
+   "standard": "molex_mini_fit_jr plug connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_mini_fit_jr plug 6-pin connector"
+  },
+  {
+   "id": "connector_molex_mini_fit_jr_plug_8p",
+   "name": "Connector molex_mini_fit_jr plug, 8 pin",
+   "designation": "molex_mini_fit_jr-plug-8p",
+   "standard": "molex_mini_fit_jr plug connector envelope, 8 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_mini_fit_jr plug 8-pin connector"
+  },
+  {
+   "id": "connector_molex_mini_fit_jr_receptacle_2p",
+   "name": "Connector molex_mini_fit_jr receptacle, 2 pin",
+   "designation": "molex_mini_fit_jr-receptacle-2p",
+   "standard": "molex_mini_fit_jr receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_mini_fit_jr receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_molex_mini_fit_jr_receptacle_4p",
+   "name": "Connector molex_mini_fit_jr receptacle, 4 pin",
+   "designation": "molex_mini_fit_jr-receptacle-4p",
+   "standard": "molex_mini_fit_jr receptacle connector envelope, 4 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_mini_fit_jr receptacle 4-pin connector"
+  },
+  {
+   "id": "connector_molex_mini_fit_jr_receptacle_6p",
+   "name": "Connector molex_mini_fit_jr receptacle, 6 pin",
+   "designation": "molex_mini_fit_jr-receptacle-6p",
+   "standard": "molex_mini_fit_jr receptacle connector envelope, 6 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.024,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_mini_fit_jr receptacle 6-pin connector"
+  },
+  {
+   "id": "connector_molex_mini_fit_jr_receptacle_8p",
+   "name": "Connector molex_mini_fit_jr receptacle, 8 pin",
+   "designation": "molex_mini_fit_jr-receptacle-8p",
+   "standard": "molex_mini_fit_jr receptacle connector envelope, 8 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "molex_mini_fit_jr receptacle 8-pin connector"
+  },
+  {
+   "id": "connector_servo_jr_plug_3p",
+   "name": "Connector servo_jr plug, 3 pin",
+   "designation": "servo_jr-plug-3p",
+   "standard": "servo_jr plug connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "servo_jr plug 3-pin connector"
+  },
+  {
+   "id": "connector_servo_jr_receptacle_3p",
+   "name": "Connector servo_jr receptacle, 3 pin",
+   "designation": "servo_jr-receptacle-3p",
+   "standard": "servo_jr receptacle connector envelope, 3 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.018000000000000002,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "servo_jr receptacle 3-pin connector"
+  },
+  {
+   "id": "connector_xt30_plug_2p",
+   "name": "Connector xt30 plug, 2 pin",
+   "designation": "xt30-plug-2p",
+   "standard": "xt30 plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "xt30 plug 2-pin connector"
+  },
+  {
+   "id": "connector_xt30_receptacle_2p",
+   "name": "Connector xt30 receptacle, 2 pin",
+   "designation": "xt30-receptacle-2p",
+   "standard": "xt30 receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "xt30 receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_xt60_plug_2p",
+   "name": "Connector xt60 plug, 2 pin",
+   "designation": "xt60-plug-2p",
+   "standard": "xt60 plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "xt60 plug 2-pin connector"
+  },
+  {
+   "id": "connector_xt60_receptacle_2p",
+   "name": "Connector xt60 receptacle, 2 pin",
+   "designation": "xt60-receptacle-2p",
+   "standard": "xt60 receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "xt60 receptacle 2-pin connector"
+  },
+  {
+   "id": "connector_xt90_plug_2p",
+   "name": "Connector xt90 plug, 2 pin",
+   "designation": "xt90-plug-2p",
+   "standard": "xt90 plug connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#2B2F33",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "xt90 plug 2-pin connector"
+  },
+  {
+   "id": "connector_xt90_receptacle_2p",
+   "name": "Connector xt90 receptacle, 2 pin",
+   "designation": "xt90-receptacle-2p",
+   "standard": "xt90 receptacle connector envelope, 2 pins",
+   "archetype": "housed_body",
+   "category": "electrical",
+   "material": "nylon",
+   "colour_hex": "#4A5560",
+   "dimensions": {
+    "width": 0.016,
+    "depth": 0.01,
+    "height": 0.008,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "xt90 receptacle 2-pin connector"
+  }
+ ]
+}

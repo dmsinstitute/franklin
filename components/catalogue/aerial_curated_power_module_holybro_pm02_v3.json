@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "power_module_holybro_pm02_v3",
+  "kind": "power_module",
+  "manufacturer": "Holybro",
+  "part_number": "PM02 V3",
+  "source_urls": [
+    "https://docs.holybro.com/power-module-and-pdb/power-module-comparison",
+    "https://docs.holybro.com/power-module-and-pdb/power-module/analog-power-module-setup"
+  ],
+  "status": "real_component",
+  "geometry": {
+    "cad_file": null,
+    "mass_kg": 0.020,
+    "frame": "component_origin",
+    "bounding_box_m": [0.025, 0.025, 0.010]
+  },
+  "interfaces": [
+    {"id": "battery_in", "type": "electrical.dc_power_input", "parameters": {"connector": "XT60"}},
+    {"id": "5v_out", "type": "electrical.dc_power_output", "parameters": {"nominal_voltage_v": 5.2}},
+    {"id": "current_sense", "type": "signal.analog", "parameters": {}}
+  ],
+  "performance": {
+    "min_series_cells": 2,
+    "max_series_cells": 12,
+    "max_current_a": 60.0,
+    "regulated_voltage_v": 5.2,
+    "power_telemetry_protocol": "analog_voltage_current"
+  },
+  "models": {"cad": "missing", "rigid_body": "estimated", "electrical": "published_parameters_only"},
+  "uncertainty": {
+    "geometry_estimated": false,
+    "unresolved": ["Carrier-side adapter harness, connector positions, and pin mapping are unverified."]
+  },
+  "provenance": {
+    "record_source": "Holybro power-module comparison and analog setup guide",
+    "geometry_source": "manufacturer-published envelope and mass",
+    "physical_validation": false,
+    "retrieved_on": "2026-12-07"
+  }
+}

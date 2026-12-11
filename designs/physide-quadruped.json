@@ -1,0 +1,2208 @@
+{
+  "analysis": null,
+  "assembly": {
+    "allowed_contacts": [],
+    "constraint_records": [],
+    "description": "",
+    "free_standing": true,
+    "id": "quad",
+    "instances": [
+      {
+        "instance_id": "torso",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.torso",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Torso",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "torso",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "hip_fl",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.11,
+                  -0.07,
+                  -0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "hip_fr",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.11,
+                  0.07,
+                  -0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "hip_rl",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  -0.11,
+                  -0.07,
+                  -0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "hip_rr",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  -0.11,
+                  0.07,
+                  -0.05
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "neck",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.17,
+                  0.0,
+                  0.02
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  1.5707963267948966
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#55617A",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.34,
+                0.2,
+                0.1
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": {
+          "position_m": [
+            0.0,
+            0.0,
+            0.24
+          ],
+          "rotation_euler_xyz_rad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "instance_id": "head",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.head",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Head",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "head",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "base",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  1.5707963267948966
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#55617A",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.11,
+                0.09,
+                0.08
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.05,
+                  0.0,
+                  -0.01
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "femur_fl",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.femur_fl",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Femur fl",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "femur_fl",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "knee",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.09
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#C7D2DE",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.055,
+                0.055,
+                0.11
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.045
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "tibia_fl",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.tibia_fl",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Tibia fl",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "tibia_fl",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "bottom",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.11
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#96A4B4",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.05,
+                0.05,
+                0.13
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.055
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "foot_fl",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.foot_fl",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Foot fl",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "foot_fl",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#2E343C",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.09,
+                0.07,
+                0.03
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.02,
+                  0.0,
+                  0.015
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "femur_fr",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.femur_fr",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Femur fr",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "femur_fr",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "knee",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.09
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#C7D2DE",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.055,
+                0.055,
+                0.11
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.045
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "tibia_fr",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.tibia_fr",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Tibia fr",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "tibia_fr",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "bottom",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.11
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#96A4B4",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.05,
+                0.05,
+                0.13
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.055
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "foot_fr",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.foot_fr",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Foot fr",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "foot_fr",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#2E343C",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.09,
+                0.07,
+                0.03
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.02,
+                  0.0,
+                  0.015
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "femur_rl",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.femur_rl",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Femur rl",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "femur_rl",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "knee",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.09
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#C7D2DE",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.055,
+                0.055,
+                0.11
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.045
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "tibia_rl",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.tibia_rl",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Tibia rl",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "tibia_rl",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "bottom",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.11
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#96A4B4",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.05,
+                0.05,
+                0.13
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.055
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "foot_rl",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.foot_rl",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Foot rl",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "foot_rl",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#2E343C",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.09,
+                0.07,
+                0.03
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.02,
+                  0.0,
+                  0.015
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "femur_rr",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.femur_rr",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Femur rr",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "femur_rr",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "knee",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.09
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#C7D2DE",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.055,
+                0.055,
+                0.11
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.045
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "tibia_rr",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.tibia_rr",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Tibia rr",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "tibia_rr",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "designation": "",
+              "id": "bottom",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.11
+                ],
+                "rotation_euler_xyz_rad": [
+                  -1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#96A4B4",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.05,
+                0.05,
+                0.13
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  -0.055
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      },
+      {
+        "instance_id": "foot_rr",
+        "nested_assembly": null,
+        "part": {
+          "category": "custom",
+          "id": "quad.foot_rr",
+          "mass_kg": null,
+          "material": "6061-T6 aluminium",
+          "name": "Foot rr",
+          "parameters": {
+            "angle_unit": "rad",
+            "builder": "articulated_structure_link",
+            "cut_notes": [],
+            "geometry_source": "agent_specification",
+            "geometry_status": "parametric_envelope",
+            "hole_port_count": 0,
+            "kernel_status": "not_required",
+            "length_unit": "m",
+            "link_id": "foot_rr",
+            "load_rating_force_n": null,
+            "load_rating_moment_nm": null,
+            "load_rating_status": "missing",
+            "manufacturing_process": "missing",
+            "mass_status": "estimated_from_geometry_and_material_density",
+            "mass_unit": "kg",
+            "material_density_kg_m3": 2700.0,
+            "material_density_status": "handbook",
+            "metadata": {},
+            "procurement": "fabricate",
+            "resolved_material": "6061-T6 aluminium",
+            "skin_mesh_count": 0,
+            "subtractive_primitive_count": 0,
+            "tolerance_m": null,
+            "tolerance_status": "missing"
+          },
+          "ports": [
+            {
+              "designation": "",
+              "id": "top",
+              "kind": "face",
+              "parameters": {
+                "axis_unit": "dimensionless",
+                "frame_status": "agent_specified",
+                "interface_class": "generic_face",
+                "load_limit_force_n": null,
+                "load_limit_moment_nm": null,
+                "metadata": {},
+                "mount_envelope_depth_m": null,
+                "mount_envelope_radius_m": null,
+                "position_unit": "m",
+                "tolerance_m": null
+              },
+              "transform": {
+                "position_m": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation_euler_xyz_rad": [
+                  1.5707963267948966,
+                  -0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "solids": [
+            {
+              "bore_clear": true,
+              "collides": true,
+              "color_hex": "#2E343C",
+              "height_m": null,
+              "inner_radius_m": null,
+              "material": "6061-T6 aluminium",
+              "radius_m": null,
+              "recipe": null,
+              "resolution_m": null,
+              "segments": 0,
+              "shape": "box",
+              "size_m": [
+                0.09,
+                0.07,
+                0.03
+              ],
+              "top_radius_m": null,
+              "transform": {
+                "position_m": [
+                  0.02,
+                  0.0,
+                  0.015
+                ],
+                "rotation_euler_xyz_rad": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ],
+          "standard": "agent-supplied parametric structural envelope"
+        },
+        "world_transform": null
+      }
+    ],
+    "mates": [
+      {
+        "child": "head",
+        "child_port": "base",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "torso",
+        "parent_port": "neck",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "femur_fl",
+        "child_port": "top",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.6,
+          1.6
+        ],
+        "offset_m": 0.0,
+        "parent": "torso",
+        "parent_port": "hip_fl",
+        "pose": -0.38,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "tibia_fl",
+        "child_port": "top",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -2.2,
+          2.2
+        ],
+        "offset_m": 0.0,
+        "parent": "femur_fl",
+        "parent_port": "knee",
+        "pose": 0.85,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "foot_fl",
+        "child_port": "top",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "tibia_fl",
+        "parent_port": "bottom",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "femur_fr",
+        "child_port": "top",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.6,
+          1.6
+        ],
+        "offset_m": 0.0,
+        "parent": "torso",
+        "parent_port": "hip_fr",
+        "pose": -0.38,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "tibia_fr",
+        "child_port": "top",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -2.2,
+          2.2
+        ],
+        "offset_m": 0.0,
+        "parent": "femur_fr",
+        "parent_port": "knee",
+        "pose": 0.85,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "foot_fr",
+        "child_port": "top",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "tibia_fr",
+        "parent_port": "bottom",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "femur_rl",
+        "child_port": "top",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.6,
+          1.6
+        ],
+        "offset_m": 0.0,
+        "parent": "torso",
+        "parent_port": "hip_rl",
+        "pose": -0.38,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "tibia_rl",
+        "child_port": "top",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -2.2,
+          2.2
+        ],
+        "offset_m": 0.0,
+        "parent": "femur_rl",
+        "parent_port": "knee",
+        "pose": 0.85,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "foot_rl",
+        "child_port": "top",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "tibia_rl",
+        "parent_port": "bottom",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "femur_rr",
+        "child_port": "top",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -1.6,
+          1.6
+        ],
+        "offset_m": 0.0,
+        "parent": "torso",
+        "parent_port": "hip_rr",
+        "pose": -0.38,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "tibia_rr",
+        "child_port": "top",
+        "joint": "revolute",
+        "joint_axis": "z",
+        "limits": [
+          -2.2,
+          2.2
+        ],
+        "offset_m": 0.0,
+        "parent": "femur_rr",
+        "parent_port": "knee",
+        "pose": 0.85,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "child": "foot_rr",
+        "child_port": "top",
+        "joint": "fixed",
+        "joint_axis": "z",
+        "limits": [
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.0,
+        "parent": "tibia_rr",
+        "parent_port": "bottom",
+        "pose": 0.0,
+        "role": "tree",
+        "roll_rad": 0.0,
+        "slide_m": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "name": "Quadruped",
+    "parameter_records": {
+      "articulated_structure": {
+        "closure_analysis_status": "not_applicable",
+        "compiler": "physical_agent.hardware.articulated_structure",
+        "compiler_status": "deterministic",
+        "geometry_status": "parametric_envelope",
+        "joint_records": [
+          {
+            "child": "head",
+            "child_site": "base",
+            "id": "neck",
+            "parent": "torso",
+            "parent_site": "neck",
+            "role": "tree"
+          },
+          {
+            "child": "femur_fl",
+            "child_site": "top",
+            "id": "hip_fl",
+            "parent": "torso",
+            "parent_site": "hip_fl",
+            "role": "tree"
+          },
+          {
+            "child": "tibia_fl",
+            "child_site": "top",
+            "id": "knee_fl",
+            "parent": "femur_fl",
+            "parent_site": "knee",
+            "role": "tree"
+          },
+          {
+            "child": "foot_fl",
+            "child_site": "top",
+            "id": "ankle_fl",
+            "parent": "tibia_fl",
+            "parent_site": "bottom",
+            "role": "tree"
+          },
+          {
+            "child": "femur_fr",
+            "child_site": "top",
+            "id": "hip_fr",
+            "parent": "torso",
+            "parent_site": "hip_fr",
+            "role": "tree"
+          },
+          {
+            "child": "tibia_fr",
+            "child_site": "top",
+            "id": "knee_fr",
+            "parent": "femur_fr",
+            "parent_site": "knee",
+            "role": "tree"
+          },
+          {
+            "child": "foot_fr",
+            "child_site": "top",
+            "id": "ankle_fr",
+            "parent": "tibia_fr",
+            "parent_site": "bottom",
+            "role": "tree"
+          },
+          {
+            "child": "femur_rl",
+            "child_site": "top",
+            "id": "hip_rl",
+            "parent": "torso",
+            "parent_site": "hip_rl",
+            "role": "tree"
+          },
+          {
+            "child": "tibia_rl",
+            "child_site": "top",
+            "id": "knee_rl",
+            "parent": "femur_rl",
+            "parent_site": "knee",
+            "role": "tree"
+          },
+          {
+            "child": "foot_rl",
+            "child_site": "top",
+            "id": "ankle_rl",
+            "parent": "tibia_rl",
+            "parent_site": "bottom",
+            "role": "tree"
+          },
+          {
+            "child": "femur_rr",
+            "child_site": "top",
+            "id": "hip_rr",
+            "parent": "torso",
+            "parent_site": "hip_rr",
+            "role": "tree"
+          },
+          {
+            "child": "tibia_rr",
+            "child_site": "top",
+            "id": "knee_rr",
+            "parent": "femur_rr",
+            "parent_site": "knee",
+            "role": "tree"
+          },
+          {
+            "child": "foot_rr",
+            "child_site": "top",
+            "id": "ankle_rr",
+            "parent": "tibia_rr",
+            "parent_site": "bottom",
+            "role": "tree"
+          }
+        ],
+        "root_link": "torso",
+        "schema_version": "1.0",
+        "source_units": {
+          "angle": "rad",
+          "length": "m",
+          "mass": "kg"
+        },
+        "specification_sha256": "5edaa32f276c1d25ca1de2ed958784646bdaddf815009e3357459e13dcbfcb67",
+        "structural_analysis_status": "not_run"
+      }
+    },
+    "requirement_records": []
+  },
+  "author": "physide-bridge",
+  "content_sha256": "141a29b1906b32b34b85eb8485124de4af71e8194fdeb389f1999665f0b815ca",
+  "created_utc": "2026-08-29T01:06:39+00:00",
+  "document_id": "physide-quadruped",
+  "notes": "",
+  "revision": 1,
+  "schema_version": "1.0",
+  "specification": null
+}

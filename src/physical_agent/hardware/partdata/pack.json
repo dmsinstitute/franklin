@@ -1,0 +1,8 @@
+{
+ "id": "standard_mechanical",
+ "name": "Standard mechanical families",
+ "description": "Fasteners, bearings, T-slot / tube / angle stock, transmission, linear motion, actuation, connectors, sensors, and housings, generated from published dimension tables. Families and geometry only: grounding to verified manufacturer designations is a separate layer (components/catalogue).",
+ "covers": [],
+ "part_count": 1569,
+ "source": "published dimension tables and standards (scripts/generate_partdata.py)"
+}

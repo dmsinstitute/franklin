@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "brushless_motor_emax_eco_ii_2207_2400kv",
+  "kind": "brushless_motor",
+  "manufacturer": "EMAX",
+  "part_number": "ECO II 2207 2400KV",
+  "source_urls": [
+    "https://shop.emaxmodel.com/collections/top-selling/products/emax-eco-ii-series-2207-3-6s-1700kv-1900kv-2400kv-brushless-motor-for-rc-drone-fpv-racing",
+    "https://evelta.com/content/datasheets/449-0101096015.pdf#page=9"
+  ],
+  "status": "real_component",
+  "geometry": {
+    "frame": "component_origin",
+    "cad_file": null,
+    "mass_kg": 0.0335,
+    "bounding_box_m": [
+      0.0275,
+      0.0275,
+      0.0332
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "mount",
+      "type": "mechanical.bolt_pattern",
+      "parameters": {
+        "bolt": "M3",
+        "bolt_count": 4,
+        "bolt_circle_m": 0.022627416997969524
+      }
+    }
+  ],
+  "performance": {
+    "kv_rpm_per_v": 2400,
+    "max_power_w": 720,
+    "peak_current_a": 43,
+    "battery_series_cells_min": 3,
+    "battery_series_cells_max": 4,
+    "shaft_diameter_m": 0.005
+  },
+  "models": {
+    "cad": "missing",
+    "rigid_body": "estimated"
+  },
+  "provenance": {
+    "retrieved_on": "2026-12-07",
+    "physical_validation": false
+  }
+}

@@ -1,0 +1,2932 @@
+{
+ "parts": [
+  {
+   "id": "linear_bushing_lm6uu",
+   "name": "Linear ball bushing LM6UU",
+   "designation": "LM6UU",
+   "standard": "LM6UU linear ball bushing, 6 mm shaft",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.006,
+    "outer": 0.012,
+    "width": 0.019,
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "LM6UU linear ball bushing, 6 mm shaft"
+  },
+  {
+   "id": "linear_bushing_lm8uu",
+   "name": "Linear ball bushing LM8UU",
+   "designation": "LM8UU",
+   "standard": "LM8UU linear ball bushing, 8 mm shaft",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.008,
+    "outer": 0.015,
+    "width": 0.024,
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "LM8UU linear ball bushing, 8 mm shaft"
+  },
+  {
+   "id": "linear_bushing_lm10uu",
+   "name": "Linear ball bushing LM10UU",
+   "designation": "LM10UU",
+   "standard": "LM10UU linear ball bushing, 10 mm shaft",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.01,
+    "outer": 0.019,
+    "width": 0.029,
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "LM10UU linear ball bushing, 10 mm shaft"
+  },
+  {
+   "id": "linear_bushing_lm12uu",
+   "name": "Linear ball bushing LM12UU",
+   "designation": "LM12UU",
+   "standard": "LM12UU linear ball bushing, 12 mm shaft",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.012,
+    "outer": 0.021,
+    "width": 0.03,
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "LM12UU linear ball bushing, 12 mm shaft"
+  },
+  {
+   "id": "linear_bushing_lm16uu",
+   "name": "Linear ball bushing LM16UU",
+   "designation": "LM16UU",
+   "standard": "LM16UU linear ball bushing, 16 mm shaft",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.016,
+    "outer": 0.028,
+    "width": 0.037,
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "LM16UU linear ball bushing, 16 mm shaft"
+  },
+  {
+   "id": "linear_bushing_lm20uu",
+   "name": "Linear ball bushing LM20UU",
+   "designation": "LM20UU",
+   "standard": "LM20UU linear ball bushing, 20 mm shaft",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.02,
+    "outer": 0.032,
+    "width": 0.042,
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "LM20UU linear ball bushing, 20 mm shaft"
+  },
+  {
+   "id": "linear_bushing_lm25uu",
+   "name": "Linear ball bushing LM25UU",
+   "designation": "LM25UU",
+   "standard": "LM25UU linear ball bushing, 25 mm shaft",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.025,
+    "outer": 0.04,
+    "width": 0.058,
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "LM25UU linear ball bushing, 25 mm shaft"
+  },
+  {
+   "id": "rail_mgn9_100",
+   "name": "MGN9 linear rail, 100 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.1,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 100 mm"
+  },
+  {
+   "id": "rail_mgn9_150",
+   "name": "MGN9 linear rail, 150 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.15,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 150 mm"
+  },
+  {
+   "id": "rail_mgn9_200",
+   "name": "MGN9 linear rail, 200 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.2,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 200 mm"
+  },
+  {
+   "id": "rail_mgn9_250",
+   "name": "MGN9 linear rail, 250 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.25,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 250 mm"
+  },
+  {
+   "id": "rail_mgn9_300",
+   "name": "MGN9 linear rail, 300 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.3,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 300 mm"
+  },
+  {
+   "id": "rail_mgn9_350",
+   "name": "MGN9 linear rail, 350 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 350 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.35,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 350 mm"
+  },
+  {
+   "id": "rail_mgn9_400",
+   "name": "MGN9 linear rail, 400 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.4,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 400 mm"
+  },
+  {
+   "id": "rail_mgn9_450",
+   "name": "MGN9 linear rail, 450 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 450 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.45,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 450 mm"
+  },
+  {
+   "id": "rail_mgn9_500",
+   "name": "MGN9 linear rail, 500 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.5,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 500 mm"
+  },
+  {
+   "id": "rail_mgn9_550",
+   "name": "MGN9 linear rail, 550 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 550 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.55,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 550 mm"
+  },
+  {
+   "id": "rail_mgn9_600",
+   "name": "MGN9 linear rail, 600 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.6,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 600 mm"
+  },
+  {
+   "id": "rail_mgn9_650",
+   "name": "MGN9 linear rail, 650 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 650 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.65,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 650 mm"
+  },
+  {
+   "id": "rail_mgn9_700",
+   "name": "MGN9 linear rail, 700 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 700 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.7,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 700 mm"
+  },
+  {
+   "id": "rail_mgn9_750",
+   "name": "MGN9 linear rail, 750 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 750 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.75,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 750 mm"
+  },
+  {
+   "id": "rail_mgn9_800",
+   "name": "MGN9 linear rail, 800 mm",
+   "designation": "MGN9",
+   "standard": "MGN9 profile rail, 9 x 6.5 mm, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.009,
+    "height": 0.0065,
+    "length": 0.8,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN9 profile rail, 9 x 6.5 mm, 800 mm"
+  },
+  {
+   "id": "rail_mgn12_100",
+   "name": "MGN12 linear rail, 100 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.1,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 100 mm"
+  },
+  {
+   "id": "rail_mgn12_150",
+   "name": "MGN12 linear rail, 150 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.15,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 150 mm"
+  },
+  {
+   "id": "rail_mgn12_200",
+   "name": "MGN12 linear rail, 200 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.2,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 200 mm"
+  },
+  {
+   "id": "rail_mgn12_250",
+   "name": "MGN12 linear rail, 250 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.25,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 250 mm"
+  },
+  {
+   "id": "rail_mgn12_300",
+   "name": "MGN12 linear rail, 300 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.3,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 300 mm"
+  },
+  {
+   "id": "rail_mgn12_350",
+   "name": "MGN12 linear rail, 350 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 350 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.35,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 350 mm"
+  },
+  {
+   "id": "rail_mgn12_400",
+   "name": "MGN12 linear rail, 400 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.4,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 400 mm"
+  },
+  {
+   "id": "rail_mgn12_450",
+   "name": "MGN12 linear rail, 450 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 450 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.45,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 450 mm"
+  },
+  {
+   "id": "rail_mgn12_500",
+   "name": "MGN12 linear rail, 500 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.5,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 500 mm"
+  },
+  {
+   "id": "rail_mgn12_550",
+   "name": "MGN12 linear rail, 550 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 550 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.55,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 550 mm"
+  },
+  {
+   "id": "rail_mgn12_600",
+   "name": "MGN12 linear rail, 600 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.6,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 600 mm"
+  },
+  {
+   "id": "rail_mgn12_650",
+   "name": "MGN12 linear rail, 650 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 650 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.65,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 650 mm"
+  },
+  {
+   "id": "rail_mgn12_700",
+   "name": "MGN12 linear rail, 700 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 700 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.7,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 700 mm"
+  },
+  {
+   "id": "rail_mgn12_750",
+   "name": "MGN12 linear rail, 750 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 750 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.75,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 750 mm"
+  },
+  {
+   "id": "rail_mgn12_800",
+   "name": "MGN12 linear rail, 800 mm",
+   "designation": "MGN12",
+   "standard": "MGN12 profile rail, 12 x 8 mm, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.012,
+    "height": 0.008,
+    "length": 0.8,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN12 profile rail, 12 x 8 mm, 800 mm"
+  },
+  {
+   "id": "rail_mgn15_100",
+   "name": "MGN15 linear rail, 100 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.1,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 100 mm"
+  },
+  {
+   "id": "rail_mgn15_150",
+   "name": "MGN15 linear rail, 150 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.15,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 150 mm"
+  },
+  {
+   "id": "rail_mgn15_200",
+   "name": "MGN15 linear rail, 200 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.2,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 200 mm"
+  },
+  {
+   "id": "rail_mgn15_250",
+   "name": "MGN15 linear rail, 250 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.25,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 250 mm"
+  },
+  {
+   "id": "rail_mgn15_300",
+   "name": "MGN15 linear rail, 300 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.3,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 300 mm"
+  },
+  {
+   "id": "rail_mgn15_350",
+   "name": "MGN15 linear rail, 350 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 350 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.35,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 350 mm"
+  },
+  {
+   "id": "rail_mgn15_400",
+   "name": "MGN15 linear rail, 400 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.4,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 400 mm"
+  },
+  {
+   "id": "rail_mgn15_450",
+   "name": "MGN15 linear rail, 450 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 450 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.45,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 450 mm"
+  },
+  {
+   "id": "rail_mgn15_500",
+   "name": "MGN15 linear rail, 500 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.5,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 500 mm"
+  },
+  {
+   "id": "rail_mgn15_550",
+   "name": "MGN15 linear rail, 550 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 550 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.55,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 550 mm"
+  },
+  {
+   "id": "rail_mgn15_600",
+   "name": "MGN15 linear rail, 600 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.6,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 600 mm"
+  },
+  {
+   "id": "rail_mgn15_650",
+   "name": "MGN15 linear rail, 650 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 650 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.65,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 650 mm"
+  },
+  {
+   "id": "rail_mgn15_700",
+   "name": "MGN15 linear rail, 700 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 700 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.7,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 700 mm"
+  },
+  {
+   "id": "rail_mgn15_750",
+   "name": "MGN15 linear rail, 750 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 750 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.75,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 750 mm"
+  },
+  {
+   "id": "rail_mgn15_800",
+   "name": "MGN15 linear rail, 800 mm",
+   "designation": "MGN15",
+   "standard": "MGN15 profile rail, 15 x 10 mm, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "section": "rectangle",
+    "width": 0.015,
+    "height": 0.01,
+    "length": 0.8,
+    "corner": 0.0006
+   },
+   "procurement": "standard",
+   "order_as": "MGN15 profile rail, 15 x 10 mm, 800 mm"
+  },
+  {
+   "id": "linear_shaft_d6_50",
+   "name": "Linear shaft \u00d86 x 50 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 50 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.05
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 50 mm"
+  },
+  {
+   "id": "linear_shaft_d6_75",
+   "name": "Linear shaft \u00d86 x 75 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 75 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.075
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 75 mm"
+  },
+  {
+   "id": "linear_shaft_d6_100",
+   "name": "Linear shaft \u00d86 x 100 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 100 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.1
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 100 mm"
+  },
+  {
+   "id": "linear_shaft_d6_150",
+   "name": "Linear shaft \u00d86 x 150 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 150 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.15
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 150 mm"
+  },
+  {
+   "id": "linear_shaft_d6_200",
+   "name": "Linear shaft \u00d86 x 200 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 200 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.2
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 200 mm"
+  },
+  {
+   "id": "linear_shaft_d6_250",
+   "name": "Linear shaft \u00d86 x 250 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 250 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.25
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 250 mm"
+  },
+  {
+   "id": "linear_shaft_d6_300",
+   "name": "Linear shaft \u00d86 x 300 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 300 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.3
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 300 mm"
+  },
+  {
+   "id": "linear_shaft_d6_350",
+   "name": "Linear shaft \u00d86 x 350 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 350 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.35
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 350 mm"
+  },
+  {
+   "id": "linear_shaft_d6_400",
+   "name": "Linear shaft \u00d86 x 400 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 400 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.4
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 400 mm"
+  },
+  {
+   "id": "linear_shaft_d6_450",
+   "name": "Linear shaft \u00d86 x 450 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 450 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.45
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 450 mm"
+  },
+  {
+   "id": "linear_shaft_d6_500",
+   "name": "Linear shaft \u00d86 x 500 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 500 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.5
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 500 mm"
+  },
+  {
+   "id": "linear_shaft_d6_600",
+   "name": "Linear shaft \u00d86 x 600 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 600 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.6
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 600 mm"
+  },
+  {
+   "id": "linear_shaft_d6_700",
+   "name": "Linear shaft \u00d86 x 700 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 700 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.7
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 700 mm"
+  },
+  {
+   "id": "linear_shaft_d6_800",
+   "name": "Linear shaft \u00d86 x 800 mm",
+   "designation": "\u00d86 h6",
+   "standard": "precision linear shaft, 6 mm h6, 800 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.006,
+      "length": 0.8
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 6 mm h6, 800 mm"
+  },
+  {
+   "id": "linear_shaft_d8_50",
+   "name": "Linear shaft \u00d88 x 50 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 50 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.05
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 50 mm"
+  },
+  {
+   "id": "linear_shaft_d8_75",
+   "name": "Linear shaft \u00d88 x 75 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 75 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.075
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 75 mm"
+  },
+  {
+   "id": "linear_shaft_d8_100",
+   "name": "Linear shaft \u00d88 x 100 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 100 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.1
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 100 mm"
+  },
+  {
+   "id": "linear_shaft_d8_150",
+   "name": "Linear shaft \u00d88 x 150 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 150 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.15
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 150 mm"
+  },
+  {
+   "id": "linear_shaft_d8_200",
+   "name": "Linear shaft \u00d88 x 200 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 200 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.2
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 200 mm"
+  },
+  {
+   "id": "linear_shaft_d8_250",
+   "name": "Linear shaft \u00d88 x 250 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 250 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.25
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 250 mm"
+  },
+  {
+   "id": "linear_shaft_d8_300",
+   "name": "Linear shaft \u00d88 x 300 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 300 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.3
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 300 mm"
+  },
+  {
+   "id": "linear_shaft_d8_350",
+   "name": "Linear shaft \u00d88 x 350 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 350 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.35
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 350 mm"
+  },
+  {
+   "id": "linear_shaft_d8_400",
+   "name": "Linear shaft \u00d88 x 400 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 400 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.4
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 400 mm"
+  },
+  {
+   "id": "linear_shaft_d8_450",
+   "name": "Linear shaft \u00d88 x 450 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 450 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.45
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 450 mm"
+  },
+  {
+   "id": "linear_shaft_d8_500",
+   "name": "Linear shaft \u00d88 x 500 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 500 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.5
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 500 mm"
+  },
+  {
+   "id": "linear_shaft_d8_600",
+   "name": "Linear shaft \u00d88 x 600 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 600 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.6
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 600 mm"
+  },
+  {
+   "id": "linear_shaft_d8_700",
+   "name": "Linear shaft \u00d88 x 700 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 700 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.7
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 700 mm"
+  },
+  {
+   "id": "linear_shaft_d8_800",
+   "name": "Linear shaft \u00d88 x 800 mm",
+   "designation": "\u00d88 h6",
+   "standard": "precision linear shaft, 8 mm h6, 800 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.008,
+      "length": 0.8
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 8 mm h6, 800 mm"
+  },
+  {
+   "id": "linear_shaft_d10_50",
+   "name": "Linear shaft \u00d810 x 50 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 50 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.05
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 50 mm"
+  },
+  {
+   "id": "linear_shaft_d10_75",
+   "name": "Linear shaft \u00d810 x 75 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 75 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.075
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 75 mm"
+  },
+  {
+   "id": "linear_shaft_d10_100",
+   "name": "Linear shaft \u00d810 x 100 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 100 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.1
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 100 mm"
+  },
+  {
+   "id": "linear_shaft_d10_150",
+   "name": "Linear shaft \u00d810 x 150 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 150 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.15
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 150 mm"
+  },
+  {
+   "id": "linear_shaft_d10_200",
+   "name": "Linear shaft \u00d810 x 200 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 200 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.2
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 200 mm"
+  },
+  {
+   "id": "linear_shaft_d10_250",
+   "name": "Linear shaft \u00d810 x 250 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 250 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.25
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 250 mm"
+  },
+  {
+   "id": "linear_shaft_d10_300",
+   "name": "Linear shaft \u00d810 x 300 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 300 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.3
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 300 mm"
+  },
+  {
+   "id": "linear_shaft_d10_350",
+   "name": "Linear shaft \u00d810 x 350 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 350 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.35
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 350 mm"
+  },
+  {
+   "id": "linear_shaft_d10_400",
+   "name": "Linear shaft \u00d810 x 400 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 400 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.4
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 400 mm"
+  },
+  {
+   "id": "linear_shaft_d10_450",
+   "name": "Linear shaft \u00d810 x 450 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 450 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.45
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 450 mm"
+  },
+  {
+   "id": "linear_shaft_d10_500",
+   "name": "Linear shaft \u00d810 x 500 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 500 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.5
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 500 mm"
+  },
+  {
+   "id": "linear_shaft_d10_600",
+   "name": "Linear shaft \u00d810 x 600 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 600 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.6
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 600 mm"
+  },
+  {
+   "id": "linear_shaft_d10_700",
+   "name": "Linear shaft \u00d810 x 700 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 700 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.7
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 700 mm"
+  },
+  {
+   "id": "linear_shaft_d10_800",
+   "name": "Linear shaft \u00d810 x 800 mm",
+   "designation": "\u00d810 h6",
+   "standard": "precision linear shaft, 10 mm h6, 800 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.01,
+      "length": 0.8
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 10 mm h6, 800 mm"
+  },
+  {
+   "id": "linear_shaft_d12_50",
+   "name": "Linear shaft \u00d812 x 50 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 50 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.05
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 50 mm"
+  },
+  {
+   "id": "linear_shaft_d12_75",
+   "name": "Linear shaft \u00d812 x 75 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 75 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.075
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 75 mm"
+  },
+  {
+   "id": "linear_shaft_d12_100",
+   "name": "Linear shaft \u00d812 x 100 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 100 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.1
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 100 mm"
+  },
+  {
+   "id": "linear_shaft_d12_150",
+   "name": "Linear shaft \u00d812 x 150 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 150 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.15
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 150 mm"
+  },
+  {
+   "id": "linear_shaft_d12_200",
+   "name": "Linear shaft \u00d812 x 200 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 200 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.2
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 200 mm"
+  },
+  {
+   "id": "linear_shaft_d12_250",
+   "name": "Linear shaft \u00d812 x 250 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 250 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.25
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 250 mm"
+  },
+  {
+   "id": "linear_shaft_d12_300",
+   "name": "Linear shaft \u00d812 x 300 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 300 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.3
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 300 mm"
+  },
+  {
+   "id": "linear_shaft_d12_350",
+   "name": "Linear shaft \u00d812 x 350 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 350 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.35
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 350 mm"
+  },
+  {
+   "id": "linear_shaft_d12_400",
+   "name": "Linear shaft \u00d812 x 400 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 400 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.4
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 400 mm"
+  },
+  {
+   "id": "linear_shaft_d12_450",
+   "name": "Linear shaft \u00d812 x 450 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 450 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.45
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 450 mm"
+  },
+  {
+   "id": "linear_shaft_d12_500",
+   "name": "Linear shaft \u00d812 x 500 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 500 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.5
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 500 mm"
+  },
+  {
+   "id": "linear_shaft_d12_600",
+   "name": "Linear shaft \u00d812 x 600 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 600 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.6
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 600 mm"
+  },
+  {
+   "id": "linear_shaft_d12_700",
+   "name": "Linear shaft \u00d812 x 700 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 700 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.7
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 700 mm"
+  },
+  {
+   "id": "linear_shaft_d12_800",
+   "name": "Linear shaft \u00d812 x 800 mm",
+   "designation": "\u00d812 h6",
+   "standard": "precision linear shaft, 12 mm h6, 800 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.8
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 12 mm h6, 800 mm"
+  },
+  {
+   "id": "linear_shaft_d16_50",
+   "name": "Linear shaft \u00d816 x 50 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 50 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.05
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 50 mm"
+  },
+  {
+   "id": "linear_shaft_d16_75",
+   "name": "Linear shaft \u00d816 x 75 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 75 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.075
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 75 mm"
+  },
+  {
+   "id": "linear_shaft_d16_100",
+   "name": "Linear shaft \u00d816 x 100 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 100 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.1
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 100 mm"
+  },
+  {
+   "id": "linear_shaft_d16_150",
+   "name": "Linear shaft \u00d816 x 150 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 150 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.15
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 150 mm"
+  },
+  {
+   "id": "linear_shaft_d16_200",
+   "name": "Linear shaft \u00d816 x 200 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 200 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.2
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 200 mm"
+  },
+  {
+   "id": "linear_shaft_d16_250",
+   "name": "Linear shaft \u00d816 x 250 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 250 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.25
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 250 mm"
+  },
+  {
+   "id": "linear_shaft_d16_300",
+   "name": "Linear shaft \u00d816 x 300 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 300 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.3
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 300 mm"
+  },
+  {
+   "id": "linear_shaft_d16_350",
+   "name": "Linear shaft \u00d816 x 350 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 350 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.35
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 350 mm"
+  },
+  {
+   "id": "linear_shaft_d16_400",
+   "name": "Linear shaft \u00d816 x 400 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 400 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.4
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 400 mm"
+  },
+  {
+   "id": "linear_shaft_d16_450",
+   "name": "Linear shaft \u00d816 x 450 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 450 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.45
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 450 mm"
+  },
+  {
+   "id": "linear_shaft_d16_500",
+   "name": "Linear shaft \u00d816 x 500 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 500 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.5
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 500 mm"
+  },
+  {
+   "id": "linear_shaft_d16_600",
+   "name": "Linear shaft \u00d816 x 600 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 600 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.6
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 600 mm"
+  },
+  {
+   "id": "linear_shaft_d16_700",
+   "name": "Linear shaft \u00d816 x 700 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 700 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.7
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 700 mm"
+  },
+  {
+   "id": "linear_shaft_d16_800",
+   "name": "Linear shaft \u00d816 x 800 mm",
+   "designation": "\u00d816 h6",
+   "standard": "precision linear shaft, 16 mm h6, 800 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.8
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 16 mm h6, 800 mm"
+  },
+  {
+   "id": "linear_shaft_d20_50",
+   "name": "Linear shaft \u00d820 x 50 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 50 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.05
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 50 mm"
+  },
+  {
+   "id": "linear_shaft_d20_75",
+   "name": "Linear shaft \u00d820 x 75 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 75 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.075
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 75 mm"
+  },
+  {
+   "id": "linear_shaft_d20_100",
+   "name": "Linear shaft \u00d820 x 100 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 100 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.1
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 100 mm"
+  },
+  {
+   "id": "linear_shaft_d20_150",
+   "name": "Linear shaft \u00d820 x 150 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 150 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.15
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 150 mm"
+  },
+  {
+   "id": "linear_shaft_d20_200",
+   "name": "Linear shaft \u00d820 x 200 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 200 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.2
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 200 mm"
+  },
+  {
+   "id": "linear_shaft_d20_250",
+   "name": "Linear shaft \u00d820 x 250 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 250 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.25
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 250 mm"
+  },
+  {
+   "id": "linear_shaft_d20_300",
+   "name": "Linear shaft \u00d820 x 300 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 300 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.3
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 300 mm"
+  },
+  {
+   "id": "linear_shaft_d20_350",
+   "name": "Linear shaft \u00d820 x 350 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 350 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.35
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 350 mm"
+  },
+  {
+   "id": "linear_shaft_d20_400",
+   "name": "Linear shaft \u00d820 x 400 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 400 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.4
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 400 mm"
+  },
+  {
+   "id": "linear_shaft_d20_450",
+   "name": "Linear shaft \u00d820 x 450 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 450 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.45
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 450 mm"
+  },
+  {
+   "id": "linear_shaft_d20_500",
+   "name": "Linear shaft \u00d820 x 500 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 500 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.5
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 500 mm"
+  },
+  {
+   "id": "linear_shaft_d20_600",
+   "name": "Linear shaft \u00d820 x 600 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 600 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.6
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 600 mm"
+  },
+  {
+   "id": "linear_shaft_d20_700",
+   "name": "Linear shaft \u00d820 x 700 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 700 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.7
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 700 mm"
+  },
+  {
+   "id": "linear_shaft_d20_800",
+   "name": "Linear shaft \u00d820 x 800 mm",
+   "designation": "\u00d820 h6",
+   "standard": "precision linear shaft, 20 mm h6, 800 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.8
+     }
+    ],
+    "chamfer": 0.0005
+   },
+   "procurement": "standard",
+   "order_as": "precision linear shaft, 20 mm h6, 800 mm"
+  },
+  {
+   "id": "ballscrew_sfu1204_200",
+   "name": "SFU1204 ball screw, 200 mm",
+   "designation": "SFU1204",
+   "standard": "SFU1204 rolled ball screw, 12 mm x 4 mm lead, 200 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.2
+     }
+    ],
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "SFU1204 rolled ball screw, 12 mm x 4 mm lead, 200 mm"
+  },
+  {
+   "id": "ballscrew_sfu1204_400",
+   "name": "SFU1204 ball screw, 400 mm",
+   "designation": "SFU1204",
+   "standard": "SFU1204 rolled ball screw, 12 mm x 4 mm lead, 400 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.012,
+      "length": 0.4
+     }
+    ],
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "SFU1204 rolled ball screw, 12 mm x 4 mm lead, 400 mm"
+  },
+  {
+   "id": "ballnut_sfu1204",
+   "name": "SFU1204 ball nut",
+   "designation": "SFU1204",
+   "standard": "SFU1204 single ball nut, 42 mm flange",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.012,
+    "outer": 0.022,
+    "width": 0.035,
+    "flange_outer": 0.042,
+    "flange_width": 0.01
+   },
+   "procurement": "standard",
+   "order_as": "SFU1204 single ball nut, 42 mm flange"
+  },
+  {
+   "id": "ballscrew_sfu1605_200",
+   "name": "SFU1605 ball screw, 200 mm",
+   "designation": "SFU1605",
+   "standard": "SFU1605 rolled ball screw, 16 mm x 5 mm lead, 200 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.2
+     }
+    ],
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "SFU1605 rolled ball screw, 16 mm x 5 mm lead, 200 mm"
+  },
+  {
+   "id": "ballscrew_sfu1605_400",
+   "name": "SFU1605 ball screw, 400 mm",
+   "designation": "SFU1605",
+   "standard": "SFU1605 rolled ball screw, 16 mm x 5 mm lead, 400 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.016,
+      "length": 0.4
+     }
+    ],
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "SFU1605 rolled ball screw, 16 mm x 5 mm lead, 400 mm"
+  },
+  {
+   "id": "ballnut_sfu1605",
+   "name": "SFU1605 ball nut",
+   "designation": "SFU1605",
+   "standard": "SFU1605 single ball nut, 48 mm flange",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.016,
+    "outer": 0.028,
+    "width": 0.042,
+    "flange_outer": 0.048,
+    "flange_width": 0.01
+   },
+   "procurement": "standard",
+   "order_as": "SFU1605 single ball nut, 48 mm flange"
+  },
+  {
+   "id": "ballscrew_sfu2005_200",
+   "name": "SFU2005 ball screw, 200 mm",
+   "designation": "SFU2005",
+   "standard": "SFU2005 rolled ball screw, 20 mm x 5 mm lead, 200 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.2
+     }
+    ],
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "SFU2005 rolled ball screw, 20 mm x 5 mm lead, 200 mm"
+  },
+  {
+   "id": "ballscrew_sfu2005_400",
+   "name": "SFU2005 ball screw, 400 mm",
+   "designation": "SFU2005",
+   "standard": "SFU2005 rolled ball screw, 20 mm x 5 mm lead, 400 mm",
+   "archetype": "stepped_shaft",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "steps": [
+     {
+      "diameter": 0.02,
+      "length": 0.4
+     }
+    ],
+    "chamfer": 0.0004
+   },
+   "procurement": "standard",
+   "order_as": "SFU2005 rolled ball screw, 20 mm x 5 mm lead, 400 mm"
+  },
+  {
+   "id": "ballnut_sfu2005",
+   "name": "SFU2005 ball nut",
+   "designation": "SFU2005",
+   "standard": "SFU2005 single ball nut, 58 mm flange",
+   "archetype": "bored_disc",
+   "category": "linear_motion",
+   "material": "bearing steel",
+   "colour_hex": "#8D949C",
+   "dimensions": {
+    "bore": 0.02,
+    "outer": 0.036,
+    "width": 0.044,
+    "flange_outer": 0.058,
+    "flange_width": 0.012
+   },
+   "procurement": "standard",
+   "order_as": "SFU2005 single ball nut, 58 mm flange"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "id": "propeller_hqprop_5x43x3v2s_pc",
+  "kind": "propeller",
+  "manufacturer": "HQProp",
+  "part_number": "HQ5X4.3X3V2S-PC",
+  "source_urls": [
+    "https://www.hqprop.com/hq-freestyle-prop-5x43x3v2s-2cw2ccw-poly-carbonate-p0233.html"
+  ],
+  "status": "real_component",
+  "geometry": {
+    "frame": "component_origin",
+    "cad_file": null,
+    "mass_kg": 0.0038,
+    "bounding_box_m": [
+      0.127,
+      0.127,
+      0.0065
+    ]
+  },
+  "interfaces": [],
+  "performance": {
+    "diameter_m": 0.127,
+    "pitch_m": 0.10922,
+    "blade_count": 3
+  },
+  "models": {
+    "cad": "missing",
+    "rigid_body": "estimated"
+  },
+  "provenance": {
+    "retrieved_on": "2026-12-07",
+    "physical_validation": false
+  }
+}

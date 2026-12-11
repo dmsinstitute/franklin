@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Franklin live view</title>
+<style>body{margin:1rem;background:#10141b;color:white;font:1rem system-ui}img{display:block;max-width:100%;max-height:85vh}</style>
+<h1>Franklin live view</h1><p id="status">Connecting…</p><img hidden alt="Shared Franklin editor viewport">
+<script>
+const invite = location.hash.slice(1), picture = document.querySelector('img'), statusText = document.querySelector('#status');
+async function update(){
+  try {
+    const response = await fetch('/api/live-view',{headers:{'X-View-Invite':invite},cache:'no-store'});
+    if(!response.ok){picture.hidden=true;statusText.textContent='This invitation is inactive.';return;}
+    const previous=picture.src;
+    picture.src=URL.createObjectURL(await response.blob());
+    if(previous) URL.revokeObjectURL(previous);
+    picture.hidden=false;statusText.textContent='Watching the shared 3D view';
+  } catch {statusText.textContent='Reconnecting…';}
+  setTimeout(update,1500);
+}
+update();
+</script>

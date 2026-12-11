@@ -1,0 +1,224 @@
+{
+ "parts": [
+  {
+   "id": "limit_switch_subminiature",
+   "name": "Limit switch, subminiature lever",
+   "designation": "subminiature",
+   "standard": "subminiature basic switch, 12.8 x 6.5 x 5.8 mm, 9.5 mm hole pitch",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "ABS",
+   "colour_hex": "#101317",
+   "dimensions": {
+    "width": 0.0128,
+    "depth": 0.0058,
+    "height": 0.0065,
+    "corner": 0.0005,
+    "hole_diameter": 0.0021,
+    "holes": [
+     [
+      -0.00475,
+      0.0
+     ],
+     [
+      0.00475,
+      0.0
+     ]
+    ]
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing until trip_pose declared"
+  },
+  {
+   "id": "encoder_d30x12",
+   "name": "Rotary encoder d30x12",
+   "designation": "d30x12",
+   "standard": "encoder envelope \u00d830 x 12 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "ABS",
+   "colour_hex": "#2A2E33",
+   "dimensions": {
+    "width": 0.03,
+    "depth": 0.03,
+    "height": 0.012,
+    "corner": 0.006
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; geometry only"
+  },
+  {
+   "id": "encoder_d38x12",
+   "name": "Rotary encoder d38x12",
+   "designation": "d38x12",
+   "standard": "encoder envelope \u00d838 x 12 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "ABS",
+   "colour_hex": "#2A2E33",
+   "dimensions": {
+    "width": 0.038,
+    "depth": 0.038,
+    "height": 0.012,
+    "corner": 0.0076
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; geometry only"
+  },
+  {
+   "id": "encoder_d50x20",
+   "name": "Rotary encoder d50x20",
+   "designation": "d50x20",
+   "standard": "encoder envelope \u00d850 x 20 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "ABS",
+   "colour_hex": "#2A2E33",
+   "dimensions": {
+    "width": 0.05,
+    "depth": 0.05,
+    "height": 0.02,
+    "corner": 0.010000000000000002
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; geometry only"
+  },
+  {
+   "id": "encoder_d58x15",
+   "name": "Rotary encoder d58x15",
+   "designation": "d58x15",
+   "standard": "encoder envelope \u00d858 x 15 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "ABS",
+   "colour_hex": "#2A2E33",
+   "dimensions": {
+    "width": 0.058,
+    "depth": 0.058,
+    "height": 0.015,
+    "corner": 0.011600000000000001
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; geometry only"
+  },
+  {
+   "id": "imu_15_15_4",
+   "name": "IMU module 15x15x4",
+   "designation": "15x15x4",
+   "standard": "IMU envelope 15x15x4 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "ABS",
+   "colour_hex": "#1B5E20",
+   "dimensions": {
+    "width": 0.015,
+    "depth": 0.015,
+    "height": 0.004,
+    "corner": 0.0008
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; geometry only"
+  },
+  {
+   "id": "imu_20_15_5",
+   "name": "IMU module 20x15x5",
+   "designation": "20x15x5",
+   "standard": "IMU envelope 20x15x5 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "ABS",
+   "colour_hex": "#1B5E20",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.015,
+    "height": 0.005,
+    "corner": 0.0008
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; geometry only"
+  },
+  {
+   "id": "imu_25_20_6",
+   "name": "IMU module 25x20x6",
+   "designation": "25x20x6",
+   "standard": "IMU envelope 25x20x6 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "ABS",
+   "colour_hex": "#1B5E20",
+   "dimensions": {
+    "width": 0.025,
+    "depth": 0.02,
+    "height": 0.006,
+    "corner": 0.0008
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; geometry only"
+  },
+  {
+   "id": "ft_sensor_d45x30",
+   "name": "Force-torque sensor d45x30",
+   "designation": "d45x30",
+   "standard": "F-T envelope \u00d845 x 30 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#455A64",
+   "dimensions": {
+    "width": 0.045,
+    "depth": 0.045,
+    "height": 0.03,
+    "corner": 0.00675
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; calibration matrix missing"
+  },
+  {
+   "id": "ft_sensor_d60x40",
+   "name": "Force-torque sensor d60x40",
+   "designation": "d60x40",
+   "standard": "F-T envelope \u00d860 x 40 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#455A64",
+   "dimensions": {
+    "width": 0.06,
+    "depth": 0.06,
+    "height": 0.04,
+    "corner": 0.009
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; calibration matrix missing"
+  },
+  {
+   "id": "ft_sensor_d85x50",
+   "name": "Force-torque sensor d85x50",
+   "designation": "d85x50",
+   "standard": "F-T envelope \u00d885 x 50 mm",
+   "archetype": "housed_body",
+   "category": "hardware",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#455A64",
+   "dimensions": {
+    "width": 0.085,
+    "depth": 0.085,
+    "height": 0.05,
+    "corner": 0.012750000000000001
+   },
+   "procurement": "select",
+   "order_as": "",
+   "notes": "capability_status=missing; calibration matrix missing"
+  }
+ ]
+}

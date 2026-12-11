@@ -1,0 +1,816 @@
+{
+  "benchmark_id": "printer_axis_v1",
+  "checks": {
+    "cad_artifacts": [
+      {
+        "backend": "analytic",
+        "dimensions_m": [
+          0.45,
+          0.02,
+          0.02
+        ],
+        "facet_count": 12,
+        "mesh_sha256": "da429b58b2712f137da80d988eec4faa95305e742021cd84b4643a0b31b6d691",
+        "part_id": "printer_axis_frame",
+        "part_kind": "frame",
+        "primitive_count": 1
+      },
+      {
+        "backend": "analytic",
+        "dimensions_m": [
+          0.4,
+          0.012,
+          0.008
+        ],
+        "facet_count": 12,
+        "mesh_sha256": "84ee4deaee75c4536df764cafcbd0880367df40a6f71bf63fb8bfcfa1b2f84bf",
+        "part_id": "printer_axis_rail",
+        "part_kind": "rail",
+        "primitive_count": 1
+      },
+      {
+        "backend": "analytic",
+        "dimensions_m": [
+          0.045,
+          0.027,
+          0.01
+        ],
+        "facet_count": 12,
+        "mesh_sha256": "9ec96e30638c62fa0c2d337d658c088fe234aa07adfd2c9235f90b732fcf3cdd",
+        "part_id": "printer_axis_carriage",
+        "part_kind": "carriage",
+        "primitive_count": 1
+      },
+      {
+        "backend": "analytic",
+        "dimensions_m": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "facet_count": 24,
+        "mesh_sha256": "3601deb775bb70b8a0a0e5564f12be0a911a3835bb650aa73127bb87efefbdcc",
+        "part_id": "printer_axis_bracket",
+        "part_kind": "bracket",
+        "primitive_count": 2
+      }
+    ],
+    "initial_fastener_access": {
+      "accessible": false,
+      "adapter": "analytic_capsule_sweep",
+      "blocked_by": [
+        "rail_end_safety_cover_generated_v1"
+      ],
+      "check": "tool_accessibility",
+      "nearest_blocker_distance_m": 0.001,
+      "query_id": "rear_rail_fastener_driver_access",
+      "seed": 42019
+    },
+    "reachability": [
+      {
+        "adapter": "analytic_spherical_workspace",
+        "check": "reachability",
+        "distance_m": 0.626897120746,
+        "evaluated_arms": [
+          "left_arm",
+          "right_arm"
+        ],
+        "query_id": "fixture_frame",
+        "reachable": true,
+        "reason_code": "reachable",
+        "seed": 42021,
+        "selected_arm": "left_arm"
+      },
+      {
+        "adapter": "analytic_spherical_workspace",
+        "check": "reachability",
+        "distance_m": 0.632329819003,
+        "evaluated_arms": [
+          "left_arm",
+          "right_arm"
+        ],
+        "query_id": "install_rail",
+        "reachable": true,
+        "reason_code": "reachable",
+        "seed": 42021,
+        "selected_arm": "left_arm"
+      },
+      {
+        "adapter": "analytic_spherical_workspace",
+        "check": "reachability",
+        "distance_m": 0.732778274787,
+        "evaluated_arms": [
+          "left_arm",
+          "right_arm"
+        ],
+        "query_id": "tighten_rear_rail_fastener",
+        "reachable": true,
+        "reason_code": "reachable",
+        "seed": 42021,
+        "selected_arm": "left_arm"
+      },
+      {
+        "adapter": "analytic_spherical_workspace",
+        "check": "reachability",
+        "distance_m": 0.505618433208,
+        "evaluated_arms": [
+          "left_arm",
+          "right_arm"
+        ],
+        "query_id": "mount_motor",
+        "reachable": true,
+        "reason_code": "reachable",
+        "seed": 42021,
+        "selected_arm": "left_arm"
+      },
+      {
+        "adapter": "analytic_spherical_workspace",
+        "check": "reachability",
+        "distance_m": 0.607371385562,
+        "evaluated_arms": [
+          "left_arm",
+          "right_arm"
+        ],
+        "query_id": "route_belt",
+        "reachable": true,
+        "reason_code": "reachable",
+        "seed": 42021,
+        "selected_arm": "left_arm"
+      },
+      {
+        "adapter": "analytic_spherical_workspace",
+        "check": "reachability",
+        "distance_m": 0.720224964855,
+        "evaluated_arms": [
+          "left_arm",
+          "right_arm"
+        ],
+        "query_id": "install_cover",
+        "reachable": true,
+        "reason_code": "reachable",
+        "seed": 42021,
+        "selected_arm": "left_arm"
+      },
+      {
+        "adapter": "analytic_spherical_workspace",
+        "check": "reachability",
+        "distance_m": 0.619394865978,
+        "evaluated_arms": [
+          "left_arm",
+          "right_arm"
+        ],
+        "query_id": "inspect_axis",
+        "reachable": true,
+        "reason_code": "reachable",
+        "seed": 42021,
+        "selected_arm": "left_arm"
+      }
+    ],
+    "repaired_fastener_access": {
+      "accessible": true,
+      "adapter": "analytic_capsule_sweep",
+      "blocked_by": [],
+      "check": "tool_accessibility",
+      "nearest_blocker_distance_m": null,
+      "query_id": "rear_rail_fastener_driver_access",
+      "seed": 42020
+    },
+    "repaired_scene_clearance": {
+      "adapter": "analytic_aabb",
+      "check": "clearance",
+      "checked_pair_count": 71,
+      "findings": [],
+      "ignored_pair_count": 20,
+      "minimum_observed_clearance_m": 0.00215,
+      "minimum_required_clearance_m": 0.002,
+      "passed": true,
+      "seed": 42020
+    },
+    "scene_kinematics": {
+      "adapter": "analytic_scene_kinematics",
+      "checks": {
+        "drive_train_continuity": {
+          "adapter": "analytic_scene_kinematics",
+          "assumptions": [
+            "Open-belt path length uses 2*center_distance + pi*(r_drive+r_idler).",
+            "Coaxial/tangency tolerance is 0.002 m.",
+            "Required leftover cut-length margin is 0.01 m."
+          ],
+          "check": "drive_train_continuity",
+          "findings": [
+            {
+              "code": "motor_pulley_coaxial",
+              "detail": "drive pulley is coaxial with motor shaft",
+              "evidence": {
+                "axis_error_m": 0.0,
+                "shaft_axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "tolerance_m": 0.002
+              },
+              "status": "pass",
+              "subject": "drive_pulley_pololu_1817"
+            },
+            {
+              "code": "idler_axis_parallel",
+              "detail": "idler axis is parallel to drive shaft",
+              "evidence": {
+                "parallel_error": 0.0
+              },
+              "status": "pass",
+              "subject": "idler_pulley_openbuilds_smooth"
+            },
+            {
+              "code": "belt_length_margin",
+              "detail": "belt cut length leaves 0.0417 m margin",
+              "evidence": {
+                "center_distance_m": 0.28,
+                "cut_length_m": 0.65,
+                "margin_m": 0.041729429,
+                "path_length_m": 0.608270571,
+                "required_margin_m": 0.01
+              },
+              "status": "pass",
+              "subject": "timing_belt_gates_ll2mr06_cut650"
+            },
+            {
+              "code": "belt_tangency",
+              "detail": "declared belt spans are tangent to both pulleys",
+              "evidence": {
+                "span_count": 2
+              },
+              "status": "pass",
+              "subject": "timing_belt_gates_ll2mr06_cut650"
+            },
+            {
+              "code": "clamp_on_carriage",
+              "detail": "belt clamp rests on carriage",
+              "evidence": {
+                "gap_m": 0.0,
+                "xy_overlap": true
+              },
+              "status": "pass",
+              "subject": "belt_clamp_2mr6_generated_v1"
+            },
+            {
+              "code": "belt_captured_by_clamp",
+              "detail": "a belt span passes through the clamp envelope",
+              "evidence": {
+                "captured": true
+              },
+              "status": "pass",
+              "subject": "belt_clamp_2mr6_generated_v1"
+            }
+          ],
+          "passed": true,
+          "seed": 42020
+        },
+        "envelope_completeness": {
+          "adapter": "analytic_scene_kinematics",
+          "assumptions": [
+            "Envelopes are author-declared analytic AABBs."
+          ],
+          "check": "envelope_completeness",
+          "findings": [
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.4,
+                  0.02,
+                  0.02
+                ]
+              },
+              "status": "pass",
+              "subject": "frame_extrusion_hfs5_2020_400"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.4,
+                  0.012,
+                  0.008
+                ]
+              },
+              "status": "pass",
+              "subject": "linear_rail_hiwin_mgnr12_400"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.0454,
+                  0.027,
+                  0.01
+                ]
+              },
+              "status": "pass",
+              "subject": "linear_carriage_hiwin_mgn12h"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.05,
+                  0.05,
+                  0.02
+                ]
+              },
+              "status": "pass",
+              "subject": "motor_bracket_nema17_generated_v1"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.0423,
+                  0.048,
+                  0.0423
+                ]
+              },
+              "status": "pass",
+              "subject": "stepper_motor_17hs19_2004s1"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.016,
+                  0.016,
+                  0.016
+                ]
+              },
+              "status": "pass",
+              "subject": "drive_pulley_pololu_1817"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.018,
+                  0.009,
+                  0.018
+                ]
+              },
+              "status": "pass",
+              "subject": "idler_pulley_openbuilds_smooth"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.3,
+                  0.016,
+                  0.022
+                ]
+              },
+              "status": "pass",
+              "subject": "timing_belt_gates_ll2mr06_cut650"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.03,
+                  0.02,
+                  0.012
+                ]
+              },
+              "status": "pass",
+              "subject": "belt_clamp_2mr6_generated_v1"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.05,
+                  0.04,
+                  0.035
+                ]
+              },
+              "status": "pass",
+              "subject": "rail_end_safety_cover_generated_v1"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.0198,
+                  0.0103,
+                  0.0064
+                ]
+              },
+              "status": "pass",
+              "subject": "limit_switch_omron_ss_5gl2"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.103,
+                  0.07,
+                  0.025
+                ]
+              },
+              "status": "pass",
+              "subject": "controller_btt_skr_mini_e3_v3"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.03,
+                  0.015,
+                  0.008
+                ]
+              },
+              "status": "pass",
+              "subject": "rail_fastener_m3x8_shcs_x4"
+            },
+            {
+              "code": "envelope_present",
+              "detail": "positive AABB present",
+              "evidence": {
+                "size_m": [
+                  0.04,
+                  0.02,
+                  0.012
+                ]
+              },
+              "status": "pass",
+              "subject": "frame_fastener_m5x12_shcs_x4"
+            }
+          ],
+          "passed": true,
+          "seed": 42020
+        },
+        "render_containment": {
+          "adapter": "analytic_scene_kinematics",
+          "assumptions": [
+            "Display primitives are review aids; verifiers still own the AABB.",
+            "Cylinder containment uses a conservative analytic AABB."
+          ],
+          "check": "render_containment",
+          "findings": [
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 4
+              },
+              "status": "pass",
+              "subject": "frame_extrusion_hfs5_2020_400"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 3
+              },
+              "status": "pass",
+              "subject": "linear_rail_hiwin_mgnr12_400"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 6
+              },
+              "status": "pass",
+              "subject": "linear_carriage_hiwin_mgn12h"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 3
+              },
+              "status": "pass",
+              "subject": "motor_bracket_nema17_generated_v1"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 5
+              },
+              "status": "pass",
+              "subject": "stepper_motor_17hs19_2004s1"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 3
+              },
+              "status": "pass",
+              "subject": "drive_pulley_pololu_1817"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 3
+              },
+              "status": "pass",
+              "subject": "idler_pulley_openbuilds_smooth"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 4
+              },
+              "status": "pass",
+              "subject": "timing_belt_gates_ll2mr06_cut650"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 2
+              },
+              "status": "pass",
+              "subject": "belt_clamp_2mr6_generated_v1"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 2
+              },
+              "status": "pass",
+              "subject": "rail_end_safety_cover_generated_v1"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 3
+              },
+              "status": "pass",
+              "subject": "limit_switch_omron_ss_5gl2"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 8
+              },
+              "status": "pass",
+              "subject": "controller_btt_skr_mini_e3_v3"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 4
+              },
+              "status": "pass",
+              "subject": "rail_fastener_m3x8_shcs_x4"
+            },
+            {
+              "code": "display_contained",
+              "detail": "all display primitives lie inside the verified AABB",
+              "evidence": {
+                "display_count": 4
+              },
+              "status": "pass",
+              "subject": "frame_fastener_m5x12_shcs_x4"
+            }
+          ],
+          "passed": true,
+          "seed": 42020
+        },
+        "support_grounding": {
+          "adapter": "analytic_scene_kinematics",
+          "assumptions": [
+            "Support is an AABB +Z contact declaration, not a full statics solve.",
+            "Contact tolerance is 0.0015 m."
+          ],
+          "check": "support_grounding",
+          "findings": [
+            {
+              "code": "surface_support",
+              "detail": "object rests on workspace surface",
+              "evidence": {
+                "gap_m": 0.0,
+                "surface_z_m": 0.0,
+                "tolerance_m": 0.0015,
+                "zmin_m": 0.0
+              },
+              "status": "pass",
+              "subject": "frame_extrusion_hfs5_2020_400"
+            },
+            {
+              "code": "object_support",
+              "detail": "rests on frame_extrusion_hfs5_2020_400",
+              "evidence": {
+                "gap_m": 0.0,
+                "support_kind": "object",
+                "support_object_id": "frame_extrusion_hfs5_2020_400",
+                "tolerance_m": 0.0015,
+                "xy_overlap": true
+              },
+              "status": "pass",
+              "subject": "linear_rail_hiwin_mgnr12_400"
+            },
+            {
+              "code": "object_support",
+              "detail": "rests on linear_rail_hiwin_mgnr12_400",
+              "evidence": {
+                "gap_m": 0.0,
+                "support_kind": "object",
+                "support_object_id": "linear_rail_hiwin_mgnr12_400",
+                "tolerance_m": 0.0015,
+                "xy_overlap": true
+              },
+              "status": "pass",
+              "subject": "linear_carriage_hiwin_mgn12h"
+            },
+            {
+              "code": "surface_support",
+              "detail": "object rests on workspace surface",
+              "evidence": {
+                "gap_m": 0.0,
+                "surface_z_m": 0.0,
+                "tolerance_m": 0.0015,
+                "zmin_m": 0.0
+              },
+              "status": "pass",
+              "subject": "motor_bracket_nema17_generated_v1"
+            },
+            {
+              "code": "object_support",
+              "detail": "rests on motor_bracket_nema17_generated_v1",
+              "evidence": {
+                "gap_m": 0.0,
+                "support_kind": "object",
+                "support_object_id": "motor_bracket_nema17_generated_v1",
+                "tolerance_m": 0.0015,
+                "xy_overlap": true
+              },
+              "status": "pass",
+              "subject": "stepper_motor_17hs19_2004s1"
+            },
+            {
+              "code": "attached_support",
+              "detail": "attached near stepper_motor_17hs19_2004s1",
+              "evidence": {
+                "gap_m": -0.02915,
+                "support_kind": "attached",
+                "support_object_id": "stepper_motor_17hs19_2004s1",
+                "tolerance_m": 0.0015,
+                "xy_overlap": false
+              },
+              "status": "pass",
+              "subject": "drive_pulley_pololu_1817"
+            },
+            {
+              "code": "attached_support",
+              "detail": "attached near rail_end_safety_cover_generated_v1",
+              "evidence": {
+                "gap_m": -0.02285,
+                "support_kind": "attached",
+                "support_object_id": "rail_end_safety_cover_generated_v1",
+                "tolerance_m": 0.0015,
+                "xy_overlap": true
+              },
+              "status": "pass",
+              "subject": "idler_pulley_openbuilds_smooth"
+            },
+            {
+              "code": "attached_support",
+              "detail": "attached near drive_pulley_pololu_1817",
+              "evidence": {
+                "gap_m": -0.019,
+                "support_kind": "attached",
+                "support_object_id": "drive_pulley_pololu_1817",
+                "tolerance_m": 0.0015,
+                "xy_overlap": true
+              },
+              "status": "pass",
+              "subject": "timing_belt_gates_ll2mr06_cut650"
+            },
+            {
+              "code": "object_support",
+              "detail": "rests on linear_carriage_hiwin_mgn12h",
+              "evidence": {
+                "gap_m": 0.0,
+                "support_kind": "object",
+                "support_object_id": "linear_carriage_hiwin_mgn12h",
+                "tolerance_m": 0.0015,
+                "xy_overlap": true
+              },
+              "status": "pass",
+              "subject": "belt_clamp_2mr6_generated_v1"
+            },
+            {
+              "code": "object_support",
+              "detail": "rests on frame_extrusion_hfs5_2020_400",
+              "evidence": {
+                "gap_m": -0.0,
+                "support_kind": "object",
+                "support_object_id": "frame_extrusion_hfs5_2020_400",
+                "tolerance_m": 0.0015,
+                "xy_overlap": true
+              },
+              "status": "pass",
+              "subject": "rail_end_safety_cover_generated_v1"
+            },
+            {
+              "code": "attached_support",
+              "detail": "attached near rail_end_safety_cover_generated_v1",
+              "evidence": {
+                "gap_m": -0.015,
+                "support_kind": "attached",
+                "support_object_id": "rail_end_safety_cover_generated_v1",
+                "tolerance_m": 0.0015,
+                "xy_overlap": true
+              },
+              "status": "pass",
+              "subject": "limit_switch_omron_ss_5gl2"
+            },
+            {
+              "code": "surface_support",
+              "detail": "object rests on workspace surface",
+              "evidence": {
+                "gap_m": 0.0,
+                "surface_z_m": 0.0,
+                "tolerance_m": 0.0015,
+                "zmin_m": 0.0
+              },
+              "status": "pass",
+              "subject": "controller_btt_skr_mini_e3_v3"
+            },
+            {
+              "code": "surface_support",
+              "detail": "object rests on workspace surface",
+              "evidence": {
+                "gap_m": 0.0,
+                "surface_z_m": 0.0,
+                "tolerance_m": 0.0015,
+                "zmin_m": 0.0
+              },
+              "status": "pass",
+              "subject": "rail_fastener_m3x8_shcs_x4"
+            },
+            {
+              "code": "surface_support",
+              "detail": "object rests on workspace surface",
+              "evidence": {
+                "gap_m": 0.0,
+                "surface_z_m": 0.0,
+                "tolerance_m": 0.0015,
+                "zmin_m": 0.0
+              },
+              "status": "pass",
+              "subject": "frame_fastener_m5x12_shcs_x4"
+            }
+          ],
+          "passed": true,
+          "seed": 42020
+        }
+      },
+      "passed": true,
+      "schema_version": "1.0",
+      "seed": 42020
+    }
+  },
+  "passed": true,
+  "schema_version": "1.0",
+  "scope": {
+    "cad": "deterministic box tessellation",
+    "kinematics": "support, drive-train continuity, render containment",
+    "motion": "spherical workspace pre-filter",
+    "not_claimed": [
+      "rigid-body dynamics",
+      "IK",
+      "self-collision",
+      "grasp success"
+    ],
+    "physics": "static AABB and straight capsule sweep"
+  },
+  "seeds": {
+    "cad": 42018,
+    "initial_scene": 42019,
+    "reachability": 42021,
+    "repaired_scene": 42020
+  }
+}

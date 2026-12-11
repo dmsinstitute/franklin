@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Set up Franklin Studio locally, with a copyable README for coding agents and manual steps for Linux and macOS.">
+  <title>Franklin Studio setup · PhysIDE</title>
+  <link rel="canonical" href="https://physide.org/setup">
+  <link rel="stylesheet" href="/static/site/physide.css">
+  <script src="/static/site/setup.js" type="module"></script>
+  <style>
+    .setup-main { max-width: 62rem; }
+    .setup-section { margin-top: 2rem; scroll-margin-top: 1rem; }
+    .setup-section p, .setup-section ol { max-width: 64ch; }
+    .setup-section ol { padding-inline-start: 1.5rem; }
+    .setup-section li + li { margin-top: .65rem; }
+    .setup-card { border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); }
+    .setup-card-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .55rem 1.1rem; padding: 1rem 1.15rem; }
+    .setup-card-head label { font-weight: 600; }
+    .setup-copy-controls { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .8rem; }
+    .setup-copy-controls[hidden], .setup-copy-status:empty { display: none; }
+    .setup-copy-status { font-size: .88rem; color: var(--muted); }
+    .setup-readme, .setup-commands { background: #eef0f2; color: var(--ink); font: .875rem/1.5 ui-monospace, monospace; }
+    .setup-readme { display: block; width: 100%; min-height: 12rem; padding: .95rem 1.15rem; resize: vertical; border: 0; border-top: 1px solid var(--rule); border-radius: 0 0 7px 7px; }
+    .setup-readme:focus-visible { outline-offset: -3px; }
+    .setup-commands { max-width: 100%; margin: 1rem 0; border-radius: 6px; border: 1px solid var(--rule); padding: .85rem 1rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .setup-commands code { overflow-wrap: inherit; }
+    .setup-detail { border-block-start: 1px solid var(--rule); padding: .85rem 0; }
+    .setup-detail summary { font-weight: 600; cursor: pointer; }
+    .setup-detail h3 { font-size: 1rem; margin: 1rem 0 .25rem; }
+  </style>
+</head>
+<body class="public-site">
+<header class="site-head">
+  <a class="wordmark" href="/">PhysIDE</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/studio">Studio</a>
+    <a href="/designs">Designs</a>
+    <a href="/roadmap">Roadmap</a>
+    <a href="/setup" aria-current="page">Setup</a>
+  </nav>
+</header>
+<main class="site-main setup-main">
+  <div class="section-head">
+    <h1>Set up Franklin Studio</h1>
+    <p class="lede">Run the editor, CAD, and simulation on your Linux or macOS machine.</p>
+    <div class="actions">
+      <a class="button button-primary" href="#agent">Set up with an AI agent</a>
+      <a class="button" href="#manual">Set up manually</a>
+    </div>
+  </div>
+
+  <section id="agent" class="home-band setup-section" aria-labelledby="agent-title">
+    <h2 id="agent-title">Set up with an AI agent</h2>
+    <p>Paste this README into a coding agent with terminal access on the computer where you want to run Studio.</p>
+    <div class="setup-card">
+      <div class="setup-card-head">
+        <label for="agent-readme">Agent README</label>
+        <div class="setup-copy-controls" hidden>
+          <button class="button button-primary" id="copy-agent" type="button">Copy agent README</button>
+          <span class="setup-copy-status" id="copy-status" role="status"></span>
+        </div>
+      </div>
+      <textarea class="setup-readme" id="agent-readme" rows="17" readonly spellcheck="false"># Set up Franklin Studio on this computer
+
+You are my coding agent. Install and launch Franklin Studio locally, then verify it works. Carry out the setup in your terminal and show me the URL I can open.
+
+1. Check whether this computer runs Linux or macOS. Look for an existing Franklin Studio installation before downloading another copy. Keep any saved designs and existing workspaces intact.
+2. For a fresh install, work in a new directory. Download https://physide.org/static/studio-install.zip and extract it. Check that uv is available. If it is missing, use the official instructions at https://docs.astral.sh/uv/getting-started/installation/.
+3. Read README.md in the extracted franklin-local directory. From that directory run `sh start-local.sh`. This installs the Python 3.12 environment and starts Studio on loopback. Keep the process running. If Studio is already running, verify the existing instance.
+4. Use the installed .venv/bin/python to create a CadQuery solid and step a minimal MuJoCo model. Confirm that http://127.0.0.1:8788/studio returns HTTP 200.
+5. Give me the installation directory, the Studio URL, the actual check results, and how to restart it. If setup fails, report the exact error and where it occurred.
+
+If I ask to connect this agent to Franklin, register .venv/bin/franklin-mcp by its absolute path as a local stdio MCP server with the installation directory as its working directory. Check that Franklin's tools are discoverable. Read get_harness_instructions and acknowledge the returned contract before using design tools. The optional design prompt is at https://physide.org/static/DESIGN-PROMPT.txt.
+</textarea>
+    </div>
+  </section>
+
+  <section id="manual" class="home-band setup-section" aria-labelledby="manual-title">
+    <h2 id="manual-title">Set up manually</h2>
+    <p>You’ll need <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a>, an internet connection for the first install, and several GB of free disk space.</p>
+    <ol>
+      <li><a href="/static/studio-install.zip">Download Franklin Studio</a> and extract the ZIP into a new directory.</li>
+      <li>Open a terminal in the extracted <code>franklin-local</code> folder and run <code>sh start-local.sh</code>.</li>
+      <li>Leave the terminal running, open <a href="http://127.0.0.1:8788/studio">local Studio</a>, and load a sample. Press Ctrl+C in the terminal to stop Studio.</li>
+    </ol>
+    <p>You can also <a href="/studio">open the hosted demo</a> without installing Studio.</p>
+  </section>
+
+  <section class="home-band setup-section" aria-labelledby="options-title">
+    <h2 id="options-title">AI connections and maintenance</h2>
+    <details class="setup-detail">
+      <summary>Use AI in the Studio editor</summary>
+      <h3>Claude Code</h3>
+      <p>Install <a href="https://code.claude.com/docs/en/setup">Claude Code</a> and sign in. Run <code>sh start-local.sh</code>, open the AI panel, and enter a goal. Choose Propose or Build from goal, then review the preview before clicking Apply.</p>
+      <h3>ChatGPT</h3>
+      <p>Install the <a href="https://developers.openai.com/codex/cli/">Codex CLI</a>, run <code>codex login</code>, and choose ChatGPT sign-in. Start Studio with <code>sh start-local.sh --chatgpt</code>. Model requests use your account allowance.</p>
+      <h3>Ollama or LM Studio</h3>
+      <p>Start your local model server with a tool-capable model. Replace <code>MODEL_ID</code> with the exact model ID and run the command for your provider.</p>
+      <pre class="setup-commands"><code>sh start-local.sh --ollama MODEL_ID
+sh start-local.sh --lm-studio MODEL_ID</code></pre>
+    </details>
+    <details class="setup-detail">
+      <summary>Connect an external coding agent</summary>
+      <p>After installing Studio, register a local stdio MCP server in your agent. Use the absolute path to <code>franklin-local/.venv/bin/franklin-mcp</code> as the executable and the extracted <code>franklin-local</code> directory as its working directory. Give the agent the <a href="/static/DESIGN-PROMPT.txt">Franklin design prompt</a> when you’re ready to design.</p>
+    </details>
+    <details class="setup-detail">
+      <summary>Verify or update your installation</summary>
+      <p>Run this from the extracted folder to check CAD and simulation.</p>
+      <pre class="setup-commands"><code>.venv/bin/python -c 'import cadquery as cq, mujoco as mj; assert cq.Workplane().box(1,1,1).val().Volume() &gt; 0; m=mj.MjModel.from_xml_string("&lt;mujoco/&gt;"); d=mj.MjData(m); mj.mj_step(m,d); assert d.time &gt; 0; print("CAD and MuJoCo ready")'</code></pre>
+      <p>To update, choose Settings → Check for Studio updates in local Studio. Save your designs before restarting. To roll back an update, close Studio and run <code>python studio-update.py rollback</code> from the installation directory.</p>
+    </details>
+  </section>
+</main>
+<footer class="site-footer">
+  <p><a href="/reference">Franklin documentation</a></p>
+</footer>
+</body>
+</html>

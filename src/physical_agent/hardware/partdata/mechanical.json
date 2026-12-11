@@ -1,0 +1,2019 @@
+{
+ "parts": [
+  {
+   "id": "spring_0.5_6_20",
+   "name": "Compression spring 0.5 x 6 x 20 mm",
+   "designation": "0.5x6x20",
+   "standard": "DIN 2098-series compression spring stock, 0.5 mm wire, 6 mm OD, 20 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0005,
+    "outer": 0.006,
+    "pitch": 0.000625,
+    "coils": 30,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 0.5 x 6 x 20 mm, closed ends"
+  },
+  {
+   "id": "spring_0.5_8_25",
+   "name": "Compression spring 0.5 x 8 x 25 mm",
+   "designation": "0.5x8x25",
+   "standard": "DIN 2098-series compression spring stock, 0.5 mm wire, 8 mm OD, 25 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0005,
+    "outer": 0.008,
+    "pitch": 0.000625,
+    "coils": 38,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 0.5 x 8 x 25 mm, closed ends"
+  },
+  {
+   "id": "spring_0.6_6_15",
+   "name": "Compression spring 0.6 x 6 x 15 mm",
+   "designation": "0.6x6x15",
+   "standard": "DIN 2098-series compression spring stock, 0.6 mm wire, 6 mm OD, 15 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0006,
+    "outer": 0.006,
+    "pitch": 0.0007499999999999999,
+    "coils": 18,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 0.6 x 6 x 15 mm, closed ends"
+  },
+  {
+   "id": "spring_0.6_8_20",
+   "name": "Compression spring 0.6 x 8 x 20 mm",
+   "designation": "0.6x8x20",
+   "standard": "DIN 2098-series compression spring stock, 0.6 mm wire, 8 mm OD, 20 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0006,
+    "outer": 0.008,
+    "pitch": 0.0007499999999999999,
+    "coils": 25,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 0.6 x 8 x 20 mm, closed ends"
+  },
+  {
+   "id": "spring_0.8_10_25",
+   "name": "Compression spring 0.8 x 10 x 25 mm",
+   "designation": "0.8x10x25",
+   "standard": "DIN 2098-series compression spring stock, 0.8 mm wire, 10 mm OD, 25 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0008,
+    "outer": 0.01,
+    "pitch": 0.001,
+    "coils": 23,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 0.8 x 10 x 25 mm, closed ends"
+  },
+  {
+   "id": "spring_0.8_12_30",
+   "name": "Compression spring 0.8 x 12 x 30 mm",
+   "designation": "0.8x12x30",
+   "standard": "DIN 2098-series compression spring stock, 0.8 mm wire, 12 mm OD, 30 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0008,
+    "outer": 0.012,
+    "pitch": 0.001,
+    "coils": 28,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 0.8 x 12 x 30 mm, closed ends"
+  },
+  {
+   "id": "spring_1.0_10_25",
+   "name": "Compression spring 1.0 x 10 x 25 mm",
+   "designation": "1.0x10x25",
+   "standard": "DIN 2098-series compression spring stock, 1 mm wire, 10 mm OD, 25 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.001,
+    "outer": 0.01,
+    "pitch": 0.00125,
+    "coils": 18,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 1 x 10 x 25 mm, closed ends"
+  },
+  {
+   "id": "spring_1.0_12_30",
+   "name": "Compression spring 1.0 x 12 x 30 mm",
+   "designation": "1.0x12x30",
+   "standard": "DIN 2098-series compression spring stock, 1 mm wire, 12 mm OD, 30 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.001,
+    "outer": 0.012,
+    "pitch": 0.00125,
+    "coils": 22,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 1 x 12 x 30 mm, closed ends"
+  },
+  {
+   "id": "spring_1.0_8_20",
+   "name": "Compression spring 1.0 x 8 x 20 mm",
+   "designation": "1.0x8x20",
+   "standard": "DIN 2098-series compression spring stock, 1 mm wire, 8 mm OD, 20 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.001,
+    "outer": 0.008,
+    "pitch": 0.00125,
+    "coils": 14,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 1 x 8 x 20 mm, closed ends"
+  },
+  {
+   "id": "spring_1.2_10_25",
+   "name": "Compression spring 1.2 x 10 x 25 mm",
+   "designation": "1.2x10x25",
+   "standard": "DIN 2098-series compression spring stock, 1.2 mm wire, 10 mm OD, 25 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0012,
+    "outer": 0.01,
+    "pitch": 0.0014999999999999998,
+    "coils": 15,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 1.2 x 10 x 25 mm, closed ends"
+  },
+  {
+   "id": "spring_1.2_15_40",
+   "name": "Compression spring 1.2 x 15 x 40 mm",
+   "designation": "1.2x15x40",
+   "standard": "DIN 2098-series compression spring stock, 1.2 mm wire, 15 mm OD, 40 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0012,
+    "outer": 0.015,
+    "pitch": 0.0014999999999999998,
+    "coils": 25,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 1.2 x 15 x 40 mm, closed ends"
+  },
+  {
+   "id": "spring_1.5_12_30",
+   "name": "Compression spring 1.5 x 12 x 30 mm",
+   "designation": "1.5x12x30",
+   "standard": "DIN 2098-series compression spring stock, 1.5 mm wire, 12 mm OD, 30 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0015,
+    "outer": 0.012,
+    "pitch": 0.001875,
+    "coils": 14,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 1.5 x 12 x 30 mm, closed ends"
+  },
+  {
+   "id": "spring_1.5_15_40",
+   "name": "Compression spring 1.5 x 15 x 40 mm",
+   "designation": "1.5x15x40",
+   "standard": "DIN 2098-series compression spring stock, 1.5 mm wire, 15 mm OD, 40 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0015,
+    "outer": 0.015,
+    "pitch": 0.001875,
+    "coils": 19,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 1.5 x 15 x 40 mm, closed ends"
+  },
+  {
+   "id": "spring_1.5_20_50",
+   "name": "Compression spring 1.5 x 20 x 50 mm",
+   "designation": "1.5x20x50",
+   "standard": "DIN 2098-series compression spring stock, 1.5 mm wire, 20 mm OD, 50 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0015,
+    "outer": 0.02,
+    "pitch": 0.001875,
+    "coils": 25,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 1.5 x 20 x 50 mm, closed ends"
+  },
+  {
+   "id": "spring_2.0_16_40",
+   "name": "Compression spring 2.0 x 16 x 40 mm",
+   "designation": "2.0x16x40",
+   "standard": "DIN 2098-series compression spring stock, 2 mm wire, 16 mm OD, 40 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.002,
+    "outer": 0.016,
+    "pitch": 0.0025,
+    "coils": 14,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 2 x 16 x 40 mm, closed ends"
+  },
+  {
+   "id": "spring_2.0_20_50",
+   "name": "Compression spring 2.0 x 20 x 50 mm",
+   "designation": "2.0x20x50",
+   "standard": "DIN 2098-series compression spring stock, 2 mm wire, 20 mm OD, 50 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.002,
+    "outer": 0.02,
+    "pitch": 0.0025,
+    "coils": 18,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 2 x 20 x 50 mm, closed ends"
+  },
+  {
+   "id": "spring_2.5_25_60",
+   "name": "Compression spring 2.5 x 25 x 60 mm",
+   "designation": "2.5x25x60",
+   "standard": "DIN 2098-series compression spring stock, 2.5 mm wire, 25 mm OD, 60 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.0025,
+    "outer": 0.025,
+    "pitch": 0.003125,
+    "coils": 17,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 2.5 x 25 x 60 mm, closed ends"
+  },
+  {
+   "id": "spring_3.0_30_80",
+   "name": "Compression spring 3.0 x 30 x 80 mm",
+   "designation": "3.0x30x80",
+   "standard": "DIN 2098-series compression spring stock, 3 mm wire, 30 mm OD, 80 mm free",
+   "archetype": "coil_spring",
+   "category": "hardware",
+   "material": "carbon steel",
+   "colour_hex": "#AEB6BF",
+   "dimensions": {
+    "wire": 0.003,
+    "outer": 0.03,
+    "pitch": 0.00375,
+    "coils": 19,
+    "closed_ends": true
+   },
+   "procurement": "standard",
+   "order_as": "compression spring, 3 x 30 x 80 mm, closed ends"
+  },
+  {
+   "id": "cylinder_iso15552_40x200",
+   "name": "Pneumatic cylinder ISO 15552 tie-rod iso15552_40x200",
+   "designation": "iso15552_40x200",
+   "standard": "ISO 15552 tie-rod pneumatic cylinder, 40 mm bore, 16 mm rod, 200 mm stroke",
+   "archetype": "cylinder_body",
+   "category": "actuation",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "bore": 0.04,
+    "wall": 0.0035,
+    "rod": 0.016,
+    "stroke": 0.2
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15552 tie-rod pneumatic cylinder, 40 mm bore, 200 mm stroke"
+  },
+  {
+   "id": "cylinder_iso15552_50x250",
+   "name": "Pneumatic cylinder ISO 15552 tie-rod iso15552_50x250",
+   "designation": "iso15552_50x250",
+   "standard": "ISO 15552 tie-rod pneumatic cylinder, 50 mm bore, 20 mm rod, 250 mm stroke",
+   "archetype": "cylinder_body",
+   "category": "actuation",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "bore": 0.05,
+    "wall": 0.004,
+    "rod": 0.02,
+    "stroke": 0.25
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15552 tie-rod pneumatic cylinder, 50 mm bore, 250 mm stroke"
+  },
+  {
+   "id": "cylinder_iso15552_63x300",
+   "name": "Pneumatic cylinder ISO 15552 tie-rod iso15552_63x300",
+   "designation": "iso15552_63x300",
+   "standard": "ISO 15552 tie-rod pneumatic cylinder, 63 mm bore, 20 mm rod, 300 mm stroke",
+   "archetype": "cylinder_body",
+   "category": "actuation",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "bore": 0.063,
+    "wall": 0.0045,
+    "rod": 0.02,
+    "stroke": 0.3
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15552 tie-rod pneumatic cylinder, 63 mm bore, 300 mm stroke"
+  },
+  {
+   "id": "cylinder_iso15552_80x400",
+   "name": "Pneumatic cylinder ISO 15552 tie-rod iso15552_80x400",
+   "designation": "iso15552_80x400",
+   "standard": "ISO 15552 tie-rod pneumatic cylinder, 80 mm bore, 25 mm rod, 400 mm stroke",
+   "archetype": "cylinder_body",
+   "category": "actuation",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "bore": 0.08,
+    "wall": 0.005,
+    "rod": 0.025,
+    "stroke": 0.4
+   },
+   "procurement": "standard",
+   "order_as": "ISO 15552 tie-rod pneumatic cylinder, 80 mm bore, 400 mm stroke"
+  },
+  {
+   "id": "cylinder_iso6432_16x100",
+   "name": "Pneumatic cylinder ISO 6432 compact iso6432_16x100",
+   "designation": "iso6432_16x100",
+   "standard": "ISO 6432 compact pneumatic cylinder, 16 mm bore, 4 mm rod, 100 mm stroke",
+   "archetype": "cylinder_body",
+   "category": "actuation",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "bore": 0.016,
+    "wall": 0.002,
+    "rod": 0.004,
+    "stroke": 0.1
+   },
+   "procurement": "standard",
+   "order_as": "ISO 6432 compact pneumatic cylinder, 16 mm bore, 100 mm stroke"
+  },
+  {
+   "id": "cylinder_iso6432_20x100",
+   "name": "Pneumatic cylinder ISO 6432 compact iso6432_20x100",
+   "designation": "iso6432_20x100",
+   "standard": "ISO 6432 compact pneumatic cylinder, 20 mm bore, 8 mm rod, 100 mm stroke",
+   "archetype": "cylinder_body",
+   "category": "actuation",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "bore": 0.02,
+    "wall": 0.0025,
+    "rod": 0.008,
+    "stroke": 0.1
+   },
+   "procurement": "standard",
+   "order_as": "ISO 6432 compact pneumatic cylinder, 20 mm bore, 100 mm stroke"
+  },
+  {
+   "id": "cylinder_iso6432_25x150",
+   "name": "Pneumatic cylinder ISO 6432 compact iso6432_25x150",
+   "designation": "iso6432_25x150",
+   "standard": "ISO 6432 compact pneumatic cylinder, 25 mm bore, 10 mm rod, 150 mm stroke",
+   "archetype": "cylinder_body",
+   "category": "actuation",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "bore": 0.025,
+    "wall": 0.0025,
+    "rod": 0.01,
+    "stroke": 0.15
+   },
+   "procurement": "standard",
+   "order_as": "ISO 6432 compact pneumatic cylinder, 25 mm bore, 150 mm stroke"
+  },
+  {
+   "id": "cylinder_iso6432_32x150",
+   "name": "Pneumatic cylinder ISO 6432 compact iso6432_32x150",
+   "designation": "iso6432_32x150",
+   "standard": "ISO 6432 compact pneumatic cylinder, 32 mm bore, 12 mm rod, 150 mm stroke",
+   "archetype": "cylinder_body",
+   "category": "actuation",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "bore": 0.032,
+    "wall": 0.003,
+    "rod": 0.012,
+    "stroke": 0.15
+   },
+   "procurement": "standard",
+   "order_as": "ISO 6432 compact pneumatic cylinder, 32 mm bore, 150 mm stroke"
+  },
+  {
+   "id": "channel_4141_50",
+   "name": "Strut channel 41 x 41, 50 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 50 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.05
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 50 mm"
+  },
+  {
+   "id": "channel_4141_100",
+   "name": "Strut channel 41 x 41, 100 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.1
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 100 mm"
+  },
+  {
+   "id": "channel_4141_150",
+   "name": "Strut channel 41 x 41, 150 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.15
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 150 mm"
+  },
+  {
+   "id": "channel_4141_200",
+   "name": "Strut channel 41 x 41, 200 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.2
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 200 mm"
+  },
+  {
+   "id": "channel_4141_250",
+   "name": "Strut channel 41 x 41, 250 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.25
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 250 mm"
+  },
+  {
+   "id": "channel_4141_300",
+   "name": "Strut channel 41 x 41, 300 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.3
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 300 mm"
+  },
+  {
+   "id": "channel_4141_400",
+   "name": "Strut channel 41 x 41, 400 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.4
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 400 mm"
+  },
+  {
+   "id": "channel_4141_500",
+   "name": "Strut channel 41 x 41, 500 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.5
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 500 mm"
+  },
+  {
+   "id": "channel_4141_600",
+   "name": "Strut channel 41 x 41, 600 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.6
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 600 mm"
+  },
+  {
+   "id": "channel_4141_800",
+   "name": "Strut channel 41 x 41, 800 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 0.8
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 800 mm"
+  },
+  {
+   "id": "channel_4141_1000",
+   "name": "Strut channel 41 x 41, 1000 mm",
+   "designation": "41x41",
+   "standard": "41 x 41 mm slotted strut channel, 1.6 mm wall, 1000 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "channel",
+    "width": 0.041,
+    "depth": 0.041,
+    "wall": 0.0016,
+    "length": 1.0
+   },
+   "procurement": "standard",
+   "order_as": "41 x 41 mm slotted strut channel, 1.6 mm wall, 1000 mm"
+  },
+  {
+   "id": "i_beam_ipe100_50",
+   "name": "I-beam IPE100, 50 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 50 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.05
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 50 mm"
+  },
+  {
+   "id": "i_beam_ipe100_100",
+   "name": "I-beam IPE100, 100 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.1
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 100 mm"
+  },
+  {
+   "id": "i_beam_ipe100_150",
+   "name": "I-beam IPE100, 150 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.15
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 150 mm"
+  },
+  {
+   "id": "i_beam_ipe100_200",
+   "name": "I-beam IPE100, 200 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.2
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 200 mm"
+  },
+  {
+   "id": "i_beam_ipe100_250",
+   "name": "I-beam IPE100, 250 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.25
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 250 mm"
+  },
+  {
+   "id": "i_beam_ipe100_300",
+   "name": "I-beam IPE100, 300 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.3
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 300 mm"
+  },
+  {
+   "id": "i_beam_ipe100_400",
+   "name": "I-beam IPE100, 400 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.4
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 400 mm"
+  },
+  {
+   "id": "i_beam_ipe100_500",
+   "name": "I-beam IPE100, 500 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.5
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 500 mm"
+  },
+  {
+   "id": "i_beam_ipe100_600",
+   "name": "I-beam IPE100, 600 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.6
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 600 mm"
+  },
+  {
+   "id": "i_beam_ipe100_800",
+   "name": "I-beam IPE100, 800 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 0.8
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 800 mm"
+  },
+  {
+   "id": "i_beam_ipe100_1000",
+   "name": "I-beam IPE100, 1000 mm",
+   "designation": "IPE100",
+   "standard": "rolled I-section, 100 mm x 55 mm, 4.1 mm web x 5.7 mm flange, 1000 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.055,
+    "height": 0.1,
+    "web": 0.0040999999999999995,
+    "flange": 0.0057,
+    "length": 1.0
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE100, 100 x 55 mm, 1000 mm"
+  },
+  {
+   "id": "i_beam_ipe120_50",
+   "name": "I-beam IPE120, 50 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 50 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.05
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 50 mm"
+  },
+  {
+   "id": "i_beam_ipe120_100",
+   "name": "I-beam IPE120, 100 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.1
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 100 mm"
+  },
+  {
+   "id": "i_beam_ipe120_150",
+   "name": "I-beam IPE120, 150 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.15
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 150 mm"
+  },
+  {
+   "id": "i_beam_ipe120_200",
+   "name": "I-beam IPE120, 200 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.2
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 200 mm"
+  },
+  {
+   "id": "i_beam_ipe120_250",
+   "name": "I-beam IPE120, 250 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.25
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 250 mm"
+  },
+  {
+   "id": "i_beam_ipe120_300",
+   "name": "I-beam IPE120, 300 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.3
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 300 mm"
+  },
+  {
+   "id": "i_beam_ipe120_400",
+   "name": "I-beam IPE120, 400 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.4
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 400 mm"
+  },
+  {
+   "id": "i_beam_ipe120_500",
+   "name": "I-beam IPE120, 500 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.5
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 500 mm"
+  },
+  {
+   "id": "i_beam_ipe120_600",
+   "name": "I-beam IPE120, 600 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.6
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 600 mm"
+  },
+  {
+   "id": "i_beam_ipe120_800",
+   "name": "I-beam IPE120, 800 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 0.8
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 800 mm"
+  },
+  {
+   "id": "i_beam_ipe120_1000",
+   "name": "I-beam IPE120, 1000 mm",
+   "designation": "IPE120",
+   "standard": "rolled I-section, 120 mm x 64 mm, 4.4 mm web x 6.3 mm flange, 1000 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.064,
+    "height": 0.12,
+    "web": 0.0044,
+    "flange": 0.0063,
+    "length": 1.0
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE120, 120 x 64 mm, 1000 mm"
+  },
+  {
+   "id": "i_beam_ipe140_50",
+   "name": "I-beam IPE140, 50 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 50 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.05
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 50 mm"
+  },
+  {
+   "id": "i_beam_ipe140_100",
+   "name": "I-beam IPE140, 100 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.1
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 100 mm"
+  },
+  {
+   "id": "i_beam_ipe140_150",
+   "name": "I-beam IPE140, 150 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.15
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 150 mm"
+  },
+  {
+   "id": "i_beam_ipe140_200",
+   "name": "I-beam IPE140, 200 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.2
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 200 mm"
+  },
+  {
+   "id": "i_beam_ipe140_250",
+   "name": "I-beam IPE140, 250 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.25
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 250 mm"
+  },
+  {
+   "id": "i_beam_ipe140_300",
+   "name": "I-beam IPE140, 300 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.3
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 300 mm"
+  },
+  {
+   "id": "i_beam_ipe140_400",
+   "name": "I-beam IPE140, 400 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.4
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 400 mm"
+  },
+  {
+   "id": "i_beam_ipe140_500",
+   "name": "I-beam IPE140, 500 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.5
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 500 mm"
+  },
+  {
+   "id": "i_beam_ipe140_600",
+   "name": "I-beam IPE140, 600 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.6
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 600 mm"
+  },
+  {
+   "id": "i_beam_ipe140_800",
+   "name": "I-beam IPE140, 800 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 0.8
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 800 mm"
+  },
+  {
+   "id": "i_beam_ipe140_1000",
+   "name": "I-beam IPE140, 1000 mm",
+   "designation": "IPE140",
+   "standard": "rolled I-section, 140 mm x 73 mm, 4.7 mm web x 6.9 mm flange, 1000 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.073,
+    "height": 0.14,
+    "web": 0.0047,
+    "flange": 0.006900000000000001,
+    "length": 1.0
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE140, 140 x 73 mm, 1000 mm"
+  },
+  {
+   "id": "i_beam_ipe160_50",
+   "name": "I-beam IPE160, 50 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 50 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.05
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 50 mm"
+  },
+  {
+   "id": "i_beam_ipe160_100",
+   "name": "I-beam IPE160, 100 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.1
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 100 mm"
+  },
+  {
+   "id": "i_beam_ipe160_150",
+   "name": "I-beam IPE160, 150 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.15
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 150 mm"
+  },
+  {
+   "id": "i_beam_ipe160_200",
+   "name": "I-beam IPE160, 200 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.2
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 200 mm"
+  },
+  {
+   "id": "i_beam_ipe160_250",
+   "name": "I-beam IPE160, 250 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.25
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 250 mm"
+  },
+  {
+   "id": "i_beam_ipe160_300",
+   "name": "I-beam IPE160, 300 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.3
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 300 mm"
+  },
+  {
+   "id": "i_beam_ipe160_400",
+   "name": "I-beam IPE160, 400 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.4
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 400 mm"
+  },
+  {
+   "id": "i_beam_ipe160_500",
+   "name": "I-beam IPE160, 500 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.5
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 500 mm"
+  },
+  {
+   "id": "i_beam_ipe160_600",
+   "name": "I-beam IPE160, 600 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.6
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 600 mm"
+  },
+  {
+   "id": "i_beam_ipe160_800",
+   "name": "I-beam IPE160, 800 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 0.8
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 800 mm"
+  },
+  {
+   "id": "i_beam_ipe160_1000",
+   "name": "I-beam IPE160, 1000 mm",
+   "designation": "IPE160",
+   "standard": "rolled I-section, 160 mm x 82 mm, 5 mm web x 7.4 mm flange, 1000 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.082,
+    "height": 0.16,
+    "web": 0.005,
+    "flange": 0.0074,
+    "length": 1.0
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE160, 160 x 82 mm, 1000 mm"
+  },
+  {
+   "id": "i_beam_ipe180_50",
+   "name": "I-beam IPE180, 50 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 50 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.05
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 50 mm"
+  },
+  {
+   "id": "i_beam_ipe180_100",
+   "name": "I-beam IPE180, 100 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.1
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 100 mm"
+  },
+  {
+   "id": "i_beam_ipe180_150",
+   "name": "I-beam IPE180, 150 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.15
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 150 mm"
+  },
+  {
+   "id": "i_beam_ipe180_200",
+   "name": "I-beam IPE180, 200 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.2
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 200 mm"
+  },
+  {
+   "id": "i_beam_ipe180_250",
+   "name": "I-beam IPE180, 250 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.25
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 250 mm"
+  },
+  {
+   "id": "i_beam_ipe180_300",
+   "name": "I-beam IPE180, 300 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.3
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 300 mm"
+  },
+  {
+   "id": "i_beam_ipe180_400",
+   "name": "I-beam IPE180, 400 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.4
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 400 mm"
+  },
+  {
+   "id": "i_beam_ipe180_500",
+   "name": "I-beam IPE180, 500 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.5
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 500 mm"
+  },
+  {
+   "id": "i_beam_ipe180_600",
+   "name": "I-beam IPE180, 600 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.6
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 600 mm"
+  },
+  {
+   "id": "i_beam_ipe180_800",
+   "name": "I-beam IPE180, 800 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 0.8
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 800 mm"
+  },
+  {
+   "id": "i_beam_ipe180_1000",
+   "name": "I-beam IPE180, 1000 mm",
+   "designation": "IPE180",
+   "standard": "rolled I-section, 180 mm x 91 mm, 5.3 mm web x 8 mm flange, 1000 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.091,
+    "height": 0.18,
+    "web": 0.0053,
+    "flange": 0.008,
+    "length": 1.0
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE180, 180 x 91 mm, 1000 mm"
+  },
+  {
+   "id": "i_beam_ipe200_50",
+   "name": "I-beam IPE200, 50 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 50 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.05
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 50 mm"
+  },
+  {
+   "id": "i_beam_ipe200_100",
+   "name": "I-beam IPE200, 100 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 100 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.1
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 100 mm"
+  },
+  {
+   "id": "i_beam_ipe200_150",
+   "name": "I-beam IPE200, 150 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 150 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.15
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 150 mm"
+  },
+  {
+   "id": "i_beam_ipe200_200",
+   "name": "I-beam IPE200, 200 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 200 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.2
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 200 mm"
+  },
+  {
+   "id": "i_beam_ipe200_250",
+   "name": "I-beam IPE200, 250 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 250 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.25
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 250 mm"
+  },
+  {
+   "id": "i_beam_ipe200_300",
+   "name": "I-beam IPE200, 300 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 300 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.3
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 300 mm"
+  },
+  {
+   "id": "i_beam_ipe200_400",
+   "name": "I-beam IPE200, 400 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 400 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.4
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 400 mm"
+  },
+  {
+   "id": "i_beam_ipe200_500",
+   "name": "I-beam IPE200, 500 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 500 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.5
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 500 mm"
+  },
+  {
+   "id": "i_beam_ipe200_600",
+   "name": "I-beam IPE200, 600 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 600 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.6
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 600 mm"
+  },
+  {
+   "id": "i_beam_ipe200_800",
+   "name": "I-beam IPE200, 800 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 800 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 0.8
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 800 mm"
+  },
+  {
+   "id": "i_beam_ipe200_1000",
+   "name": "I-beam IPE200, 1000 mm",
+   "designation": "IPE200",
+   "standard": "rolled I-section, 200 mm x 100 mm, 5.6 mm web x 8.5 mm flange, 1000 mm",
+   "archetype": "extruded_profile",
+   "category": "structure",
+   "material": "carbon steel",
+   "colour_hex": "#9AA3AD",
+   "dimensions": {
+    "section": "i_beam",
+    "width": 0.1,
+    "height": 0.2,
+    "web": 0.0056,
+    "flange": 0.0085,
+    "length": 1.0
+   },
+   "procurement": "standard",
+   "order_as": "rolled I-beam IPE200, 200 x 100 mm, 1000 mm"
+  }
+ ]
+}

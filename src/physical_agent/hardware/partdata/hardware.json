@@ -1,0 +1,131 @@
+{
+ "parts": [
+  {
+   "id": "board_raspberry_pi_b",
+   "name": "Raspberry Pi B",
+   "designation": "raspberry_pi_b",
+   "standard": "Raspberry Pi Model B outline, 58 x 49 mm hole pattern",
+   "archetype": "bored_plate",
+   "category": "hardware",
+   "material": "FR-4",
+   "colour_hex": "#1E6B45",
+   "dimensions": {
+    "width": 0.085,
+    "depth": 0.056,
+    "thickness": 0.0016,
+    "corner": 0.003,
+    "holes": [
+     [
+      -0.039,
+      -0.0245,
+      0.0027
+     ],
+     [
+      0.018999999999999996,
+      -0.0245,
+      0.0027
+     ],
+     [
+      -0.039,
+      0.024499999999999997,
+      0.0027
+     ],
+     [
+      0.018999999999999996,
+      0.024499999999999997,
+      0.0027
+     ]
+    ]
+   },
+   "procurement": "select"
+  },
+  {
+   "id": "board_arduino_uno",
+   "name": "Arduino Uno",
+   "designation": "arduino_uno",
+   "standard": "Arduino Uno R3 outline and hole pattern",
+   "archetype": "bored_plate",
+   "category": "hardware",
+   "material": "FR-4",
+   "colour_hex": "#1E6B45",
+   "dimensions": {
+    "width": 0.0686,
+    "depth": 0.0534,
+    "thickness": 0.0016,
+    "corner": 0.003,
+    "holes": [
+     [
+      -0.020329999999999997,
+      -0.02416,
+      0.0032
+     ],
+     [
+      -0.019059999999999997,
+      0.024099999999999996,
+      0.0032
+     ],
+     [
+      0.031740000000000004,
+      0.00886,
+      0.0032
+     ],
+     [
+      0.031740000000000004,
+      -0.01908,
+      0.0032
+     ]
+    ]
+   },
+   "procurement": "select"
+  },
+  {
+   "id": "board_arduino_mega",
+   "name": "Arduino Mega",
+   "designation": "arduino_mega",
+   "standard": "Arduino Mega 2560 outline and hole pattern",
+   "archetype": "bored_plate",
+   "category": "hardware",
+   "material": "FR-4",
+   "colour_hex": "#1E6B45",
+   "dimensions": {
+    "width": 0.1016,
+    "depth": 0.0534,
+    "thickness": 0.0016,
+    "corner": 0.003,
+    "holes": [
+     [
+      -0.03683,
+      -0.02416,
+      0.0032
+     ],
+     [
+      -0.035559999999999994,
+      0.024099999999999996,
+      0.0032
+     ],
+     [
+      0.015240000000000004,
+      0.00886,
+      0.0032
+     ],
+     [
+      0.015240000000000004,
+      -0.01908,
+      0.0032
+     ],
+     [
+      0.03937,
+      0.024099999999999996,
+      0.0032
+     ],
+     [
+      0.04572,
+      -0.02416,
+      0.0032
+     ]
+    ]
+   },
+   "procurement": "select"
+  }
+ ]
+}

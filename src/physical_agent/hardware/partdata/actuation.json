@@ -1,0 +1,2018 @@
+{
+ "parts": [
+  {
+   "id": "stepper_nema11_28",
+   "name": "NEMA11 stepper, 28 mm body",
+   "designation": "NEMA11-28",
+   "standard": "NEMA11 stepper motor frame, 28 mm square, 28 mm body, 23 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.028,
+    "corner": 0.0022400000000000002,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.0115,
+      -0.0115
+     ],
+     [
+      0.0115,
+      -0.0115
+     ],
+     [
+      -0.0115,
+      0.0115
+     ],
+     [
+      0.0115,
+      0.0115
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11 stepper motor, 28 mm body, 23 mm bolt square"
+  },
+  {
+   "id": "stepper_nema11_32",
+   "name": "NEMA11 stepper, 32 mm body",
+   "designation": "NEMA11-32",
+   "standard": "NEMA11 stepper motor frame, 28 mm square, 32 mm body, 23 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.032,
+    "corner": 0.0022400000000000002,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.0115,
+      -0.0115
+     ],
+     [
+      0.0115,
+      -0.0115
+     ],
+     [
+      -0.0115,
+      0.0115
+     ],
+     [
+      0.0115,
+      0.0115
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11 stepper motor, 32 mm body, 23 mm bolt square"
+  },
+  {
+   "id": "stepper_nema11_45",
+   "name": "NEMA11 stepper, 45 mm body",
+   "designation": "NEMA11-45",
+   "standard": "NEMA11 stepper motor frame, 28 mm square, 45 mm body, 23 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.045,
+    "corner": 0.0022400000000000002,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.0115,
+      -0.0115
+     ],
+     [
+      0.0115,
+      -0.0115
+     ],
+     [
+      -0.0115,
+      0.0115
+     ],
+     [
+      0.0115,
+      0.0115
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11 stepper motor, 45 mm body, 23 mm bolt square"
+  },
+  {
+   "id": "stepper_nema14_28",
+   "name": "NEMA14 stepper, 28 mm body",
+   "designation": "NEMA14-28",
+   "standard": "NEMA14 stepper motor frame, 35.2 mm square, 28 mm body, 26 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.028,
+    "corner": 0.0028160000000000004,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.013,
+      -0.013
+     ],
+     [
+      0.013,
+      -0.013
+     ],
+     [
+      -0.013,
+      0.013
+     ],
+     [
+      0.013,
+      0.013
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14 stepper motor, 28 mm body, 26 mm bolt square"
+  },
+  {
+   "id": "stepper_nema14_34",
+   "name": "NEMA14 stepper, 34 mm body",
+   "designation": "NEMA14-34",
+   "standard": "NEMA14 stepper motor frame, 35.2 mm square, 34 mm body, 26 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.034,
+    "corner": 0.0028160000000000004,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.013,
+      -0.013
+     ],
+     [
+      0.013,
+      -0.013
+     ],
+     [
+      -0.013,
+      0.013
+     ],
+     [
+      0.013,
+      0.013
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14 stepper motor, 34 mm body, 26 mm bolt square"
+  },
+  {
+   "id": "stepper_nema14_42",
+   "name": "NEMA14 stepper, 42 mm body",
+   "designation": "NEMA14-42",
+   "standard": "NEMA14 stepper motor frame, 35.2 mm square, 42 mm body, 26 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.042,
+    "corner": 0.0028160000000000004,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.013,
+      -0.013
+     ],
+     [
+      0.013,
+      -0.013
+     ],
+     [
+      -0.013,
+      0.013
+     ],
+     [
+      0.013,
+      0.013
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14 stepper motor, 42 mm body, 26 mm bolt square"
+  },
+  {
+   "id": "stepper_nema17_34",
+   "name": "NEMA17 stepper, 34 mm body",
+   "designation": "NEMA17-34",
+   "standard": "NEMA17 stepper motor frame, 42.3 mm square, 34 mm body, 31 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.034,
+    "corner": 0.003384,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.0155,
+      -0.0155
+     ],
+     [
+      0.0155,
+      -0.0155
+     ],
+     [
+      -0.0155,
+      0.0155
+     ],
+     [
+      0.0155,
+      0.0155
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17 stepper motor, 34 mm body, 31 mm bolt square"
+  },
+  {
+   "id": "stepper_nema17_40",
+   "name": "NEMA17 stepper, 40 mm body",
+   "designation": "NEMA17-40",
+   "standard": "NEMA17 stepper motor frame, 42.3 mm square, 40 mm body, 31 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.04,
+    "corner": 0.003384,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.0155,
+      -0.0155
+     ],
+     [
+      0.0155,
+      -0.0155
+     ],
+     [
+      -0.0155,
+      0.0155
+     ],
+     [
+      0.0155,
+      0.0155
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17 stepper motor, 40 mm body, 31 mm bolt square"
+  },
+  {
+   "id": "stepper_nema17_48",
+   "name": "NEMA17 stepper, 48 mm body",
+   "designation": "NEMA17-48",
+   "standard": "NEMA17 stepper motor frame, 42.3 mm square, 48 mm body, 31 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.048,
+    "corner": 0.003384,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.0155,
+      -0.0155
+     ],
+     [
+      0.0155,
+      -0.0155
+     ],
+     [
+      -0.0155,
+      0.0155
+     ],
+     [
+      0.0155,
+      0.0155
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17 stepper motor, 48 mm body, 31 mm bolt square"
+  },
+  {
+   "id": "stepper_nema17_60",
+   "name": "NEMA17 stepper, 60 mm body",
+   "designation": "NEMA17-60",
+   "standard": "NEMA17 stepper motor frame, 42.3 mm square, 60 mm body, 31 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.06,
+    "corner": 0.003384,
+    "hole_diameter": 0.0032,
+    "holes": [
+     [
+      -0.0155,
+      -0.0155
+     ],
+     [
+      0.0155,
+      -0.0155
+     ],
+     [
+      -0.0155,
+      0.0155
+     ],
+     [
+      0.0155,
+      0.0155
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17 stepper motor, 60 mm body, 31 mm bolt square"
+  },
+  {
+   "id": "stepper_nema23_56",
+   "name": "NEMA23 stepper, 56 mm body",
+   "designation": "NEMA23-56",
+   "standard": "NEMA23 stepper motor frame, 56.4 mm square, 56 mm body, 47.2 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.056,
+    "corner": 0.004512,
+    "hole_diameter": 0.0043,
+    "holes": [
+     [
+      -0.0236,
+      -0.0236
+     ],
+     [
+      0.0236,
+      -0.0236
+     ],
+     [
+      -0.0236,
+      0.0236
+     ],
+     [
+      0.0236,
+      0.0236
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23 stepper motor, 56 mm body, 47.2 mm bolt square"
+  },
+  {
+   "id": "stepper_nema23_76",
+   "name": "NEMA23 stepper, 76 mm body",
+   "designation": "NEMA23-76",
+   "standard": "NEMA23 stepper motor frame, 56.4 mm square, 76 mm body, 47.2 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.076,
+    "corner": 0.004512,
+    "hole_diameter": 0.0043,
+    "holes": [
+     [
+      -0.0236,
+      -0.0236
+     ],
+     [
+      0.0236,
+      -0.0236
+     ],
+     [
+      -0.0236,
+      0.0236
+     ],
+     [
+      0.0236,
+      0.0236
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23 stepper motor, 76 mm body, 47.2 mm bolt square"
+  },
+  {
+   "id": "stepper_nema23_104",
+   "name": "NEMA23 stepper, 104 mm body",
+   "designation": "NEMA23-104",
+   "standard": "NEMA23 stepper motor frame, 56.4 mm square, 104 mm body, 47.2 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.104,
+    "corner": 0.004512,
+    "hole_diameter": 0.0043,
+    "holes": [
+     [
+      -0.0236,
+      -0.0236
+     ],
+     [
+      0.0236,
+      -0.0236
+     ],
+     [
+      -0.0236,
+      0.0236
+     ],
+     [
+      0.0236,
+      0.0236
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23 stepper motor, 104 mm body, 47.2 mm bolt square"
+  },
+  {
+   "id": "stepper_nema34_80",
+   "name": "NEMA34 stepper, 80 mm body",
+   "designation": "NEMA34-80",
+   "standard": "NEMA34 stepper motor frame, 86 mm square, 80 mm body, 69.6 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.08,
+    "corner": 0.00688,
+    "hole_diameter": 0.0055,
+    "holes": [
+     [
+      -0.0348,
+      -0.0348
+     ],
+     [
+      0.0348,
+      -0.0348
+     ],
+     [
+      -0.0348,
+      0.0348
+     ],
+     [
+      0.0348,
+      0.0348
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34 stepper motor, 80 mm body, 69.6 mm bolt square"
+  },
+  {
+   "id": "stepper_nema34_98",
+   "name": "NEMA34 stepper, 98 mm body",
+   "designation": "NEMA34-98",
+   "standard": "NEMA34 stepper motor frame, 86 mm square, 98 mm body, 69.6 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.098,
+    "corner": 0.00688,
+    "hole_diameter": 0.0055,
+    "holes": [
+     [
+      -0.0348,
+      -0.0348
+     ],
+     [
+      0.0348,
+      -0.0348
+     ],
+     [
+      -0.0348,
+      0.0348
+     ],
+     [
+      0.0348,
+      0.0348
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34 stepper motor, 98 mm body, 69.6 mm bolt square"
+  },
+  {
+   "id": "stepper_nema34_150",
+   "name": "NEMA34 stepper, 150 mm body",
+   "designation": "NEMA34-150",
+   "standard": "NEMA34 stepper motor frame, 86 mm square, 150 mm body, 69.6 mm bolt square",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "electrical steel",
+   "colour_hex": "#2E3439",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.15,
+    "corner": 0.00688,
+    "hole_diameter": 0.0055,
+    "holes": [
+     [
+      -0.0348,
+      -0.0348
+     ],
+     [
+      0.0348,
+      -0.0348
+     ],
+     [
+      -0.0348,
+      0.0348
+     ],
+     [
+      0.0348,
+      0.0348
+     ]
+    ]
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34 stepper motor, 150 mm body, 69.6 mm bolt square"
+  },
+  {
+   "id": "servo_giant",
+   "name": "Hobby servo, giant size",
+   "designation": "giant",
+   "standard": "giant-size servo envelope, 73.0 mm lug span",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "ABS",
+   "colour_hex": "#26292D",
+   "dimensions": {
+    "width": 0.059,
+    "depth": 0.029,
+    "height": 0.052,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "giant-size hobby servo, 73.0 mm lug span"
+  },
+  {
+   "id": "servo_micro",
+   "name": "Hobby servo, micro size",
+   "designation": "micro",
+   "standard": "micro-size servo envelope, 32.0 mm lug span",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "ABS",
+   "colour_hex": "#26292D",
+   "dimensions": {
+    "width": 0.0228,
+    "depth": 0.0122,
+    "height": 0.0225,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "micro-size hobby servo, 32.0 mm lug span"
+  },
+  {
+   "id": "servo_standard",
+   "name": "Hobby servo, standard size",
+   "designation": "standard",
+   "standard": "standard-size servo envelope, 49.5 mm lug span",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "ABS",
+   "colour_hex": "#26292D",
+   "dimensions": {
+    "width": 0.0405,
+    "depth": 0.02,
+    "height": 0.0365,
+    "corner": 0.001
+   },
+   "procurement": "standard",
+   "order_as": "standard-size hobby servo, 49.5 mm lug span"
+  },
+  {
+   "id": "gearmotor_d20x40",
+   "name": "DC gear motor d20x40",
+   "designation": "d20x40",
+   "standard": "round-body gearmotor, 20 mm diameter, 40 mm length",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "carbon steel",
+   "colour_hex": "#3B4045",
+   "dimensions": {
+    "width": 0.02,
+    "depth": 0.02,
+    "height": 0.04,
+    "corner": 0.004
+   },
+   "procurement": "standard",
+   "order_as": "round-body gearmotor, 20 mm diameter, 40 mm length"
+  },
+  {
+   "id": "gearmotor_d25x50",
+   "name": "DC gear motor d25x50",
+   "designation": "d25x50",
+   "standard": "round-body gearmotor, 25 mm diameter, 50 mm length",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "carbon steel",
+   "colour_hex": "#3B4045",
+   "dimensions": {
+    "width": 0.025,
+    "depth": 0.025,
+    "height": 0.05,
+    "corner": 0.005000000000000001
+   },
+   "procurement": "standard",
+   "order_as": "round-body gearmotor, 25 mm diameter, 50 mm length"
+  },
+  {
+   "id": "gearmotor_d28x60",
+   "name": "DC gear motor d28x60",
+   "designation": "d28x60",
+   "standard": "round-body gearmotor, 28 mm diameter, 60 mm length",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "carbon steel",
+   "colour_hex": "#3B4045",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.06,
+    "corner": 0.005600000000000001
+   },
+   "procurement": "standard",
+   "order_as": "round-body gearmotor, 28 mm diameter, 60 mm length"
+  },
+  {
+   "id": "gearmotor_d32x70",
+   "name": "DC gear motor d32x70",
+   "designation": "d32x70",
+   "standard": "round-body gearmotor, 32 mm diameter, 70 mm length",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "carbon steel",
+   "colour_hex": "#3B4045",
+   "dimensions": {
+    "width": 0.032,
+    "depth": 0.032,
+    "height": 0.07,
+    "corner": 0.0064
+   },
+   "procurement": "standard",
+   "order_as": "round-body gearmotor, 32 mm diameter, 70 mm length"
+  },
+  {
+   "id": "gearmotor_d37x70",
+   "name": "DC gear motor d37x70",
+   "designation": "d37x70",
+   "standard": "round-body gearmotor, 37 mm diameter, 70 mm length",
+   "archetype": "housed_body",
+   "category": "actuation",
+   "material": "carbon steel",
+   "colour_hex": "#3B4045",
+   "dimensions": {
+    "width": 0.037,
+    "depth": 0.037,
+    "height": 0.07,
+    "corner": 0.0074
+   },
+   "procurement": "standard",
+   "order_as": "round-body gearmotor, 37 mm diameter, 70 mm length"
+  },
+  {
+   "id": "planetary_nema11_3",
+   "name": "NEMA11 planetary 3:1",
+   "designation": "NEMA11-3",
+   "standard": "NEMA11-face planetary gearhead, 3:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.027160000000000004,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 3:1"
+  },
+  {
+   "id": "planetary_nema11_4",
+   "name": "NEMA11 planetary 4:1",
+   "designation": "NEMA11-4",
+   "standard": "NEMA11-face planetary gearhead, 4:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.027160000000000004,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 4:1"
+  },
+  {
+   "id": "planetary_nema11_5",
+   "name": "NEMA11 planetary 5:1",
+   "designation": "NEMA11-5",
+   "standard": "NEMA11-face planetary gearhead, 5:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.027160000000000004,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 5:1"
+  },
+  {
+   "id": "planetary_nema11_10",
+   "name": "NEMA11 planetary 10:1",
+   "designation": "NEMA11-10",
+   "standard": "NEMA11-face planetary gearhead, 10:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.027160000000000004,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 10:1"
+  },
+  {
+   "id": "planetary_nema11_16",
+   "name": "NEMA11 planetary 16:1",
+   "designation": "NEMA11-16",
+   "standard": "NEMA11-face planetary gearhead, 16:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.03892,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 16:1"
+  },
+  {
+   "id": "planetary_nema11_19",
+   "name": "NEMA11 planetary 19:1",
+   "designation": "NEMA11-19",
+   "standard": "NEMA11-face planetary gearhead, 19:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.03892,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 19:1"
+  },
+  {
+   "id": "planetary_nema11_27",
+   "name": "NEMA11 planetary 27:1",
+   "designation": "NEMA11-27",
+   "standard": "NEMA11-face planetary gearhead, 27:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.03892,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 27:1"
+  },
+  {
+   "id": "planetary_nema11_50",
+   "name": "NEMA11 planetary 50:1",
+   "designation": "NEMA11-50",
+   "standard": "NEMA11-face planetary gearhead, 50:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.03892,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 50:1"
+  },
+  {
+   "id": "planetary_nema11_71",
+   "name": "NEMA11 planetary 71:1",
+   "designation": "NEMA11-71",
+   "standard": "NEMA11-face planetary gearhead, 71:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.03892,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 71:1"
+  },
+  {
+   "id": "planetary_nema11_100",
+   "name": "NEMA11 planetary 100:1",
+   "designation": "NEMA11-100",
+   "standard": "NEMA11-face planetary gearhead, 100:1, 28 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.028,
+    "depth": 0.028,
+    "height": 0.03892,
+    "corner": 0.00336
+   },
+   "procurement": "standard",
+   "order_as": "NEMA11-face planetary gearhead, 100:1"
+  },
+  {
+   "id": "planetary_nema14_3",
+   "name": "NEMA14 planetary 3:1",
+   "designation": "NEMA14-3",
+   "standard": "NEMA14-face planetary gearhead, 3:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.034144,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 3:1"
+  },
+  {
+   "id": "planetary_nema14_4",
+   "name": "NEMA14 planetary 4:1",
+   "designation": "NEMA14-4",
+   "standard": "NEMA14-face planetary gearhead, 4:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.034144,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 4:1"
+  },
+  {
+   "id": "planetary_nema14_5",
+   "name": "NEMA14 planetary 5:1",
+   "designation": "NEMA14-5",
+   "standard": "NEMA14-face planetary gearhead, 5:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.034144,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 5:1"
+  },
+  {
+   "id": "planetary_nema14_10",
+   "name": "NEMA14 planetary 10:1",
+   "designation": "NEMA14-10",
+   "standard": "NEMA14-face planetary gearhead, 10:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.034144,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 10:1"
+  },
+  {
+   "id": "planetary_nema14_16",
+   "name": "NEMA14 planetary 16:1",
+   "designation": "NEMA14-16",
+   "standard": "NEMA14-face planetary gearhead, 16:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.048928,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 16:1"
+  },
+  {
+   "id": "planetary_nema14_19",
+   "name": "NEMA14 planetary 19:1",
+   "designation": "NEMA14-19",
+   "standard": "NEMA14-face planetary gearhead, 19:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.048928,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 19:1"
+  },
+  {
+   "id": "planetary_nema14_27",
+   "name": "NEMA14 planetary 27:1",
+   "designation": "NEMA14-27",
+   "standard": "NEMA14-face planetary gearhead, 27:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.048928,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 27:1"
+  },
+  {
+   "id": "planetary_nema14_50",
+   "name": "NEMA14 planetary 50:1",
+   "designation": "NEMA14-50",
+   "standard": "NEMA14-face planetary gearhead, 50:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.048928,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 50:1"
+  },
+  {
+   "id": "planetary_nema14_71",
+   "name": "NEMA14 planetary 71:1",
+   "designation": "NEMA14-71",
+   "standard": "NEMA14-face planetary gearhead, 71:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.048928,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 71:1"
+  },
+  {
+   "id": "planetary_nema14_100",
+   "name": "NEMA14 planetary 100:1",
+   "designation": "NEMA14-100",
+   "standard": "NEMA14-face planetary gearhead, 100:1, 35.2 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0352,
+    "depth": 0.0352,
+    "height": 0.048928,
+    "corner": 0.004224
+   },
+   "procurement": "standard",
+   "order_as": "NEMA14-face planetary gearhead, 100:1"
+  },
+  {
+   "id": "planetary_nema17_3",
+   "name": "NEMA17 planetary 3:1",
+   "designation": "NEMA17-3",
+   "standard": "NEMA17-face planetary gearhead, 3:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.041031,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 3:1"
+  },
+  {
+   "id": "planetary_nema17_4",
+   "name": "NEMA17 planetary 4:1",
+   "designation": "NEMA17-4",
+   "standard": "NEMA17-face planetary gearhead, 4:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.041031,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 4:1"
+  },
+  {
+   "id": "planetary_nema17_5",
+   "name": "NEMA17 planetary 5:1",
+   "designation": "NEMA17-5",
+   "standard": "NEMA17-face planetary gearhead, 5:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.041031,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 5:1"
+  },
+  {
+   "id": "planetary_nema17_10",
+   "name": "NEMA17 planetary 10:1",
+   "designation": "NEMA17-10",
+   "standard": "NEMA17-face planetary gearhead, 10:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.041031,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 10:1"
+  },
+  {
+   "id": "planetary_nema17_16",
+   "name": "NEMA17 planetary 16:1",
+   "designation": "NEMA17-16",
+   "standard": "NEMA17-face planetary gearhead, 16:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.058796999999999995,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 16:1"
+  },
+  {
+   "id": "planetary_nema17_19",
+   "name": "NEMA17 planetary 19:1",
+   "designation": "NEMA17-19",
+   "standard": "NEMA17-face planetary gearhead, 19:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.058796999999999995,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 19:1"
+  },
+  {
+   "id": "planetary_nema17_27",
+   "name": "NEMA17 planetary 27:1",
+   "designation": "NEMA17-27",
+   "standard": "NEMA17-face planetary gearhead, 27:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.058796999999999995,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 27:1"
+  },
+  {
+   "id": "planetary_nema17_50",
+   "name": "NEMA17 planetary 50:1",
+   "designation": "NEMA17-50",
+   "standard": "NEMA17-face planetary gearhead, 50:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.058796999999999995,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 50:1"
+  },
+  {
+   "id": "planetary_nema17_71",
+   "name": "NEMA17 planetary 71:1",
+   "designation": "NEMA17-71",
+   "standard": "NEMA17-face planetary gearhead, 71:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.058796999999999995,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 71:1"
+  },
+  {
+   "id": "planetary_nema17_100",
+   "name": "NEMA17 planetary 100:1",
+   "designation": "NEMA17-100",
+   "standard": "NEMA17-face planetary gearhead, 100:1, 42.3 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0423,
+    "depth": 0.0423,
+    "height": 0.058796999999999995,
+    "corner": 0.005076
+   },
+   "procurement": "standard",
+   "order_as": "NEMA17-face planetary gearhead, 100:1"
+  },
+  {
+   "id": "planetary_nema23_3",
+   "name": "NEMA23 planetary 3:1",
+   "designation": "NEMA23-3",
+   "standard": "NEMA23-face planetary gearhead, 3:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.054708,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 3:1"
+  },
+  {
+   "id": "planetary_nema23_4",
+   "name": "NEMA23 planetary 4:1",
+   "designation": "NEMA23-4",
+   "standard": "NEMA23-face planetary gearhead, 4:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.054708,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 4:1"
+  },
+  {
+   "id": "planetary_nema23_5",
+   "name": "NEMA23 planetary 5:1",
+   "designation": "NEMA23-5",
+   "standard": "NEMA23-face planetary gearhead, 5:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.054708,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 5:1"
+  },
+  {
+   "id": "planetary_nema23_10",
+   "name": "NEMA23 planetary 10:1",
+   "designation": "NEMA23-10",
+   "standard": "NEMA23-face planetary gearhead, 10:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.054708,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 10:1"
+  },
+  {
+   "id": "planetary_nema23_16",
+   "name": "NEMA23 planetary 16:1",
+   "designation": "NEMA23-16",
+   "standard": "NEMA23-face planetary gearhead, 16:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.078396,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 16:1"
+  },
+  {
+   "id": "planetary_nema23_19",
+   "name": "NEMA23 planetary 19:1",
+   "designation": "NEMA23-19",
+   "standard": "NEMA23-face planetary gearhead, 19:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.078396,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 19:1"
+  },
+  {
+   "id": "planetary_nema23_27",
+   "name": "NEMA23 planetary 27:1",
+   "designation": "NEMA23-27",
+   "standard": "NEMA23-face planetary gearhead, 27:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.078396,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 27:1"
+  },
+  {
+   "id": "planetary_nema23_50",
+   "name": "NEMA23 planetary 50:1",
+   "designation": "NEMA23-50",
+   "standard": "NEMA23-face planetary gearhead, 50:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.078396,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 50:1"
+  },
+  {
+   "id": "planetary_nema23_71",
+   "name": "NEMA23 planetary 71:1",
+   "designation": "NEMA23-71",
+   "standard": "NEMA23-face planetary gearhead, 71:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.078396,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 71:1"
+  },
+  {
+   "id": "planetary_nema23_100",
+   "name": "NEMA23 planetary 100:1",
+   "designation": "NEMA23-100",
+   "standard": "NEMA23-face planetary gearhead, 100:1, 56.4 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.0564,
+    "depth": 0.0564,
+    "height": 0.078396,
+    "corner": 0.006768
+   },
+   "procurement": "standard",
+   "order_as": "NEMA23-face planetary gearhead, 100:1"
+  },
+  {
+   "id": "planetary_nema34_3",
+   "name": "NEMA34 planetary 3:1",
+   "designation": "NEMA34-3",
+   "standard": "NEMA34-face planetary gearhead, 3:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.08342,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 3:1"
+  },
+  {
+   "id": "planetary_nema34_4",
+   "name": "NEMA34 planetary 4:1",
+   "designation": "NEMA34-4",
+   "standard": "NEMA34-face planetary gearhead, 4:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.08342,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 4:1"
+  },
+  {
+   "id": "planetary_nema34_5",
+   "name": "NEMA34 planetary 5:1",
+   "designation": "NEMA34-5",
+   "standard": "NEMA34-face planetary gearhead, 5:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.08342,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 5:1"
+  },
+  {
+   "id": "planetary_nema34_10",
+   "name": "NEMA34 planetary 10:1",
+   "designation": "NEMA34-10",
+   "standard": "NEMA34-face planetary gearhead, 10:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.08342,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 10:1"
+  },
+  {
+   "id": "planetary_nema34_16",
+   "name": "NEMA34 planetary 16:1",
+   "designation": "NEMA34-16",
+   "standard": "NEMA34-face planetary gearhead, 16:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.11953999999999998,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 16:1"
+  },
+  {
+   "id": "planetary_nema34_19",
+   "name": "NEMA34 planetary 19:1",
+   "designation": "NEMA34-19",
+   "standard": "NEMA34-face planetary gearhead, 19:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.11953999999999998,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 19:1"
+  },
+  {
+   "id": "planetary_nema34_27",
+   "name": "NEMA34 planetary 27:1",
+   "designation": "NEMA34-27",
+   "standard": "NEMA34-face planetary gearhead, 27:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.11953999999999998,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 27:1"
+  },
+  {
+   "id": "planetary_nema34_50",
+   "name": "NEMA34 planetary 50:1",
+   "designation": "NEMA34-50",
+   "standard": "NEMA34-face planetary gearhead, 50:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.11953999999999998,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 50:1"
+  },
+  {
+   "id": "planetary_nema34_71",
+   "name": "NEMA34 planetary 71:1",
+   "designation": "NEMA34-71",
+   "standard": "NEMA34-face planetary gearhead, 71:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.11953999999999998,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 71:1"
+  },
+  {
+   "id": "planetary_nema34_100",
+   "name": "NEMA34 planetary 100:1",
+   "designation": "NEMA34-100",
+   "standard": "NEMA34-face planetary gearhead, 100:1, 86 mm frame",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "6061-T6 aluminium",
+   "colour_hex": "#B8C0C9",
+   "dimensions": {
+    "width": 0.086,
+    "depth": 0.086,
+    "height": 0.11953999999999998,
+    "corner": 0.01032
+   },
+   "procurement": "standard",
+   "order_as": "NEMA34-face planetary gearhead, 100:1"
+  },
+  {
+   "id": "strain_wave_sz11_50",
+   "name": "Strain wave size-11 50:1",
+   "designation": "size-11-50",
+   "standard": "strain-wave gearset size-11, 50:1, 40 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.04,
+    "depth": 0.04,
+    "height": 0.0258,
+    "corner": 0.006
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-11, 50:1"
+  },
+  {
+   "id": "strain_wave_sz14_50",
+   "name": "Strain wave size-14 50:1",
+   "designation": "size-14-50",
+   "standard": "strain-wave gearset size-14, 50:1, 50 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.05,
+    "depth": 0.05,
+    "height": 0.02,
+    "corner": 0.0075
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-14, 50:1"
+  },
+  {
+   "id": "strain_wave_sz14_80",
+   "name": "Strain wave size-14 80:1",
+   "designation": "size-14-80",
+   "standard": "strain-wave gearset size-14, 80:1, 50 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.05,
+    "depth": 0.05,
+    "height": 0.02,
+    "corner": 0.0075
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-14, 80:1"
+  },
+  {
+   "id": "strain_wave_sz14_100",
+   "name": "Strain wave size-14 100:1",
+   "designation": "size-14-100",
+   "standard": "strain-wave gearset size-14, 100:1, 50 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.05,
+    "depth": 0.05,
+    "height": 0.02,
+    "corner": 0.0075
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-14, 100:1"
+  },
+  {
+   "id": "strain_wave_sz17_50",
+   "name": "Strain wave size-17 50:1",
+   "designation": "size-17-50",
+   "standard": "strain-wave gearset size-17, 50:1, 62 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.062,
+    "depth": 0.062,
+    "height": 0.024,
+    "corner": 0.0093
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-17, 50:1"
+  },
+  {
+   "id": "strain_wave_sz17_80",
+   "name": "Strain wave size-17 80:1",
+   "designation": "size-17-80",
+   "standard": "strain-wave gearset size-17, 80:1, 62 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.062,
+    "depth": 0.062,
+    "height": 0.024,
+    "corner": 0.0093
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-17, 80:1"
+  },
+  {
+   "id": "strain_wave_sz17_100",
+   "name": "Strain wave size-17 100:1",
+   "designation": "size-17-100",
+   "standard": "strain-wave gearset size-17, 100:1, 62 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.062,
+    "depth": 0.062,
+    "height": 0.024,
+    "corner": 0.0093
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-17, 100:1"
+  },
+  {
+   "id": "strain_wave_sz20_50",
+   "name": "Strain wave size-20 50:1",
+   "designation": "size-20-50",
+   "standard": "strain-wave gearset size-20, 50:1, 70 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.07,
+    "depth": 0.07,
+    "height": 0.028,
+    "corner": 0.0105
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-20, 50:1"
+  },
+  {
+   "id": "strain_wave_sz20_80",
+   "name": "Strain wave size-20 80:1",
+   "designation": "size-20-80",
+   "standard": "strain-wave gearset size-20, 80:1, 70 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.07,
+    "depth": 0.07,
+    "height": 0.028,
+    "corner": 0.0105
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-20, 80:1"
+  },
+  {
+   "id": "strain_wave_sz20_100",
+   "name": "Strain wave size-20 100:1",
+   "designation": "size-20-100",
+   "standard": "strain-wave gearset size-20, 100:1, 70 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.07,
+    "depth": 0.07,
+    "height": 0.028,
+    "corner": 0.0105
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-20, 100:1"
+  },
+  {
+   "id": "strain_wave_sz20_120",
+   "name": "Strain wave size-20 120:1",
+   "designation": "size-20-120",
+   "standard": "strain-wave gearset size-20, 120:1, 70 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.07,
+    "depth": 0.07,
+    "height": 0.028,
+    "corner": 0.0105
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-20, 120:1"
+  },
+  {
+   "id": "strain_wave_sz25_50",
+   "name": "Strain wave size-25 50:1",
+   "designation": "size-25-50",
+   "standard": "strain-wave gearset size-25, 50:1, 85 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.085,
+    "depth": 0.085,
+    "height": 0.033,
+    "corner": 0.012750000000000001
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-25, 50:1"
+  },
+  {
+   "id": "strain_wave_sz25_80",
+   "name": "Strain wave size-25 80:1",
+   "designation": "size-25-80",
+   "standard": "strain-wave gearset size-25, 80:1, 85 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.085,
+    "depth": 0.085,
+    "height": 0.033,
+    "corner": 0.012750000000000001
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-25, 80:1"
+  },
+  {
+   "id": "strain_wave_sz25_100",
+   "name": "Strain wave size-25 100:1",
+   "designation": "size-25-100",
+   "standard": "strain-wave gearset size-25, 100:1, 85 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.085,
+    "depth": 0.085,
+    "height": 0.033,
+    "corner": 0.012750000000000001
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-25, 100:1"
+  },
+  {
+   "id": "strain_wave_sz25_120",
+   "name": "Strain wave size-25 120:1",
+   "designation": "size-25-120",
+   "standard": "strain-wave gearset size-25, 120:1, 85 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.085,
+    "depth": 0.085,
+    "height": 0.033,
+    "corner": 0.012750000000000001
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-25, 120:1"
+  },
+  {
+   "id": "strain_wave_sz25_160",
+   "name": "Strain wave size-25 160:1",
+   "designation": "size-25-160",
+   "standard": "strain-wave gearset size-25, 160:1, 85 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.085,
+    "depth": 0.085,
+    "height": 0.033,
+    "corner": 0.012750000000000001
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-25, 160:1"
+  },
+  {
+   "id": "strain_wave_sz32_50",
+   "name": "Strain wave size-32 50:1",
+   "designation": "size-32-50",
+   "standard": "strain-wave gearset size-32, 50:1, 110 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.11,
+    "depth": 0.11,
+    "height": 0.04,
+    "corner": 0.0165
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-32, 50:1"
+  },
+  {
+   "id": "strain_wave_sz32_80",
+   "name": "Strain wave size-32 80:1",
+   "designation": "size-32-80",
+   "standard": "strain-wave gearset size-32, 80:1, 110 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.11,
+    "depth": 0.11,
+    "height": 0.04,
+    "corner": 0.0165
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-32, 80:1"
+  },
+  {
+   "id": "strain_wave_sz32_100",
+   "name": "Strain wave size-32 100:1",
+   "designation": "size-32-100",
+   "standard": "strain-wave gearset size-32, 100:1, 110 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.11,
+    "depth": 0.11,
+    "height": 0.04,
+    "corner": 0.0165
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-32, 100:1"
+  },
+  {
+   "id": "strain_wave_sz32_120",
+   "name": "Strain wave size-32 120:1",
+   "designation": "size-32-120",
+   "standard": "strain-wave gearset size-32, 120:1, 110 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.11,
+    "depth": 0.11,
+    "height": 0.04,
+    "corner": 0.0165
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-32, 120:1"
+  },
+  {
+   "id": "strain_wave_sz32_160",
+   "name": "Strain wave size-32 160:1",
+   "designation": "size-32-160",
+   "standard": "strain-wave gearset size-32, 160:1, 110 mm OD",
+   "archetype": "housed_body",
+   "category": "transmission",
+   "material": "bearing steel",
+   "colour_hex": "#868E96",
+   "dimensions": {
+    "width": 0.11,
+    "depth": 0.11,
+    "height": 0.04,
+    "corner": 0.0165
+   },
+   "procurement": "standard",
+   "order_as": "strain-wave gearset size-32, 160:1"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a build quote · PhysIDE</title>
+  <link rel="stylesheet" href="/static/site/physide.css">
+  <style>
+    .quote-heading { max-width: 38rem; }
+    .quote-form { display: grid; gap: 1rem; }
+    .quote-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .quote-form label { display: block; font-weight: 600; }
+    .quote-form label[hidden] { display: none; }
+    .quote-form input, .quote-form select, .quote-form textarea {
+      display: block; width: 100%; margin-top: .35rem; padding: .55rem .65rem;
+      border: 1px solid var(--rule); border-radius: .35rem; background: var(--paper);
+      color: var(--ink); font: inherit;
+    }
+    .quote-form textarea { resize: vertical; }
+    .quote-form .actions { margin-top: .2rem; }
+    .quote-options { margin: 1rem 0 0; }
+    .quote-options p { margin: .35rem 0 0; }
+    .quote-help { color: var(--muted); }
+    .quote-help:empty { display: none; }
+    @media (max-width: 34rem) { .quote-fields { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body class="public-site">
+<header class="site-head">
+  <a class="wordmark" href="/">PhysIDE</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/studio">Studio</a>
+    <a href="/designs">Designs</a>
+    <a href="/roadmap">Roadmap</a>
+  </nav>
+</header>
+<main class="site-main submission-main">
+  <div class="section-head quote-heading">
+    <h1>Request a build quote</h1>
+    <div class="quote-options">
+      <p><strong>Printed parts.</strong> Get the custom pieces for your design printed and shipped.</p>
+      <p><strong>Parts kit.</strong> Get printed pieces and purchased components in one shipment.</p>
+      <p><strong>AI-assisted design review.</strong> Request a quote for a comparison of airframe revisions and their estimated performance.</p>
+    </div>
+  </div>
+  <section class="submission-content" aria-label="Build quote details">
+    <form class="quote-form" id="build-quote">
+      <div class="quote-fields">
+        <label>What do you need?
+          <select name="service">
+            <option>Printed parts</option>
+            <option>Parts kit</option>
+            <option>AI-assisted design review</option>
+          </select>
+        </label>
+        <label>Quantity
+          <input name="quantity" type="number" min="1" step="1" value="1" required>
+        </label>
+      </div>
+      <label>Design name or link
+        <input name="design" maxlength="220" required>
+      </label>
+      <label>Shipping country and postal code
+        <input name="destination" maxlength="100" required>
+      </label>
+      <label>Material, finish, or other details <span class="quote-help">(optional)</span>
+        <textarea name="details" rows="3" maxlength="450"></textarea>
+      </label>
+      <div class="actions">
+        <button class="button button-primary" type="submit" disabled>Open email draft</button>
+      </div>
+      <p class="quote-help" id="quote-status" role="status"></p>
+    </form>
+    <p>The draft opens in your email app. Attach your exported design if needed, then send it for review. We’ll confirm what we can make, the price, and the lead time.</p>
+    <p><a href="mailto:david@dmsinstitute.org?subject=PhysIDE%20build%20quote">Email us directly</a></p>
+  </section>
+</main>
+<footer class="site-footer"></footer>
+<script src="/static/site/build-quote.js?v=2" defer></script>
+</body>
+</html>

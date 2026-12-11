@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small Drone v0.1 &mdash; PhysIDE Hardware Repository</title>
+<style>
+:root {
+  --bg: #0d1218;
+  --panel: #141c24;
+  --panel-2: #19232d;
+  --line: #273443;
+  --text: #e6edf4;
+  --dim: #9db0c3;
+  --mute: #74879a;
+  --accent: #52a8ff;
+  --ok: #5fd39a;
+  --warn: #e0af4b;
+  --bad: #ef7a6a;
+  --font: Inter, system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: var(--font); line-height: 1.5; font-size: 14px;
+}
+header.pkg-top {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(13, 18, 24, 0.94); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  padding: .75rem 1.25rem;
+  display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.2rem;
+}
+.pkg-top h1 { margin: 0; font-size: 1.08rem; font-weight: 650; }
+.pkg-top a.back {
+  color: var(--accent); text-decoration: none; font-size: .85rem; font-weight: 600;
+}
+.pkg-top .spacer { flex: 1; }
+main.pkg-main {
+  max-width: 1180px; margin: 0 auto; padding: 1.25rem;
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem;
+}
+.card {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: 10px; padding: 1rem 1.15rem;
+}
+.card h2 {
+  margin: 0 0 .65rem; font-size: .9rem; text-transform: uppercase;
+  letter-spacing: .07em; color: var(--dim);
+}
+.grid-2 {
+  display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 1rem;
+}
+@media (max-width: 900px) { .grid-2 { grid-template-columns: minmax(0, 1fr); } }
+.pill {
+  display: inline-block; font-size: .72rem; padding: .16rem .55rem;
+  border-radius: 999px; font-weight: 650; letter-spacing: .03em;
+  border: 1px solid transparent;
+}
+.pill-present, .pill-pass { background: rgba(18, 53, 39, .9); color: var(--ok); border-color: rgba(95, 211, 154, .25); }
+.pill-partial, .pill-warn { background: rgba(58, 46, 20, .9); color: var(--warn); border-color: rgba(224, 175, 75, .25); }
+.pill-missing, .pill-fail { background: rgba(58, 28, 28, .9); color: var(--bad); border-color: rgba(239, 122, 106, .25); }
+.pill-priv { background: rgba(28, 39, 53, .95); color: var(--accent); border-color: rgba(82, 168, 255, .3); }
+.badges { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+code, pre { font-family: var(--mono); }
+.checksum { overflow-wrap: anywhere; }
+code {
+  background: rgba(10, 14, 19, .85); padding: .08rem .35rem;
+  border-radius: 4px; font-size: .84em;
+}
+pre {
+  background: #0a0f14; border: 1px solid var(--line); border-radius: 8px;
+  padding: .75rem; overflow-x: auto; font-size: .78rem; margin: .5rem 0 0;
+  max-height: 360px;
+}
+table { width: 100%; border-collapse: collapse; margin-top: .4rem; font-size: .84rem; }
+th {
+  text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--mute); border-bottom: 1px solid var(--line); padding: .42rem .5rem .42rem 0;
+}
+td {
+  border-bottom: 1px solid rgba(39, 52, 67, .55); padding: .45rem .5rem .45rem 0;
+  vertical-align: top;
+}
+.btn {
+  display: inline-block; font: inherit; font-size: .82rem; font-weight: 600;
+  padding: .42rem .8rem; border-radius: 7px; border: 1px solid var(--line);
+  background: var(--panel-2); color: var(--text); text-decoration: none; cursor: pointer;
+}
+.btn:hover { border-color: var(--accent); }
+.btn-primary { background: #1d4e7c; border-color: #2c6ca8; color: #fff; }
+.btn-primary:hover { background: #255e94; }
+.stage-wrap {
+  position: relative; height: 380px; border-radius: 8px; overflow: hidden;
+  border: 1px solid var(--line); background: #0a0f14;
+}
+#pkgView3d { width: 100%; height: 100%; display: block; touch-action: none; }
+.stage-controls {
+  position: absolute; left: .7rem; bottom: .7rem; display: flex; gap: .35rem;
+}
+.stage-hint {
+  position: absolute; right: .75rem; bottom: .75rem; font-size: .74rem; color: var(--mute);
+}
+.muted { color: var(--dim); font-size: .86rem; }
+.form-row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: end; margin-top: .5rem; }
+.form-row label { display: block; font-size: .74rem; color: var(--dim); margin-bottom: .2rem; }
+.form-row input {
+  background: #0a0f14; color: var(--text); border: 1px solid var(--line);
+  border-radius: 6px; padding: .4rem .55rem; font: inherit; font-size: .83rem;
+}
+</style>
+<link rel="stylesheet" href="/static/site/physide.css">
+</head>
+<body class="public-site package-site">
+<header class="site-head">
+  <a class="wordmark" href="/">PhysIDE</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/studio">Studio</a>
+    <a href="/designs">Designs</a>
+    <a href="/setup">Setup</a>
+  </nav>
+</header>
+<main class="pkg-main site-main">
+  <div class="section-head package-head">
+    <p class="breadcrumb"><a href="/designs">Hardware Repository</a></p>
+    <h1>Small Drone v0.1</h1>
+    <p class="lede">Budget camera quadcopter. Verified in CAD. It has yet to be built or flown.</p>
+    <div class="actions">
+      <a class="button button-primary" href="/studio?design=wren-4&amp;view=realistic">Open design in Studio <span aria-hidden="true">↗</span></a>
+      <a class="button" href="/static/designs/fd6a51d330d8732c427e0b237209441d11fe3c6affbb40ee1cba30ce4b8660d6.fdev.zip" download>Download .fdev.zip</a>
+      <a href="#assembly-guide">Assembly guide</a>
+    </div>
+  </div>
+  <section class="card package-overview">
+    <div>
+      <h2>3D view</h2>
+      <div class="stage-wrap">
+        <canvas id="pkgView3d"></canvas>
+        <div class="stage-controls">
+          <button type="button" class="btn" id="pkgFit">Fit</button>
+          <button type="button" class="btn" id="pkgExplode">Explode</button>
+          <button type="button" class="btn" id="pkgSpin">Spin</button>
+        </div>
+        <span class="stage-hint" id="pkg3dHint">Loading geometry&hellip;</span>
+      </div>
+    </div>
+    <div>
+      <h2>Design details</h2>
+      <dl class="package-facts">
+        <div><dt>Parts estimate</dt><dd>$166.91 USD <span class="package-note">before shipping, tax, and ground equipment</span></dd></div>
+        <div><dt>Author</dt><dd>david@dmsinstitute.org</dd></div>
+        <div><dt>License</dt><dd>Apache-2.0 for hardware, software, and documentation</dd></div>
+        <div><dt>Package</dt><dd><code>wren-4</code> (v0.1.0) · 59 files · 2,946,756 bytes</dd></div>
+        <div><dt>Download SHA-256</dt><dd><code class="checksum">fd6a51d330d8732c427e0b237209441d11fe3c6affbb40ee1cba30ce4b8660d6</code></dd></div>
+        <div><dt>Package SHA-256</dt><dd><code class="checksum">4c74bf6b057fe8225e02d7f7a97bdc36e5cb28f5ee51a800a8cc243d9b07d1d6</code></dd></div>
+        <div><dt>Parent package</dt><dd>Original release</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="card" id="assembly-guide"><h2>Assembly guide</h2><p class="muted">Generated from the CAD assembly. Follow the recorded work sequence and confirm fit and bring-up on the physical build.</p><p><a href="/static/designs/wren-4-assembly-guide.md" download>Download assembly guide (.md)</a></p><details open><summary>Show work instructions and bring-up checks</summary><div class='doc'><p class='lede'>Traveler and bring-up tests are process artifacts from the verified mate/build sequence. Sensor checks stay unevaluated while calibration is missing.</p><h2 id='work-instructions'>Work instructions</h2><h3 id='step-1-install-16-20-22-24-awg-silicone-wire-jst-sh-sh1-0-harness-kit-12-g-and-1-more'>Step 1. Install 16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Harness Kit (12 g) and 1 more</h3><ul class='doc-list'><li>Fit <b>16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Harness Kit (12 g)</b></li><li>Fit <b>Wren-4 2.5 mm T300 3K CF Deadcat Unibody Frame</b></li><li>Adhesive: <b>missing</b> (none specified)</li><li>Inspect: Confirm fit of unibody_frame</li><li>Inspect: Confirm fit of wiring_harness</li></ul><h3 id='step-2-install-darwinfpv-1504-2300kv-brushless-motor-and-3-more'>Step 2. Install DarwinFPV 1504 2300KV Brushless Motor and 3 more</h3><ul class='doc-list'><li>Fit <b>DarwinFPV 1504 2300KV Brushless Motor</b></li><li>Fit <b>M2x26 mm 7075-T6 Aluminium Standoff</b></li><li>Fit <b>Wren-4 PETG-CF Aft Avionics Carrier</b></li><li>Fit <b>Wren-4 stack_spacer_4mm</b></li><li>Fasten with <b>Stainless M2x12 SHCS</b></li><li>Fasten with <b>Stainless M2x4 SHCS</b></li><li>Fasten with <b>Stainless M2x5 SHCS</b></li><li>Fasten with <b>Stainless M2x6 SHCS</b></li><li>Torque <code>aft_carrier_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>aft_carrier_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_damper_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_damper_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_damper_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_damper_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_10</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_11</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_12</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_13</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_14</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_15</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_16</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_5</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_6</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_7</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_8</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_9</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>skid_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>skid_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>skid_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>skid_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_5</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Inspect: Confirm fit of aft_carrier</li><li>Inspect: Confirm fit of aft_carrier_screw_1</li><li>Inspect: Confirm fit of aft_carrier_screw_2</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h3 id='step-3-install-470-uf-25-v-low-esr-bus-capacitor-and-11-more'>Step 3. Install 470 uF 25 V Low-ESR Bus Capacitor and 11 more</h3><ul class='doc-list'><li>Fit <b>470 uF 25 V Low-ESR Bus Capacitor</b></li><li>Fit <b>AMASS XT30U-M Host Connector</b></li><li>Fit <b>Active 5 V Lost-Model Buzzer (9x5.5 mm)</b></li><li>Fit <b>BetaFPV ELRS Nano 2.4 GHz Receiver</b></li><li>Fit <b>Gemfan Hurricane 4023-3 1.5 mm T-Mount</b></li><li>Fit <b>JHEMCU GHF405AIO 40A FC/ESC AIO</b></li><li>Fit <b>Wren-4 1.5 mm T300 3K CF Top Plate</b></li><li>Fit <b>Wren-4 PETG-CF Landing Skid (left)</b></li><li>Fit <b>Wren-4 PETG-CF Landing Skid (right)</b></li><li>Fit <b>Wren-4 PETG-CF nose camera bracket</b></li><li>Fit <b>Wren-4 Port VTX Harness Clip</b></li><li>Fit <b>Wren-4 Starboard Camera/Antenna Clip</b></li><li>Fasten with <b>M2 Stainless Steel Hex Nut</b></li><li>Torque <code>stack_nut_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_nut_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_nut_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_nut_4</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>missing</b> (none specified)</li><li>Inspect: Confirm fit of bus_capacitor</li><li>Inspect: Confirm fit of buzzer</li><li>Inspect: Confirm fit of cable_clip_port</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h3 id='step-4-install-16x180-mm-non-slip-battery-strap-and-3-more'>Step 4. Install 16x180 mm Non-Slip Battery Strap and 3 more</h3><ul class='doc-list'><li>Fit <b>16x180 mm Non-Slip Battery Strap</b></li><li>Fit <b>AMASS XT30U-F Pack Connector</b></li><li>Fit <b>Wren-4 PETG-CF Aft Antenna Carrier</b></li><li>Fit <b>Wren-4 printed TPU nose camera cradle (BetaFPV H02, 20 deg uptilt)</b></li><li>Fasten with <b>Stainless M2x5 SHCS</b></li><li>Fasten with <b>Stainless M2x6 SHCS</b></li><li>Torque <code>antenna_mount_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_5</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_6</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_7</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_8</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_top_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_top_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_top_screw_5</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Inspect: Confirm fit of antenna_mount</li><li>Inspect: Confirm fit of antenna_mount_screw_1</li><li>Inspect: Confirm fit of battery_strap_2</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h3 id='step-5-install-16x180-mm-non-slip-battery-strap-and-1-more'>Step 5. Install 16x180 mm Non-Slip Battery Strap and 1 more</h3><ul class='doc-list'><li>Fit <b>16x180 mm Non-Slip Battery Strap</b></li><li>Fit <b>BetaFPV 2.4 GHz ELRS Antenna</b></li><li>Fasten with <b>Stainless M2x6 SHCS</b></li><li>Torque <code>gimbal_mount_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_mount_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Inspect: Confirm fit of battery_strap_1</li><li>Inspect: Confirm fit of gimbal_mount_screw_1</li><li>Inspect: Confirm fit of gimbal_mount_screw_2</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h3 id='step-6-install-betafpv-h02-aio-camera-5-8g-25mw-vtx-and-1-more'>Step 6. Install BetaFPV H02 AIO Camera 5.8G 25mW VTX and 1 more</h3><ul class='doc-list'><li>Fit <b>BetaFPV H02 AIO Camera 5.8G 25mW VTX</b></li><li>Fit <b>Flywoo Explorer 4S1P Molicel P30B 3000 mAh Li-ion Pack</b></li><li>Adhesive: <b>missing</b> (none specified)</li><li>Inspect: Confirm fit of battery</li><li>Inspect: Confirm fit of camera</li></ul><h3 id='step-7-install-wren-4-one-piece-body-shell-dji-style'>Step 7. Install Wren-4 one-piece body shell (DJI-style)</h3><ul class='doc-list'><li>Fit <b>Wren-4 one-piece body shell (DJI-style)</b></li><li>Adhesive: <b>missing</b> (none specified)</li><li>Inspect: Confirm fit of canopy</li></ul><h3 id='step-8-install-stainless-m2x8-shcs'>Step 8. Install Stainless M2x8 SHCS</h3><ul class='doc-list'><li>Fasten with <b>Stainless M2x8 SHCS</b></li><li>Torque <code>standoff_top_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_top_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Inspect: Confirm fit of standoff_top_screw_3</li><li>Inspect: Confirm fit of standoff_top_screw_4</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h2 id='bring-up-tests'>Bring-up tests</h2><ul class='doc-list'><li>[PASS] <code>bringup_continuity</code> (continuity) — electrical nets continuous / budgeted</li><li>[n/a] <code>bringup_joint_rom</code> (joint_rom) — no movable joints declared</li><li>[n/a] <code>bringup_free_base_hold</code> (free_base_hold) — no free_base_hold evidence recorded; run hold_configuration before claiming bring-up pass</li><li>[n/a] <code>bringup_limit_switch_trip</code> (limit_switch_trip) — no limit_switch sensors declared</li></ul><p class='lede'>artifact_sha256: <code>ba0b68a96bc92bdb57eadbbc5f73ccc0ae6284dacdabe016043e45cf60ced743</code></p></div></details></section>
+
+  <section class="card" id="evidencePanel">
+    <h2>Check results</h2>
+    <p style="font-size:.98rem;font-weight:600;margin-top:0;">Engineering package exported with open requirements or fabrication gates; no physical validation has occurred.</p>
+    <div class="badges" style="margin-bottom:.6rem;">
+      <span class='pill pill-fail'>build_ready: False</span>
+      <span class='pill pill-fail'>fab_ready: False</span>
+      <span class='pill pill-missing'>physical_validation: False</span>
+    </div>
+    <ul style="margin:.4rem 0 .8rem 1.2rem;padding:0;"><li>Kit completeness (build_ready): No — 24 parts to order by designation, 11 to fabricate/print, 0 missing.</li><li>Fabrication gates (fab_ready): No — some contracted Part-0 gates are open or vacuous (see fabrication_readiness).</li><li>Physical validation: No — all software checks, fits, and simulations remain pre-hardware evidence until bench bring-up and real tests are attached.</li><li>Missing sections (declared explicitly): electronics.</li><li>Partial sections (see missing_items): fastener_schedule, firmware, geometry, requirements, verification_evidence.</li></ul>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+      <thead><tr><th>Claim</th><th>Status</th><th>Evidence Class</th><th>What It Covers</th><th>Source</th></tr></thead>
+      <tbody><tr><td><code>static_interference</code></td><td><span class='pill pill-pass'>pass</span></td><td><code>measured</code><br><span class='muted'>Measured from geometry sampling / trace replay</span></td><td>static fit interference across 141 pairs<br><span class='muted'>Geometry point-containment sampling reported in cad-report.json.</span></td><td><code>evidence/reports/cad-report.json</code></td></tr><tr><td><code>cable_route_bends</code></td><td><span class='pill pill-pass'>pass</span></td><td><code>measured</code><br><span class='muted'>Measured from geometry sampling / trace replay</span></td><td>wire bend-radius screen across 11 routed cables<br><span class='muted'>Arc-corner polyline check at declared bend radii.</span></td><td><code>evidence/reports/cad-report.json</code></td></tr><tr><td><code>rotor_clearance</code></td><td><span class='pill pill-pass'>pass</span></td><td><code>computed</code><br><span class='muted'>Calculated deterministically from CAD / standards</span></td><td>swept rotor disk tip clearance<br><span class='muted'>2D/3D swept disk margin calculation without blade aeroelastic flex.</span></td><td><code>evidence/reports/cad-report.json</code></td></tr><tr><td><code>bom_completeness</code></td><td><span class='pill pill-pass'>pass</span></td><td><code>computed</code><br><span class='muted'>Calculated deterministically from CAD / standards</span></td><td>BOM resolution: 24 ORDER, 11 FABRICATE/PRINT, 0 MISSING<br><span class='muted'>Standard designations and fabricatable geometry only; unsourced.</span></td><td><code>shop-package/bill_of_materials.json</code></td></tr><tr><td><code>fabrication_readiness</code></td><td><span class='pill pill-fail'>fail</span></td><td><code>computed</code><br><span class='muted'>Calculated deterministically from CAD / standards</span></td><td>Part-0 fabrication readiness gates<br><span class='muted'>vacuous_gate:evidence_status; vacuous_gate:packaging_closed</span></td><td><code>shop-package/fabrication_readiness.json</code></td></tr><tr><td><code>requirements_report</code></td><td><span class='pill pill-fail'>fail</span></td><td><code>declared</code><br><span class='muted'>Author declaration / spec (not measured)</span></td><td>design requirements verification<br><span class='muted'>Physical fit, bench power, video link &amp; flight validation remain open.</span></td><td><code>shop-package/requirements_report.json</code></td></tr><tr><td><code>analytical_flight_screen</code></td><td><span class='pill pill-partial'>unevaluated</span></td><td><code>estimated</code><br><span class='muted'>Analytical or simulation estimate (not measured)</span></td><td>analytical sizing, wind sweep, and rigid-body 6-DoF flight screen<br><span class='muted'>Analysis only. Bench thrust-stand sweep and flight testing remain open.</span></td><td><code>evidence/reports/flight-screen.json</code></td></tr><tr><td><code>firmware_configuration</code></td><td><span class='pill pill-partial'>unevaluated</span></td><td><code>declared</code><br><span class='muted'>Author declaration / spec (not measured)</span></td><td>starter parameter/artifact declaration for JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)<br><span class='muted'>Unflown starter config/hashes; not flashed or HIL-tested.</span></td><td><code>firmware/firmware_manifest.json</code></td></tr><tr><td><code>physical_validation</code></td><td><span class='pill pill-missing'>missing</span></td><td><code>missing</code><br><span class='muted'>Not supplied / unverified</span></td><td>physical build, bench bring-up, HIL, and operational field validation<br><span class='muted'>Physical hardware test and HIL telemetry have not been executed.</span></td><td><code>none</code></td></tr></tbody>
+    </table></div>
+    
+  </section>
+
+  <section class="card">
+    <h2>Package contents</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+      <thead><tr><th>Section</th><th>Status</th><th>Present</th><th>Missing</th><th>Detail</th></tr></thead>
+      <tbody><tr><td><code>assembly_traveler</code></td><td><span class='pill pill-present'>present</span></td><td>traveler.json, traveler.md</td><td>bench_bringup_execution</td><td class='muted'>8 work-instruction step(s) and 4 bring-up check template(s).</td></tr><tr><td><code>bom</code></td><td><span class='pill pill-present'>present</span></td><td>bill_of_materials.json, shopping_list.md</td><td>none</td><td class='muted'>24 ORDER lines, 11 FABRICATE/PRINT lines, 0 missing (unsourced catalogue designations only).</td></tr><tr><td><code>electronics</code></td><td><span class='pill pill-missing'>missing</span></td><td>none</td><td>kicad_sources, gerber_or_ipc2581, schematic_pdf</td><td class='muted'>No custom PCB CAD, Gerber/IPC-2581 fabrication outputs, or schematic PDFs are included (COTS electronics modules remain listed in BOM / harness).</td></tr><tr><td><code>fastener_schedule</code></td><td><span class='pill pill-partial'>partial</span></td><td>fastener_schedule.json</td><td>modeled_hole_bolt_patterns</td><td class='muted'>Fastener schedule artifact present with 0 derived hole-cut patterns (hardware installed in BOM without modeled cut-through bolt patterns).</td></tr><tr><td><code>firmware</code></td><td><span class='pill pill-partial'>partial</span></td><td>parameter_config</td><td>compiled_binary, source</td><td class='muted'>Target board JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO); present: parameter_config; missing: compiled_binary, source.</td></tr><tr><td><code>geometry</code></td><td><span class='pill pill-partial'>partial</span></td><td>step, stl, dxf</td><td>3mf</td><td class='muted'>Exported 14 STEP, 20 STL, 0 3MF, 2 DXF files; missing: 3mf.</td></tr><tr><td><code>harness</code></td><td><span class='pill pill-present'>present</span></td><td>harness.json, harness.wireviz.yaml, harness.md</td><td>none</td><td class='muted'>5 connectors, 13 wire cuts, plus WireViz-compatible YAML.</td></tr><tr><td><code>requirements</code></td><td><span class='pill pill-partial'>partial</span></td><td>requirements_report.json</td><td>requirements_pass_closure</td><td class='muted'>Requirements report present (passed=False).</td></tr><tr><td><code>verification_evidence</code></td><td><span class='pill pill-partial'>partial</span></td><td>bom_cost_breakdown.json, cad-report.json, flight-screen.json, fabrication_readiness.json</td><td>physical_validation</td><td class='muted'>3 verification report(s) + fabrication_readiness.json; physical_validation=False.</td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section class="card" id="bomPanel">
+    <h2>Bill of materials</h2>
+    <p class="muted">Catalogue designations and ISO standards only. No vendor prices, links, stock, or invented SKUs.</p>
+    <div class="grid-2">
+      <div>
+        <h3 style="margin:.2rem 0 .4rem;font-size:.86rem;">ORDER (24)</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+          <thead><tr><th>Qty</th><th>Part ID</th><th>Order As (Designation)</th><th>Role</th></tr></thead>
+          <tbody><tr><td>1</td><td><code>active_5v_buzzer_9mm</code></td><td><code>9x5.5 mm 5V Active Lost-Model Buzzer</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>amass_xt30u_f</code></td><td><code>XT30 plug already fitted to the Flywoo pack (do not order separately)</code></td><td class='muted'>structure</td></tr><tr><td>1</td><td><code>amass_xt30u_m</code></td><td><code>AMASS XT30U-M Male Connector</code></td><td class='muted'>structure</td></tr><tr><td>1</td><td><code>betafpv_elrs_24g_t_antenna</code></td><td><code>BetaFPV 2.4GHz T-Antenna (included w/ ELRS Nano)</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>betafpv_elrs_nano_24g</code></td><td><code>BetaFPV ELRS Nano 2.4GHz Receiver + T-Antenna</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>betafpv_h02_aio_camera_25mw</code></td><td><code>BetaFPV H02 AIO Camera 5.8G 25mW VTX</code></td><td class='muted'>fastener</td></tr><tr><td>4</td><td><code>darwinfpv_1504_2300kv</code></td><td><code>DarwinFPV 1504 2300KV Motor (4 pcs)</code></td><td class='muted'>actuator</td></tr><tr><td>1</td><td><code>flywoo_explorer_p30b_4s1p_3000mah</code></td><td><code>Flywoo Explorer Molicell P30B 18650 4S1P 3000mAh Lionpack Battery (XT30)</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_1</code></td><td><code>Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)</code></td><td class='muted'>transmission</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_2</code></td><td><code>Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)</code></td><td class='muted'>transmission</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_3</code></td><td><code>Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)</code></td><td class='muted'>transmission</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_4</code></td><td><code>Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)</code></td><td class='muted'>transmission</td></tr><tr><td>4</td><td><code>iso4762_m2x12_ss</code></td><td><code>ISO 4762 M2x12 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>16</td><td><code>iso4762_m2x4_ss</code></td><td><code>ISO 4762 M2x4 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>7</td><td><code>iso4762_m2x5_ss</code></td><td><code>ISO 4762 M2x5 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>22</td><td><code>iso4762_m2x6_ss</code></td><td><code>ISO 4762 M2x6 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>2</td><td><code>iso4762_m2x8_ss</code></td><td><code>ISO 4762 M2x8 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>4</td><td><code>iso_4032_m2_ss_nut</code></td><td><code>ISO 4032 M2 304 SS Hex Nut</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>jhemcu_ghf405aio_40a</code></td><td><code>JHEMCU GHF405AIO 40A STM32F405 ICM42688P DPS310 AIO</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>panasonic_470uf_25v</code></td><td><code>470uF 25V Low-ESR Electrolytic Capacitor</code></td><td class='muted'>fastener</td></tr><tr><td>2</td><td><code>wren4_battery_strap_16x180</code></td><td><code>16x180 mm micro Li-Ion battery strap (2 pcs)</code></td><td class='muted'>fastener</td></tr><tr><td>4</td><td><code>wren4_stack_spacer_4mm</code></td><td><code>M2 4mm POM/silicone spacer</code></td><td class='muted'>structure</td></tr><tr><td>5</td><td><code>wren4_standoff_m2x26</code></td><td><code>M2x26 mm Aluminium Hex/Round Standoff OD 4mm (5 pcs)</code></td><td class='muted'>structure</td></tr><tr><td>1</td><td><code>wren4_wiring_harness_allowance</code></td><td><code>16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Loom Kit</code></td><td class='muted'>structure</td></tr></tbody>
+        </table></div>
+      </div>
+      <div>
+        <h3 style="margin:.2rem 0 .4rem;font-size:.86rem;">FABRICATE / PRINT (11)</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+          <thead><tr><th>Qty</th><th>Part ID</th><th>Process / Detail</th></tr></thead>
+          <tbody><tr><td>1</td><td><code>wren4_aft_carrier</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_antenna_mount</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_body_shell_petg</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_cable_clip_port</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_cable_clip_stbd</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_gimbal_damper_mount</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_h02_camera_cradle</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_landing_skid_left</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_landing_skid_right</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_top_plate_cf_1p5mm</code></td><td class='muted'>made rather than bought (structure); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_unibody_cf_2p5mm</code></td><td class='muted'>made rather than bought (structure); the geometry is in the design</td></tr></tbody>
+        </table></div>
+      </div>
+    </div>
+    
+  </section>
+
+  <section class="card" id="harnessPanel">
+    <h2>Wiring harness</h2>
+    <p><span class='pill pill-present'>present</span> 5 connectors, 13 wire cuts, plus WireViz-compatible YAML.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table><thead><tr><th>Label</th><th>Net</th><th>From</th><th>To</th><th>Cut Length</th><th>AWG</th></tr></thead><tbody><tr><td><code>W001</code></td><td>main_battery</td><td><code>battery.power</code></td><td><code>fc_aio.battery</code></td><td>120.1 mm</td><td>16</td></tr><tr><td><code>W002</code></td><td>bus_capacitor</td><td><code>battery.power</code></td><td><code>bus_capacitor.power</code></td><td>117.1 mm</td><td>18</td></tr><tr><td><code>W003</code></td><td>motor_phases_1</td><td><code>fc_aio.esc_1</code></td><td><code>motor_1.phases</code></td><td>159.3 mm</td><td>20</td></tr><tr><td><code>W004</code></td><td>motor_phases_2</td><td><code>fc_aio.esc_2</code></td><td><code>motor_2.phases</code></td><td>129.3 mm</td><td>20</td></tr><tr><td><code>W005</code></td><td>motor_phases_3</td><td><code>fc_aio.esc_3</code></td><td><code>motor_3.phases</code></td><td>159.3 mm</td><td>20</td></tr><tr><td><code>W006</code></td><td>motor_phases_4</td><td><code>fc_aio.esc_4</code></td><td><code>motor_4.phases</code></td><td>129.3 mm</td><td>20</td></tr><tr><td><code>W007</code></td><td>avionics_5v</td><td><code>fc_aio.bec_5v</code></td><td><code>buzzer.power</code></td><td>76.8 mm</td><td>24</td></tr><tr><td><code>W008</code></td><td>avionics_5v</td><td><code>buzzer.power</code></td><td><code>radio_receiver.power</code></td><td>73.7 mm</td><td>24</td></tr><tr><td><code>W009</code></td><td>avionics_5v</td><td><code>fc_aio.bec_5v</code></td><td><code>fc_aio.cam_5v</code></td><td>91.1 mm</td><td>24</td></tr><tr><td><code>W010</code></td><td>avionics_5v</td><td><code>fc_aio.cam_5v</code></td><td><code>camera.power</code></td><td>149.7 mm</td><td>24</td></tr><tr><td><code>W011</code></td><td>rc_crsf</td><td><code>radio_receiver.crsf</code></td><td><code>fc_aio.crsf</code></td><td>85.2 mm</td><td>missing</td></tr><tr><td><code>W012</code></td><td>rc_antenna_rf</td><td><code>radio_receiver.antenna</code></td><td><code>rc_antenna.feed</code></td><td>83.1 mm</td><td>missing</td></tr><tr><td><code>W013</code></td><td>buzzer_ctrl</td><td><code>fc_aio.buzzer_out</code></td><td><code>buzzer.ctrl</code></td><td>77.9 mm</td><td>missing</td></tr></tbody></table></div><details style='margin-top:.6rem;'><summary style='cursor:pointer;color:var(--accent);'>WireViz YAML (harness/harness.wireviz.yaml)</summary><pre># WireViz-compatible harness derived deterministically from harness/harness.json.
+# EMC/SI and hardware crimp/continuity bench verification remain open (physical_validation: false).
+metadata:
+  title: wren4_budget_camera_quadcopter
+  source_schema: franklin.harness_package.v1
+  artifact_sha256: d12a2a034b24d0e57963f462206ac543c385ed348f9d36872f58fe352f662100
+  physical_validation: false
+connectors:
+  fc_aio:
+    type: Solder Pads + JST-SH HD
+    subtype: plug
+    pincount: 11
+    pinlabels:
+    - 5V_OUT
+    - VBAT
+    - BUZZER
+    - GND
+    - CRSF
+    mpn: jhemcu_ghf405aio_40a
+  camera:
+    type: 3-wire pigtail (5V, GND, video)
+    subtype: plug
+    pincount: 3
+    pinlabels:
+    - GND
+    - 5V
+    mpn: betafpv_h02_aio_camera_25mw
+  xt30_host:
+    type: AMASS XT30U
+    subtype: plug
+    pincount: 2
+    pinlabels:
+    - VBAT+
+    - GND
+    mpn: amass_xt30u_m
+  xt30_pack:
+    type: AMASS XT30U
+    subtype: receptacle
+    pincount: 2
+    pinlabels:
+    - VBAT+
+    - GND
+    mpn: amass_xt30u_f
+  radio_receiver:
+    type: Solder Pads + IPEX1
+    subtype: plug
+    pincount: 4
+    pinlabels:
+    - 5V
+    - GND
+    - RX_CRSF
+    - TX_CRSF
+    mpn: betafpv_elrs_nano_24g
+  battery:
+    style: simple
+    type: endpoint
+    pincount: 2
+    pinlabels:
+    - battery.power
+  bus_capacitor:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - bus_capacitor.power
+  motor_1:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - motor_1.phases
+  motor_2:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - motor_2.phases
+  motor_3:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - motor_3.phases
+  motor_4:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - motor_4.phases
+  buzzer:
+    style: simple
+    type: endpoint
+    pincount: 3
+    pinlabels:
+    - buzzer.power
+  rc_antenna:
+    style: simple
+    type: endpoint
+    pincount: 1
+    pinlabels:
+    - rc_antenna.feed
+cables:
+  W001:
+    wirecount: 1
+    length: 0.1201
+    category: bundle
+    gauge: 16 AWG
+    notes: net=main_battery kind=power loom=loom_power current_a=14.1914 vdrop_v=0.02186
+  W002:
+    wirecount: 1
+    length: 0.1171
+    category: bundle
+    gauge: 18 AWG
+    notes: net=bus_capacitor kind=power loom=loom_power current_a=0.02 vdrop_v=5e-05
+  W003:
+    wirecount: 1
+    length: 0.1593
+    category: bundle
+    gauge: 20 AWG
+    notes: net=motor_phases_1 kind=power loom=loom_power current_a=3.5466 vdrop_v=0.01832
+  W004:
+    wirecount: 1
+    length: 0.1293
+    category: bundle
+    gauge: 20 AWG
+    notes: net=motor_phases_2 kind=power loom=loom_power current_a=3.5466 vdrop_v=0.01487
+  W005:
+    wirecount: 1
+    length: 0.1593
+    category: bundle
+    gauge: 20 AWG
+    notes: net=motor_phases_3 kind=power loom=loom_power current_a=3.5466 vdrop_v=0.01832
+  W006:
+    wirecount: 1
+    length: 0.1293
+    category: bundle
+    gauge: 20 AWG
+    notes: net=motor_phases_4 kind=power loom=loom_power current_a=3.5466 vdrop_v=0.01487
+  W007:
+    wirecount: 1
+    length: 0.0768
+    category: bundle
+    gauge: 24 AWG
+    notes: net=avionics_5v kind=power loom=loom_power current_a=0.485 vdrop_v=0.00305
+  W008:
+    wirecount: 1
+    length: 0.0737
+    category: bundle
+    gauge: 24 AWG
+    notes: net=avionics_5v kind=power loom=loom_power current_a=0.485 vdrop_v=0.00293
+  W009:
+    wirecount: 1
+    length: 0.0911
+    category: bundle
+    gauge: 24 AWG
+    notes: net=avionics_5v kind=power loom=loom_power current_a=0.485 vdrop_v=0.00362
+  W010:
+    wirecount: 1
+    length: 0.1497
+    category: bundle
+    gauge: 24 AWG
+    notes: net=avionics_5v kind=power loom=loom_power current_a=0.485 vdrop_v=0.00595
+  W011:
+    wirecount: 1
+    length: 0.0852
+    category: bundle
+    notes: net=rc_crsf kind=signal loom=loom_signal gauge=missing
+  W012:
+    wirecount: 1
+    length: 0.0831
+    category: bundle
+    notes: net=rc_antenna_rf kind=signal loom=loom_signal gauge=missing
+  W013:
+    wirecount: 1
+    length: 0.0779
+    category: bundle
+    notes: net=buzzer_ctrl kind=signal loom=loom_signal gauge=missing
+connections:
+- - battery:
+    - 1
+  - W001:
+    - 1
+  - fc_aio:
+    - 1
+- - battery:
+    - 2
+  - W002:
+    - 1
+  - bus_capacitor:
+    - 1
+- - fc_aio:
+    - 2
+  - W003:
+    - 1
+  - motor_1:
+    - 1
+- - fc_aio:
+    - 3
+  - W004:
+    - 1
+  - motor_2:
+    - 1
+- - fc_aio:
+    - 4
+  - W005:
+    - 1
+  - motor_3:
+    - 1
+- - fc_aio:
+    - 5
+  - W006:
+    - 1
+  - motor_4:
+    - 1
+- - fc_aio:
+    - 6
+  - W007:
+    - 1
+  - buzzer:
+    - 1
+- - buzzer:
+    - 2
+  - W008:
+    - 1
+  - radio_receiver:
+    - 1
+- - fc_aio:
+    - 7
+  - W009:
+    - 1
+  - fc_aio:
+    - 8
+- - fc_aio:
+    - 9
+  - W010:
+    - 1
+  - camera:
+    - 1
+- - radio_receiver:
+    - 3
+  - W011:
+    - 1
+  - fc_aio:
+    - 10
+- - radio_receiver:
+    - 1
+  - W012:
+    - 1
+  - rc_antenna:
+    - 1
+- - fc_aio:
+    - 11
+  - W013:
+    - 1
+  - buzzer:
+    - 3
+</pre></details>
+  </section>
+
+  <section class="card grid-2">
+    <div>
+      <h2>Firmware and configuration</h2>
+      <p><span class='pill pill-partial'>partial</span> Target board: <code>JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)</code> &middot; Firmware: <code>ArduCopter &gt;= 4.6.0 (stock JHEMCUF405PRO build; no GPS, no compass, no OSD needed)</code></p>
+      <details style='margin-top:.5rem;'><summary style='cursor:pointer;color:var(--accent);'>firmware/config/wren4_arducopter_starter.param</summary><pre># Wren-4 Budget 4-inch Camera Quadcopter Starter ArduCopter Parameter File
+# Target Board: JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)
+# Firmware: ArduCopter &gt;= 4.6.0 (stock JHEMCUF405PRO build; no GPS, no compass, no OSD needed)
+# Status: UNFLOWN STARTER PARAMETERS -- BENCH VERIFICATION REQUIRED (physical_validation: false)
+#
+# FIRST-BUILD SAFETY (read before the first power-up):
+# 0. Props OFF for every bench step. Use a smoke stopper (or a 1 A fuse) on the first battery plug-in.
+#    Charge the Flywoo 4S Li-ion pack only on a balance charger set to Li-ion, 4S, max 4.20 V/cell.
+# 1. Flashing: JHEMCUF405PRO docs warn that devices on USART1/3/4 can block DFU flashing; if the board
+#    will not enter DFU, unplug the ELRS receiver RX wire while flashing.
+# 2. Motor order and direction (props off, Mission Planner &gt; Motor Test): 1=front-right CW,
+#    2=rear-left CW, 3=front-left CCW, 4=rear-right CCW. Swap any two motor wires to reverse one.
+# 3. Calibrate BATT_VOLT_MULT against a multimeter so the low-battery land action triggers correctly.
+# 4. Camera: BetaFPV H02 runs on 5 V only. Check which wire is red (5 V) on YOUR H02 version before
+#    soldering; BetaFPV changed the wire order between versions. Set the VTX channel with its button
+#    and match it on your goggles/receiver.
+# 5. No GPS: there is no return-to-home. Fly in AltHold within sight, in calm air, over grass.
+#    Radio loss or low battery makes the drone LAND where it is.
+
+# --- Airframe &amp; ESC (4-inch Deadcat quad, DarwinFPV 1504 2300KV, GHF405AIO 40A, DShot600) ---
+FRAME_CLASS,1
+FRAME_TYPE,1
+MOT_PWM_TYPE,6
+SERVO1_FUNCTION,33
+SERVO2_FUNCTION,34
+SERVO3_FUNCTION,35
+SERVO4_FUNCTION,36
+
+# --- Battery monitor: Flywoo Explorer 4S1P Molicel P30B 3000 mAh Li-ion ---
+BATT_MONITOR,4
+BATT_CAPACITY,3000
+BATT_ARM_VOLT,14.0
+BATT_LOW_VOLT,12.8
+BATT_CRT_VOLT,12.0
+BATT_FS_LOW_ACT,1
+BATT_FS_CRT_ACT,1
+
+# --- Radio: BetaFPV ELRS Nano on SERIAL1 (CRSF) ---
+SERIAL1_PROTOCOL,23
+SERIAL1_BAUD,416
+RC_PROTOCOLS,512
+# Radio-loss failsafe: land
+FS_THR_ENABLE,3
+
+# --- Unused UARTs (no GPS / optical flow / gimbal / digital OSD on Wren-4) ---
+SERIAL2_PROTOCOL,-1
+SERIAL3_PROTOCOL,-1
+SERIAL4_PROTOCOL,-1
+SERIAL6_PROTOCOL,-1
+GPS1_TYPE,0
+COMPASS_ENABLE,0
+OSD_TYPE,0
+
+# --- Beginner flight modes on the radio&#x27;s mode switch ---
+# AltHold holds height by barometer (still drifts sideways: no GPS). Stabilize = manual throttle.
+FLTMODE1,2
+FLTMODE2,2
+FLTMODE3,0
+FLTMODE4,0
+FLTMODE5,9
+FLTMODE6,9
+
+# --- Buzzer &amp; pre-arm checks ---
+NTF_BUZZ_TYPES,1
+ARMING_CHECK,1
+</pre></details><details style='margin-top:.5rem;'><summary style='cursor:pointer;color:var(--accent);'>firmware/firmware_manifest.json</summary><pre>{
+  &quot;assembly_id&quot;: &quot;wren4_budget_camera_quadcopter&quot;,
+  &quot;binary_files&quot;: [],
+  &quot;bound_artifacts&quot;: {},
+  &quot;config_files&quot;: [
+    &quot;firmware/config/wren4_arducopter_starter.param&quot;
+  ],
+  &quot;firmware_family&quot;: &quot;ArduCopter &gt;= 4.6.0 (stock JHEMCUF405PRO build; no GPS, no compass, no OSD needed)&quot;,
+  &quot;flashed&quot;: false,
+  &quot;physical_validation&quot;: false,
+  &quot;schema&quot;: &quot;franklin.device_package.firmware.v0.1&quot;,
+  &quot;source_files&quot;: [],
+  &quot;target_board&quot;: &quot;JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)&quot;
+}
+</pre></details>
+    </div>
+
+  </section>
+
+  <section class="card">
+    <h2>Open Know-How (OKH v1.0)</h2>
+    <p class="muted">Fields that cannot be losslessly represented in OKH remain authoritative in <code>device-manifest.json</code>:</p>
+    <ul style="margin:.3rem 0 .6rem 1.2rem;padding:0;"><li><code>package_sha256</code></li><li><code>files.&lt;path&gt;.sha256</code></li><li><code>evidence.build_ready</code></li><li><code>evidence.fab_ready</code></li><li><code>evidence.physical_validation</code></li><li><code>evidence.claims.&lt;id&gt;.evidence_class</code></li><li><code>sections.&lt;name&gt;.status=missing</code></li><li><code>bom.order_vs_fabricate_split_without_skus</code></li><li><code>import_non_upgrade_invariant</code></li><li><code>provenance.fork_lineage_evidence_history</code></li><li><code>shop-package/assembly.json</code></li></ul>
+    <details><summary style="cursor:pointer;color:var(--accent);">okh.yaml</summary><pre># Open Know-How (OKH v1.0) projection of device-manifest.json.
+# Epistemic fields (package_sha256, evidence_class, fab_ready, physical_validation,
+# missing-section declarations, non-upgrade invariant) have no native OKH equivalent
+# and remain authoritative in device-manifest.json.
+okh-manifest-version: 1.0.0
+manifest-language: en
+title: Small Drone v0.1
+description: Budget camera quadcopter
+version: 0.1.0
+development-stage: prototype
+license:
+  hardware: Apache-2.0
+  software: Apache-2.0
+  documentation: Apache-2.0
+licensor:
+  name: david@dmsinstitute.org
+manifest-author:
+  name: david@dmsinstitute.org
+keywords:
+- camera
+bom: shop-package/bill_of_materials.json
+design-files:
+- title: Franklin Assembly IR
+  path: shop-package/assembly.json
+- title: Franklin Device Manifest
+  path: device-manifest.json
+manufacturing-files: []
+making-instructions: []
+standards-used: []
+</pre></details>
+  </section>
+</main>
+<footer class="site-footer"><p>PhysIDE does not host firearms, firearm parts, weapons, or designs intended for military use. This is for legal reasons: publishing such technical data online can fall under export-control laws (ITAR/EAR) and state laws on firearm files.</p></footer>
+
+<script>
+const PKG_ID = "wren-4";
+
+(async function init3D() {
+  const canvas = document.getElementById("pkgView3d");
+  const hint = document.getElementById("pkg3dHint");
+  let scene;
+  try {
+    const resp = await fetch("/static/designs/wren-4-scene.json");
+    scene = await resp.json();
+  } catch (err) {
+    hint.textContent = "Failed to load 3D geometry.";
+    return;
+  }
+  if (!scene || !scene.objects || !scene.objects.length) {
+    hint.textContent = "No 3D solid meshes in assembly.";
+    return;
+  }
+  const gl = canvas.getContext("webgl", {antialias: true, depth: true});
+  if (!gl) {
+    hint.textContent = scene.objects.length + " solids (WebGL unavailable in this browser).";
+    return;
+  }
+  const bounds = scene.bounds_m || {minimum: [-0.2,-0.2,-0.2], maximum: [0.2,0.2,0.2]};
+  const centre = [0,1,2].map(i => (bounds.minimum[i] + bounds.maximum[i]) / 2);
+  const span = Math.max(...[0,1,2].map(i => bounds.maximum[i] - bounds.minimum[i]), 1e-3);
+  let yaw = -0.9, pitch = 0.42, dist = span * 2.1, explode = 0, spinning = false;
+  let dragging = false, lastX = 0, lastY = 0;
+
+  function hexRgb(hex) {
+    const h = (hex || "#8da0b3").replace("#", "");
+    return [0,2,4].map(i => parseInt(h.substr(i,2) || "80", 16) / 255);
+  }
+  const positions = [], normals = [], colors = [], centroids = [];
+  for (const obj of scene.objects) {
+    const rgb = hexRgb(obj.color_hex);
+    let cx = 0, cy = 0, cz = 0;
+    for (const v of obj.vertices) { cx += v[0]; cy += v[1]; cz += v[2]; }
+    const n = obj.vertices.length || 1;
+    const oc = [cx/n, cy/n, cz/n];
+    const smooth = obj.normals && obj.normals.length === obj.vertices.length;
+    for (const tri of obj.triangles) {
+      const a = obj.vertices[tri[0]], b = obj.vertices[tri[1]], c = obj.vertices[tri[2]];
+      const u = [b[0]-a[0], b[1]-a[1], b[2]-a[2]], w = [c[0]-a[0], c[1]-a[1], c[2]-a[2]];
+      let nx = u[1]*w[2]-u[2]*w[1], ny = u[2]*w[0]-u[0]*w[2], nz = u[0]*w[1]-u[1]*w[0];
+      const l = Math.hypot(nx, ny, nz) || 1; nx /= l; ny /= l; nz /= l;
+      for (let k = 0; k < 3; k++) {
+        const v = [a,b,c][k], nm = smooth ? obj.normals[tri[k]] : [nx,ny,nz];
+        positions.push(v[0],v[1],v[2]); normals.push(nm[0],nm[1],nm[2]);
+        colors.push(rgb[0],rgb[1],rgb[2]); centroids.push(oc[0],oc[1],oc[2]);
+      }
+    }
+  }
+  const count = positions.length / 3;
+  const VS = `attribute vec3 aPos,aNormal,aColor,aCentroid; uniform mat4 uProj,uView; uniform float uExplode; uniform vec3 uCentre; varying vec3 vN,vC; void main(){ vec3 p=aPos+(aCentroid-uCentre)*uExplode; vN=aNormal; vC=aColor; gl_Position=uProj*uView*vec4(p,1.0); }`;
+  const FS = `precision mediump float; varying vec3 vN,vC; void main(){ vec3 N=normalize(vN); vec3 L=normalize(vec3(0.4,-0.5,0.8)); float d=max(abs(dot(N,L)),0.22); gl_FragColor=vec4(vC*(0.35+0.65*d),1.0); }`;
+  function compile(t, s) { const sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh); return sh; }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, compile(gl.VERTEX_SHADER, VS));
+  gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, FS));
+  gl.linkProgram(prog); gl.useProgram(prog);
+  function bind(name, arr) {
+    const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(arr), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(prog, name);
+    gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 3, gl.FLOAT, false, 0, 0);
+  }
+  bind("aPos", positions); bind("aNormal", normals); bind("aColor", colors); bind("aCentroid", centroids);
+  gl.enable(gl.DEPTH_TEST);
+  const uProj = gl.getUniformLocation(prog, "uProj");
+  const uView = gl.getUniformLocation(prog, "uView");
+  const uExplode = gl.getUniformLocation(prog, "uExplode");
+  const uCentre = gl.getUniformLocation(prog, "uCentre");
+  function persp(fovy, asp, n, f) { const k=1/Math.tan(fovy/2); return [k/asp,0,0,0,0,k,0,0,0,0,(f+n)/(n-f),-1,0,0,2*f*n/(n-f),0]; }
+  function lookAt(e, t, up) {
+    const z=[e[0]-t[0],e[1]-t[1],e[2]-t[2]]; let l=Math.hypot(...z)||1; z.forEach((_,i)=>z[i]/=l);
+    const x=[up[1]*z[2]-up[2]*z[1],up[2]*z[0]-up[0]*z[2],up[0]*z[1]-up[1]*z[0]]; l=Math.hypot(...x)||1; x.forEach((_,i)=>x[i]/=l);
+    const y=[z[1]*x[2]-z[2]*x[1],z[2]*x[0]-z[0]*x[2],z[0]*x[1]-z[1]*x[0]];
+    return [x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-(x[0]*e[0]+x[1]*e[1]+x[2]*e[2]),-(y[0]*e[0]+y[1]*e[1]+y[2]*e[2]),-(z[0]*e[0]+z[1]*e[1]+z[2]*e[2]),1];
+  }
+  function draw() {
+    const w = Math.max(1, Math.floor(canvas.clientWidth * devicePixelRatio));
+    const h = Math.max(1, Math.floor(canvas.clientHeight * devicePixelRatio));
+    if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+    gl.viewport(0, 0, w, h); gl.clearColor(0.04, 0.06, 0.09, 1);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    const eye = [centre[0]+dist*Math.cos(pitch)*Math.cos(yaw), centre[1]+dist*Math.cos(pitch)*Math.sin(yaw), centre[2]+dist*Math.sin(pitch)];
+    gl.uniformMatrix4fv(uProj, false, persp(0.85, Math.max(0.2, w/h), span*0.01, span*40));
+    gl.uniformMatrix4fv(uView, false, lookAt(eye, centre, [0,0,1]));
+    gl.uniform1f(uExplode, explode); gl.uniform3fv(uCentre, centre);
+    gl.drawArrays(gl.TRIANGLES, 0, count);
+  }
+  canvas.addEventListener("pointerdown", e => { dragging=true; lastX=e.clientX; lastY=e.clientY; canvas.setPointerCapture(e.pointerId); });
+  canvas.addEventListener("pointermove", e => { if(!dragging) return; yaw+=(e.clientX-lastX)*0.01; pitch=Math.max(-1.5,Math.min(1.5,pitch+(e.clientY-lastY)*0.01)); lastX=e.clientX; lastY=e.clientY; draw(); });
+  canvas.addEventListener("pointerup", () => { dragging=false; });
+  canvas.addEventListener("wheel", e => { e.preventDefault(); dist=Math.max(span*0.3,Math.min(span*8,dist+e.deltaY*span*0.002)); draw(); }, {passive:false});
+  document.getElementById("pkgFit").onclick = () => { yaw=-0.9; pitch=0.42; dist=span*2.1; explode=0; draw(); };
+  document.getElementById("pkgExplode").onclick = () => { explode = explode > 0 ? 0 : 0.45; draw(); };
+  document.getElementById("pkgSpin").onclick = () => { spinning=!spinning; if(spinning) requestAnimationFrame(function s(){ if(!spinning) return; yaw+=0.006; draw(); requestAnimationFrame(s); }); };
+  new ResizeObserver(draw).observe(canvas);
+  draw();
+  hint.textContent = scene.objects.length + " solids · drag to orbit · wheel to zoom";
+})();
+</script>
+</body>
+</html>
